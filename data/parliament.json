@@ -1,0 +1,3177 @@
+{
+  "members": [
+    {
+      "code": "P001",
+      "seat": "Padang Besar",
+      "state": "Perlis",
+      "member": "Rushdan Rusmi",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": "Perikatan Nasional (PN)",
+      "role": null
+    },
+    {
+      "code": "P002",
+      "seat": "Kangar",
+      "state": "Perlis",
+      "member": "Zakri bin Hassan",
+      "party": "PN-BERSATU",
+      "elected": "2022-11-19",
+      "coalition": "Perikatan Nasional (PN)",
+      "role": null
+    },
+    {
+      "code": "P003",
+      "seat": "Arau",
+      "state": "Perlis",
+      "member": "Dato' Seri Dr. Shahidan bin Kassim",
+      "party": "PN-PAS",
+      "elected": "2013-05-05",
+      "coalition": "Perikatan Nasional (PN)",
+      "role": null
+    },
+    {
+      "code": "P004",
+      "seat": "Langkawi",
+      "state": "Kedah",
+      "member": "Dato' Mohd Suhaimi bin Abdullah",
+      "party": "BERSATU",
+      "elected": "2022-11-19",
+      "role": null
+    },
+    {
+      "code": "P005",
+      "seat": "Jerlun",
+      "state": "Kedah",
+      "member": "Dr. Haji Abd Ghani bin Ahmad",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "role": null
+    },
+    {
+      "code": "P006",
+      "seat": "Kubang Pasu",
+      "state": "Kedah",
+      "member": "Dato' Wira Dr. Ku Abd Rahman bin Ku Ismail",
+      "party": "PN-BERSATU",
+      "elected": "2022-11-19",
+      "role": null
+    },
+    {
+      "code": "P007",
+      "seat": "Padang Terap",
+      "state": "Kedah",
+      "member": "Nurul Amin bin Hamid",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "role": null
+    },
+    {
+      "code": "P008",
+      "seat": "Pokok Sena",
+      "state": "Kedah",
+      "member": "Dato' Haji Ahmad bin Saad @ Yahaya",
+      "party": "PN-PAS",
+      "elected": "2022-12-19",
+      "role": null
+    },
+    {
+      "code": "P009",
+      "seat": "Alor Setar",
+      "state": "Kedah",
+      "member": "Afnan Hamimi bin Dato' Haji Taib Azamudden",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "role": null
+    },
+    {
+      "code": "P010",
+      "seat": "Kuala Kedah",
+      "state": "Kedah",
+      "member": "Dr. Ahmad Fakhruddin bin Sheikh Fakhrurazi",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "role": null
+    },
+    {
+      "code": "P011",
+      "seat": "Pendang",
+      "state": "Kedah",
+      "member": "Datuk Haji Awang Solahuddin bin Hashim",
+      "party": "PN-PAS",
+      "elected": "2018-05-09",
+      "role": null
+    },
+    {
+      "code": "P012",
+      "seat": "Jerai",
+      "state": "Kedah",
+      "member": "Sabri bin Azit",
+      "party": "PN-PAS",
+      "elected": "2018-05-10",
+      "role": null
+    },
+    {
+      "code": "P013",
+      "seat": "Sik",
+      "state": "Kedah",
+      "member": "Ahmad Tarmizi bin Sulaiman",
+      "party": "PN-PAS",
+      "elected": "2018-07-16",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P014",
+      "seat": "Merbok",
+      "state": "Kedah",
+      "member": "Mohd Nazri bin Abu Hassan",
+      "party": "BERSATU",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P015",
+      "seat": "Sungai Petani",
+      "state": "Kedah",
+      "member": "Dr. Mohammed Taufiq bin Johari",
+      "party": "PH-PKR",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Youth and Sports",
+        "ms": "Menteri Belia dan Sukan"
+      }
+    },
+    {
+      "code": "P016",
+      "seat": "Baling",
+      "state": "Kedah",
+      "member": "Hassan bin Saad",
+      "party": "PN-PAS",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P017",
+      "seat": "Padang Serai",
+      "state": "Kedah",
+      "member": "Dato' Azman bin Nasrudin",
+      "party": "BERSATU",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P018",
+      "seat": "Kulim-Bandar Baharu",
+      "state": "Kedah",
+      "member": "Roslan bin Hashim",
+      "party": "PN-BERSATU",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P019",
+      "seat": "Tumpat",
+      "state": "Kelantan",
+      "member": "Dato' Hajah Mumtaz binti Md Nawi",
+      "party": "PN-PAS",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P020",
+      "seat": "Pengkalan Chepa",
+      "state": "Kelantan",
+      "member": "Datuk Dr. Ahmad Marzuk bin Shaary",
+      "party": "PN-PAS",
+      "elected": "2018-07-16",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P021",
+      "seat": "Kota Bharu",
+      "state": "Kelantan",
+      "member": "Datuk Seri Takiyuddin bin Hassan",
+      "party": "PN-PAS",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P022",
+      "seat": "Pasir Mas",
+      "state": "Kelantan",
+      "member": "Haji Ahmad Fadhli bin Shaari",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P023",
+      "seat": "Rantau Panjang",
+      "state": "Kelantan",
+      "member": "Dato' Hajah Siti Zailah binti Mohd Yusoff",
+      "party": "PN-PAS",
+      "elected": "2008-04-28",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P024",
+      "seat": "Kubang Kerian",
+      "state": "Kelantan",
+      "member": "Dato' Sri Tuan Ibrahim bin Tuan Man",
+      "party": "PN-PAS",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Leader of the Opposition in the Pahang State Legislative Assembly; State Assembly Member for Cheka, Pahang",
+        "ms": "Ketua Pembangkang Dewan Undangan Negeri Pahang, ADUN Pahang bagi Cheka"
+      }
+    },
+    {
+      "code": "P025",
+      "seat": "Bachok",
+      "state": "Kelantan",
+      "member": "Haji Mohd Syahir bin Che Sulaiman",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P026",
+      "seat": "Ketereh",
+      "state": "Kelantan",
+      "member": "Dato' Khlir bin Mohd Nor",
+      "party": "PN-BERSATU",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P027",
+      "seat": "Tanah Merah",
+      "state": "Kelantan",
+      "member": "Dato' Sri Ikmal Hashim bin Abdul Aziz",
+      "party": "PN-BERSATU",
+      "elected": "2013-06-24",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P028",
+      "seat": "Pasir Puteh",
+      "state": "Kelantan",
+      "member": "Datuk Dr. Haji Nik Muhammad Zawawi bin Salleh",
+      "party": "PN-PAS",
+      "elected": "2018-07-16",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P029",
+      "seat": "Machang",
+      "state": "Kelantan",
+      "member": "Wan Ahmad Fayhsal bin Wan Ahmad Kamal",
+      "party": "PN-WAWASAN",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P030",
+      "seat": "Jeli",
+      "state": "Kelantan",
+      "member": "Zahari bin Kechik",
+      "party": "IND",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P031",
+      "seat": "Kuala Krai",
+      "state": "Kelantan",
+      "member": "Haji Abdul Latiff bin Abdul Rahman",
+      "party": "PN-PAS",
+      "elected": "2018-07-16",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P032",
+      "seat": "Gua Musang",
+      "state": "Kelantan",
+      "member": "Mohd Azizi bin Abu Naim",
+      "party": "IND",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P033",
+      "seat": "Besut",
+      "state": "Terengganu",
+      "member": "Datuk Che Mohamad Zulkifly bin Jusoh",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P034",
+      "seat": "Setiu",
+      "state": "Terengganu",
+      "member": "Shaharizukirnain bin Abdul Kadir",
+      "party": "PN-PAS",
+      "elected": "2018-07-16",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P035",
+      "seat": "Kuala Nerus",
+      "state": "Terengganu",
+      "member": "Dato' Dr. Haji Alias bin Razak",
+      "party": "PN-PAS",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P036",
+      "seat": "Kuala Terengganu",
+      "state": "Terengganu",
+      "member": "Datuk Haji Ahmad Amzad bin Mohamed @ Hashim",
+      "party": "PN-PAS",
+      "elected": "2018-07-16",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P037",
+      "seat": "Marang",
+      "state": "Terengganu",
+      "member": "Tan Sri Dato' Seri Haji Abdul Hadi bin Haji Awang",
+      "party": "PN-PAS",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P038",
+      "seat": "Hulu Terengganu",
+      "state": "Terengganu",
+      "member": "Dato' Rosol bin Wahid",
+      "party": "PN-BERSATU",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P039",
+      "seat": "Dungun",
+      "state": "Terengganu",
+      "member": "Haji Wan Hassan bin Mohd Ramli",
+      "party": "PN-PAS",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P040",
+      "seat": "Kemaman",
+      "state": "Terengganu",
+      "member": "Dato' Seri Ir. Dr. Ahmad Samsuri bin Mokhtar",
+      "party": "PN-PAS",
+      "elected": "2023-12-02",
+      "coalition": null,
+      "role": {
+        "en": "Chief Minister of Terengganu; State Assembly Member for Ru Rendang, Terengganu",
+        "ms": "Menteri Besar Negeri Terengganu, ADUN Terengganu bagi Ru Rendang"
+      }
+    },
+    {
+      "code": "P041",
+      "seat": "Kepala Batas",
+      "state": "Penang",
+      "member": "Dr. Siti Mastura binti Muhammad",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P042",
+      "seat": "Tasek Gelugor",
+      "state": "Penang",
+      "member": "Datuk Wan Saifulruddin bin Wan Jan",
+      "party": "PN-WAWASAN",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P043",
+      "seat": "Bagan",
+      "state": "Penang",
+      "member": "Lim Guan Eng 林冠英",
+      "party": "PH-DAP",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": {
+        "en": "State Assembly Member for Air Putih, Penang",
+        "ms": "ADUN Pulau Pinang bagi Air Putih"
+      }
+    },
+    {
+      "code": "P044",
+      "seat": "Permatang Pauh",
+      "state": "Penang",
+      "member": "Haji Muhammad Fawwaz bin Mohamad Jan",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P045",
+      "seat": "Bukit Mertajam",
+      "state": "Penang",
+      "member": "Steven Sim Chee Keong 沈志强",
+      "party": "PH-DAP",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Entrepreneur and Cooperatives Development",
+        "ms": "Menteri Pembangunan Usahawan dan Koperasi"
+      }
+    },
+    {
+      "code": "P046",
+      "seat": "Batu Kawan",
+      "state": "Penang",
+      "member": "Chow Kon Yeow 曹观友",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Chief Minister of Penang; State Assembly Member for Padang Kota, Penang",
+        "ms": "Ketua Menteri Pulau Pinang, ADUN Pulau Pinang bagi Padang Kota"
+      }
+    },
+    {
+      "code": "P047",
+      "seat": "Nibong Tebal",
+      "state": "Penang",
+      "member": "Datuk Seri Fadhlina binti Sidek",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Education",
+        "ms": "Menteri Pendidikan"
+      }
+    },
+    {
+      "code": "P048",
+      "seat": "Bukit Bendera",
+      "state": "Penang",
+      "member": "Syerleena binti Abdul Rashid",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P049",
+      "seat": "Tanjong",
+      "state": "Penang",
+      "member": "Lim Hui Ying 林慧英",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Women, Family and Community Development",
+        "ms": "Timbalan Menteri Pembangunan Wanita, Keluarga dan Masyarakat"
+      }
+    },
+    {
+      "code": "P050",
+      "seat": "Jelutong",
+      "state": "Penang",
+      "member": "Sanisvara Nethaji Rayer a/l Rajaji",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P051",
+      "seat": "Bukit Gelugor",
+      "state": "Penang",
+      "member": "Ramkarpal Singh a/l Karpal Singh",
+      "party": "PH-DAP",
+      "elected": "2014-05-25",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P052",
+      "seat": "Bayan Baru",
+      "state": "Penang",
+      "member": "Sim Tze Tzin 沈志勤",
+      "party": "PH-PKR",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Investment, Trade and Industry",
+        "ms": "Timbalan Menteri Pelaburan, Perdagangan dan Industri"
+      }
+    },
+    {
+      "code": "P053",
+      "seat": "Balik Pulau",
+      "state": "Penang",
+      "member": "Dato' Muhammad Bakhtiar bin Wan Chik",
+      "party": "PH-PKR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P054",
+      "seat": "Gerik",
+      "state": "Perak",
+      "member": "Fathul Huzir bin Ayob",
+      "party": "PN-WAWASAN",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P055",
+      "seat": "Lenggong",
+      "state": "Perak",
+      "member": "Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah",
+      "party": "BN-UMNO",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Home Affairs",
+        "ms": "Timbalan Menteri Dalam Negeri"
+      }
+    },
+    {
+      "code": "P056",
+      "seat": "Larut",
+      "state": "Perak",
+      "member": "Dato' Seri Hamzah bin Zainudin",
+      "party": "PN-WAWASAN",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": {
+        "en": "Leader of the Opposition",
+        "ms": "Ketua Pembangkang"
+      }
+    },
+    {
+      "code": "P057",
+      "seat": "Parit Buntar",
+      "state": "Perak",
+      "member": "Haji Mohd Misbahul Munir bin Masduki",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P058",
+      "seat": "Bagan Serai",
+      "state": "Perak",
+      "member": "Datuk Haji Idris bin Haji Ahmad",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P059",
+      "seat": "Bukit Gantang",
+      "state": "Perak",
+      "member": "Dato' Syed Abu Hussin Hafiz bin Syed Abdul Fasal",
+      "party": "IND",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P060",
+      "seat": "Taiping",
+      "state": "Perak",
+      "member": "Wong Kah Woh 王家和",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Education",
+        "ms": "Timbalan Menteri Pendidikan"
+      }
+    },
+    {
+      "code": "P061",
+      "seat": "Padang Rengas",
+      "state": "Perak",
+      "member": "Kapten Azahari bin Hasan",
+      "party": "PN-WAWASAN",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P062",
+      "seat": "Sungai Siput",
+      "state": "Perak",
+      "member": "Kesavan a/l Subramaniam",
+      "party": "PH-PKR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P063",
+      "seat": "Tambun",
+      "state": "Perak",
+      "member": "Dato' Seri Anwar bin Ibrahim",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Prime Minister and Minister of Finance",
+        "ms": "Perdana Menteri, Menteri Kewangan"
+      }
+    },
+    {
+      "code": "P064",
+      "seat": "Ipoh Timor",
+      "state": "Perak",
+      "member": "Howard Lee Chuan How 李存孝",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P065",
+      "seat": "Ipoh Barat",
+      "state": "Perak",
+      "member": "M. Kulasegaran a/l V. Murugeson",
+      "party": "PH-DAP",
+      "elected": "2004-03-21",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister in the Prime Minister's Department (Law and Institutional Reform)",
+        "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Undang-undang dan Reformasi Institusi)"
+      }
+    },
+    {
+      "code": "P066",
+      "seat": "Batu Gajah",
+      "state": "Perak",
+      "member": "Dr. Sivakumar a/l Varatharaju Naidu",
+      "party": "PH-DAP",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P067",
+      "seat": "Kuala Kangsar",
+      "state": "Perak",
+      "member": "Datuk Iskandar Dzulkarnain bin Abdul Khalid",
+      "party": "IND",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P068",
+      "seat": "Beruas",
+      "state": "Perak",
+      "member": "Dato' Ngeh Koo Ham 倪可汉",
+      "party": "PH-DAP",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P069",
+      "seat": "Parit",
+      "state": "Perak",
+      "member": "Haji Muhammad Ismi bin Mat Taib",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P070",
+      "seat": "Kampar",
+      "state": "Perak",
+      "member": "Chong Zhemin 张哲敏",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P071",
+      "seat": "Gopeng",
+      "state": "Perak",
+      "member": "Tan Kar Hing 陈家兴",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P072",
+      "seat": "Tapah",
+      "state": "Perak",
+      "member": "Datuk Seri Saravanan a/l Murugan",
+      "party": "BN-MIC",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P073",
+      "seat": "Pasir Salak",
+      "state": "Perak",
+      "member": "Haji Jamaludin bin Yahya",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P074",
+      "seat": "Lumut",
+      "state": "Perak",
+      "member": "Komander Nordin bin Ahmad Ismail",
+      "party": "PN-BERSATU",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P075",
+      "seat": "Bagan Datuk",
+      "state": "Perak",
+      "member": "Dato' Seri Dr. Ahmad Zahid bin Hamidi",
+      "party": "BN-UMNO",
+      "elected": "1995-04-25",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Prime Minister and Minister of Rural and Regional Development",
+        "ms": "Timbalan Perdana Menteri, Menteri Kemajuan Desa dan Wilayah"
+      }
+    },
+    {
+      "code": "P076",
+      "seat": "Teluk Intan",
+      "state": "Perak",
+      "member": "Nga Kor Ming 倪可敏",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Housing and Local Government; State Assembly Member for Kepayang, Perak",
+        "ms": "Menteri Perumahan dan Kerajaan Tempatan, ADUN Perak bagi Kepayang"
+      }
+    },
+    {
+      "code": "P077",
+      "seat": "Tanjong Malim",
+      "state": "Perak",
+      "member": "Datuk Chang Lih Kang 郑立慷",
+      "party": "PH-PKR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Science, Technology and Innovation",
+        "ms": "Menteri Sains, Teknologi dan Inovasi"
+      }
+    },
+    {
+      "code": "P078",
+      "seat": "Cameron Highlands",
+      "state": "Pahang",
+      "member": "Dato' Sri Dr. Ramli bin Dato' Mohd Nor",
+      "party": "BN-UMNO",
+      "elected": "2019-01-26",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Speaker of the House of Representatives",
+        "ms": "Timbalan Yang di-Pertua Dewan Rakyat"
+      }
+    },
+    {
+      "code": "P079",
+      "seat": "Lipis",
+      "state": "Pahang",
+      "member": "Dato' Sri Haji Abdul Rahman bin Haji Mohamad",
+      "party": "BN-UMNO",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Energy and Water Transformation",
+        "ms": "Timbalan Menteri Peralihan Tenaga dan Air"
+      }
+    },
+    {
+      "code": "P080",
+      "seat": "Raub",
+      "state": "Pahang",
+      "member": "Chow Yu Hui 邹宇晖",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P081",
+      "seat": "Jerantut",
+      "state": "Pahang",
+      "member": "Ir. Ts. Haji Khairil Nizam bin Khirudin",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P082",
+      "seat": "Indera Mahkota",
+      "state": "Pahang",
+      "member": "Dato' Sri Saifuddin bin Abdullah",
+      "party": "PN-WAWASAN",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P083",
+      "seat": "Kuantan",
+      "state": "Pahang",
+      "member": "Wan Razali bin Wan Nor",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P084",
+      "seat": "Paya Besar",
+      "state": "Pahang",
+      "member": "Dato' Indera Mohd Shahar bin Abdullah",
+      "party": "BN-UMNO",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Economy",
+        "ms": "Timbalan Menteri Ekonomi"
+      }
+    },
+    {
+      "code": "P085",
+      "seat": "Pekan",
+      "state": "Pahang",
+      "member": "Dato' Sri Sh Mohmed Puzi bin Sh Ali",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P086",
+      "seat": "Maran",
+      "state": "Pahang",
+      "member": "Dato' Sri Dr. Haji Ismail bin Abdul Muttalib",
+      "party": "PN-PAS",
+      "elected": "2004-03-21",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P087",
+      "seat": "Kuala Krau",
+      "state": "Pahang",
+      "member": "Haji Kamal bin Ashaari",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P088",
+      "seat": "Temerloh",
+      "state": "Pahang",
+      "member": "Hajah Salamiah binti Mohd Nor",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P089",
+      "seat": "Bentong",
+      "state": "Pahang",
+      "member": "Young Syefura binti Othman",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P090",
+      "seat": "Bera",
+      "state": "Pahang",
+      "member": "Dato' Sri Ismail Sabri bin Yaakob",
+      "party": "BN-UMNO",
+      "elected": "2004-03-21",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P091",
+      "seat": "Rompin",
+      "state": "Pahang",
+      "member": "Dato' Haji Abdul Khalib bin Abdullah",
+      "party": "PN-BERSATU",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P092",
+      "seat": "Sabak Bernam",
+      "state": "Selangor",
+      "member": "Kalam bin Salan",
+      "party": "PN-BERSATU",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P093",
+      "seat": "Sungai Besar",
+      "state": "Selangor",
+      "member": "Datuk Muslimin bin Yahaya",
+      "party": "PN-BERSATU",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P094",
+      "seat": "Hulu Selangor",
+      "state": "Selangor",
+      "member": "Haji Mohd Hasnizan bin Harun",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P095",
+      "seat": "Tanjong Karang",
+      "state": "Selangor",
+      "member": "Kapten Dato' Dr. Zulkafperi bin Hanapi",
+      "party": "IND",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P096",
+      "seat": "Kuala Selangor",
+      "state": "Selangor",
+      "member": "Datuk Seri Haji Dr. Dzulkefly bin Ahmad",
+      "party": "PH-AMANAH",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Health",
+        "ms": "Menteri Kesihatan"
+      }
+    },
+    {
+      "code": "P097",
+      "seat": "Selayang",
+      "state": "Selangor",
+      "member": "William Leong Jee Keen 梁自坚",
+      "party": "PH-PKR",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P098",
+      "seat": "Gombak",
+      "state": "Selangor",
+      "member": "Dato' Seri Amirudin bin Shari",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Chief Minister of Selangor; State Assembly Member for Sungai Tua, Selangor",
+        "ms": "Menteri Besar Negeri Selangor, ADUN Selangor bagi Sungai Tua"
+      }
+    },
+    {
+      "code": "P099",
+      "seat": "Ampang",
+      "state": "Selangor",
+      "member": "Hajah Rodziah binti Ismail",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P100",
+      "seat": "Pandan",
+      "state": "Selangor",
+      "member": "VAC",
+      "party": "VAC",
+      "elected": null,
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P101",
+      "seat": "Hulu Langat",
+      "state": "Selangor",
+      "member": "Mohd Sany bin Hamzan",
+      "party": "PH-AMANAH",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P102",
+      "seat": "Bangi",
+      "state": "Selangor",
+      "member": "Syahredzan bin Johan",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P103",
+      "seat": "Puchong",
+      "state": "Selangor",
+      "member": "Yeo Bee Yin 杨美盈",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P104",
+      "seat": "Subang",
+      "state": "Selangor",
+      "member": "VAC",
+      "party": "VAC",
+      "elected": null,
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P105",
+      "seat": "Petaling Jaya",
+      "state": "Selangor",
+      "member": "VAC",
+      "party": "VAC",
+      "elected": null,
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P106",
+      "seat": "Damansara",
+      "state": "Selangor",
+      "member": "Gobind Singh Deo a/l Karpal Singh",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Digital",
+        "ms": "Menteri Digital"
+      }
+    },
+    {
+      "code": "P107",
+      "seat": "Sungai Buloh",
+      "state": "Selangor",
+      "member": "Dato' Sri Ramanan Ramakrishnan",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Human Resources",
+        "ms": "Menteri Sumber Manusia"
+      }
+    },
+    {
+      "code": "P108",
+      "seat": "Shah Alam",
+      "state": "Selangor",
+      "member": "Haji Azli bin Yusof",
+      "party": "PH-AMANAH",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P109",
+      "seat": "Kapar",
+      "state": "Selangor",
+      "member": "Dr. Hajah Halimah binti Ali",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P110",
+      "seat": "Klang",
+      "state": "Selangor",
+      "member": "Ganabatirau a/l Veraman",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P111",
+      "seat": "Kota Raja",
+      "state": "Selangor",
+      "member": "Datuk Seri Haji Mohamad bin Sabu",
+      "party": "PH-AMANAH",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Agriculture and Food Security",
+        "ms": "Menteri Pertanian dan Keterjaminan Makanan"
+      }
+    },
+    {
+      "code": "P112",
+      "seat": "Kuala Langat",
+      "state": "Selangor",
+      "member": "Dato' Dr. Ahmad Yunus bin Hairi",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "State Assembly Member for Sijangkang, Selangor",
+        "ms": "ADUN Selangor bagi Sijangkang"
+      }
+    },
+    {
+      "code": "P113",
+      "seat": "Sepang",
+      "state": "Selangor",
+      "member": "Datuk Hajah Aiman Athirah binti Sabu",
+      "party": "PH-AMANAH",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Housing and Local Government",
+        "ms": "Timbalan Menteri Perumahan dan Kerajaan Tempatan"
+      }
+    },
+    {
+      "code": "P114",
+      "seat": "Kepong",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Lim Lip Eng 林立迎",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P115",
+      "seat": "Batu",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Prabakaran a/l Parameswaran",
+      "party": "PH-PKR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P116",
+      "seat": "Wangsa Maju",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Ir. Ts. Zahir bin Hassan",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P117",
+      "seat": "Segambut",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Hannah Yeoh Tseow Suan 杨巧双",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Minister in the Prime Minister's Department (Federal Territories)",
+        "ms": "Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan)"
+      }
+    },
+    {
+      "code": "P118",
+      "seat": "Setiawangsa",
+      "state": "W.P. Kuala Lumpur",
+      "member": "VAC",
+      "party": "VAC",
+      "elected": null,
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P119",
+      "seat": "Titiwangsa",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Datuk Seri Johari bin Abdul Ghani",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Investment, Trade and Industry",
+        "ms": "Menteri Pelaburan, Perdagangan dan Industri"
+      }
+    },
+    {
+      "code": "P120",
+      "seat": "Bukit Bintang",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Fong Kui Lun 方贵伦",
+      "party": "PH-DAP",
+      "elected": "1999-11-29",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P121",
+      "seat": "Lembah Pantai",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Dato' Seri Ahmad Fahmi bin Mohamed Fadzil",
+      "party": "PH-PKR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Communications",
+        "ms": "Menteri Komunikasi"
+      }
+    },
+    {
+      "code": "P122",
+      "seat": "Seputeh",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Teresa Kok Suh Sim 郭素伈",
+      "party": "PH-DAP",
+      "elected": "1999-11-29",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P123",
+      "seat": "Cheras",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Tan Kok Wai 陈国伟",
+      "party": "PH-DAP",
+      "elected": "1995-04-25",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P124",
+      "seat": "Bandar Tun Razak",
+      "state": "W.P. Kuala Lumpur",
+      "member": "Dato' Seri Dr. Wan Azizah binti Dr. Wan Ismail",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Spouse of the Prime Minister",
+        "ms": "Pasangan Perdana Menteri"
+      }
+    },
+    {
+      "code": "P125",
+      "seat": "W.P. Putrajaya",
+      "state": "W.P. Putrajaya",
+      "member": "Datuk Dr. Mohd Radzi bin Md Jidin",
+      "party": "BERSATU",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P126",
+      "seat": "Jelebu",
+      "state": "Negeri Sembilan",
+      "member": "Datuk Seri Jalaluddin bin Alias",
+      "party": "BN-UMNO",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P127",
+      "seat": "Jempol",
+      "state": "Negeri Sembilan",
+      "member": "Dato' Haji Shamshulkahar bin Mohd Deli",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P128",
+      "seat": "Seremban",
+      "state": "Negeri Sembilan",
+      "member": "Anthony Loke Siew Fook 陆兆福",
+      "party": "PH-DAP",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Transport",
+        "ms": "Menteri Pengangkutan"
+      }
+    },
+    {
+      "code": "P129",
+      "seat": "Kuala Pilah",
+      "state": "Negeri Sembilan",
+      "member": "Dato' Haji Adnan bin Abu Hassan",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P130",
+      "seat": "Rasah",
+      "state": "Negeri Sembilan",
+      "member": "Cha Kee Chin 谢琪清",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P131",
+      "seat": "Rembau",
+      "state": "Negeri Sembilan",
+      "member": "Dato' Seri Utama Haji Mohamad bin Haji Hasan",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Foreign Affairs; State Assembly Member for Rantau, Negeri Sembilan",
+        "ms": "Menteri Luar Negeri, ADUN Negeri Sembilan bagi Rantau"
+      }
+    },
+    {
+      "code": "P132",
+      "seat": "Port Dickson",
+      "state": "Negeri Sembilan",
+      "member": "Dato' Seri Utama Haji Aminuddin bin Harun",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P133",
+      "seat": "Tampin",
+      "state": "Negeri Sembilan",
+      "member": "Dato' Mohd Isam bin Mohd Isa",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P134",
+      "seat": "Masjid Tanah",
+      "state": "Malacca",
+      "member": "Datuk Wira Hajah Mas Ermieyati binti Samsudin",
+      "party": "PN-BERSATU",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P135",
+      "seat": "Alor Gajah",
+      "state": "Malacca",
+      "member": "Haji Adly bin Zahari",
+      "party": "PH-AMANAH",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Defence",
+        "ms": "Timbalan Menteri Pertahanan"
+      }
+    },
+    {
+      "code": "P136",
+      "seat": "Tangga Batu",
+      "state": "Malacca",
+      "member": "Haji Bakri bin Jamaluddin",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P137",
+      "seat": "Hang Tuah Jaya",
+      "state": "Malacca",
+      "member": "Adam Adli bin Abdul Halim",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Higher Education",
+        "ms": "Timbalan Menteri Pendidikan Tinggi"
+      }
+    },
+    {
+      "code": "P138",
+      "seat": "Kota Melaka",
+      "state": "Malacca",
+      "member": "Khoo Poay Tiong 邱培栋",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P139",
+      "seat": "Jasin",
+      "state": "Malacca",
+      "member": "Zulkifli bin Ismail",
+      "party": "PN-PAS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P140",
+      "seat": "Segamat",
+      "state": "Johor",
+      "member": "Yuneswaran Ramaraj",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of National Unity",
+        "ms": "Timbalan Menteri Perpaduan Negera"
+      }
+    },
+    {
+      "code": "P141",
+      "seat": "Sekijang",
+      "state": "Johor",
+      "member": "Datuk Seri Dr. Zaliha binti Mustafa",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P142",
+      "seat": "Labis",
+      "state": "Johor",
+      "member": "Pang Hok Liong 彭学良",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P143",
+      "seat": "Pagoh",
+      "state": "Johor",
+      "member": "Tan Sri Dato' Haji Muhyiddin bin Md Yassin ",
+      "party": "BERSATU",
+      "elected": "1995-04-26",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P144",
+      "seat": "Ledang",
+      "state": "Johor",
+      "member": "Syed Ibrahim bin Syed Noh",
+      "party": "PH-PKR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Natural Resources and Environmental Sustainability",
+        "ms": "Timbalan Menteri Sumber Asli dan Kelestarian Alam"
+      }
+    },
+    {
+      "code": "P145",
+      "seat": "Bakri",
+      "state": "Johor",
+      "member": "Tan Hong Pin 陈泓宾",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P146",
+      "seat": "Muar",
+      "state": "Johor",
+      "member": "Syed Saddiq bin Syed Abdul Rahman",
+      "party": "MUDA",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P147",
+      "seat": "Parit Sulong",
+      "state": "Johor",
+      "member": "Datuk Seri Dr. Noraini binti Ahmad",
+      "party": "BN-UMNO",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Agriculture and Commodities",
+        "ms": "Menteri Perladangan dan Komiditi"
+      }
+    },
+    {
+      "code": "P148",
+      "seat": "Ayer Hitam",
+      "state": "Johor",
+      "member": "Datuk Seri Ir. Dr. Wee Ka Siong 魏家祥",
+      "party": "BN-MCA",
+      "elected": "2004-03-21",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P149",
+      "seat": "Sri Gading",
+      "state": "Johor",
+      "member": "Haji Aminolhuda bin Hassan",
+      "party": "PH-AMANAH",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P150",
+      "seat": "Batu Pahat",
+      "state": "Johor",
+      "member": "Haji Onn bin Abu Bakar",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P151",
+      "seat": "Simpang Renggam",
+      "state": "Johor",
+      "member": "Datuk Seri Utama Ir. Hasni bin Mohammad",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P152",
+      "seat": "Kluang",
+      "state": "Johor",
+      "member": "Wong Shu Qi 黄书琪",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P153",
+      "seat": "Sembrong",
+      "state": "Johor",
+      "member": "Dato' Seri Hishammuddin bin Datuk Hussein",
+      "party": "BN-UMNO",
+      "elected": "2004-03-21",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P154",
+      "seat": "Mersing",
+      "state": "Johor",
+      "member": "Haji Muhammad Islahuddin bin Abas",
+      "party": "PN-BERSATU",
+      "elected": "2022-12-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P155",
+      "seat": "Tenggara",
+      "state": "Johor",
+      "member": "Haji Manndzri bin Haji Nasib",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P156",
+      "seat": "Kota Tinggi",
+      "state": "Johor",
+      "member": "Dato' Seri Haji Mohamed Khaled bin Nordin",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Defence",
+        "ms": "Menteri Pertahanan"
+      }
+    },
+    {
+      "code": "P157",
+      "seat": "Pengerang",
+      "state": "Johor",
+      "member": "Dato' Sri Azalina binti Othman Said",
+      "party": "BN-UMNO",
+      "elected": "2004-03-21",
+      "coalition": null,
+      "role": {
+        "en": "Minister in the Prime Minister's Department (Law and Institutional Reform)",
+        "ms": "Menteri di Jabatan Perdana Menteri (Undang-undang dan Reformasi Institusi)"
+      }
+    },
+    {
+      "code": "P158",
+      "seat": "Tebrau",
+      "state": "Johor",
+      "member": "Jimmy Puah Wee Tse 潘伟斯",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P159",
+      "seat": "Pasir Gudang",
+      "state": "Johor",
+      "member": "Hassan bin Abdul Karim",
+      "party": "PH-PKR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P160",
+      "seat": "Johor Bahru",
+      "state": "Johor",
+      "member": "Haji Akmal Nasrullah bin Mohd Nasir",
+      "party": "PH-PKR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Economy",
+        "ms": "Menteri Ekonomi"
+      }
+    },
+    {
+      "code": "P161",
+      "seat": "Pulai",
+      "state": "Johor",
+      "member": "Suhaizan bin Kayat",
+      "party": "PH-AMANAH",
+      "elected": "2023-09-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P162",
+      "seat": "Iskandar Puteri",
+      "state": "Johor",
+      "member": "Liew Chin Tong 刘镇东",
+      "party": "PH-DAP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Finance",
+        "ms": "Timbalan Menteri Kewangan"
+      }
+    },
+    {
+      "code": "P163",
+      "seat": "Kulai",
+      "state": "Johor",
+      "member": "Teo Nie Ching 张念群",
+      "party": "PH-DAP",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Communications",
+        "ms": "Timbalan Menteri Komunikasi"
+      }
+    },
+    {
+      "code": "P164",
+      "seat": "Pontian",
+      "state": "Johor",
+      "member": "Datuk Seri Dr. Haji Ahmad bin Haji Maslan",
+      "party": "BN-UMNO",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Works",
+        "ms": "Timbalan Menteri Kerja Raya"
+      }
+    },
+    {
+      "code": "P165",
+      "seat": "Tanjung Piai",
+      "state": "Johor",
+      "member": "Dato' Sri Dr. Wee Jeck Seng 黄日昇",
+      "party": "BN-MCA",
+      "elected": "2019-11-16",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P166",
+      "seat": "W.P. Labuan",
+      "state": "W.P. Labuan",
+      "member": "Dato' Indera Dr. Suhaili bin Abdul Rahman",
+      "party": "IND",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P167",
+      "seat": "Kudat",
+      "state": "Sabah",
+      "member": "Dato' Verdon bin Bahanda",
+      "party": "IND",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P168",
+      "seat": "Kota Marudu",
+      "state": "Sabah",
+      "member": "Datuk Wetrom bin Bahanda",
+      "party": "KDM",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P169",
+      "seat": "Kota Belud",
+      "state": "Sabah",
+      "member": "Isnaraissah Munirah binti Majilis @ Fakharudy",
+      "party": "WARISAN",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "State Assembly Member for Usukan, Sabah",
+        "ms": "ADUN Sabah bagi Usukan"
+      }
+    },
+    {
+      "code": "P170",
+      "seat": "Tuaran",
+      "state": "Sabah",
+      "member": "Datuk Seri Panglima Wilfred Madius bin Tangau",
+      "party": "GRS-UPKO",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "State Assembly Member for Tamparuli, Sabah",
+        "ms": "ADUN Sabah bagi Tamparuli"
+      }
+    },
+    {
+      "code": "P171",
+      "seat": "Sepanggar",
+      "state": "Sabah",
+      "member": "Datuk Mustapha @ Mohd Yunus bin Sakmud",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister in the Prime Minister's Department (Sabah and Sarawak)",
+        "ms": "Menteri di Jabatan Perdana Menteri (Sabah dan Sarawak)"
+      }
+    },
+    {
+      "code": "P172",
+      "seat": "Kota Kinabalu",
+      "state": "Sabah",
+      "member": "Datuk Chan Foong Hin 陈泓缣",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Pertanian dan Keterjaminan Makanan ",
+        "ms": "Timbalan Menteri Pertanian dan Keterjaminan Makanan "
+      }
+    },
+    {
+      "code": "P173",
+      "seat": "Putatan",
+      "state": "Sabah",
+      "member": "Datuk Ir. Shahelmey bin Yahya",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P174",
+      "seat": "Penampang",
+      "state": "Sabah",
+      "member": "Datuk Ewon Benedick",
+      "party": "GRS-UPKO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Chief Minister of Sabah; State Assembly Member for Kadamaian, Sabah",
+        "ms": "Timbalan Ketua Menteri Negeri Sabah, ADUN Sabah bagi Kadamaian"
+      }
+    },
+    {
+      "code": "P175",
+      "seat": "Papar",
+      "state": "Sabah",
+      "member": "Datuk Armizan bin Mohd Ali",
+      "party": "GRS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Domestic Trade and Cost of Living",
+        "ms": "Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup"
+      }
+    },
+    {
+      "code": "P176",
+      "seat": "Kimanis",
+      "state": "Sabah",
+      "member": "Datuk Mohamad bin Alamin",
+      "party": "BN-UMNO",
+      "elected": "2020-01-18",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Entrepreneur and Cooperatives Development",
+        "ms": "Timbalan Menteri Pembangunan Usahawan dan Koperasi"
+      }
+    },
+    {
+      "code": "P177",
+      "seat": "Beaufort",
+      "state": "Sabah",
+      "member": "Datuk Hajah Siti Aminah binti Aching",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P178",
+      "seat": "Sipitang",
+      "state": "Sabah",
+      "member": "Datuk Matbali bin Musah",
+      "party": "GRS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P179",
+      "seat": "Ranau",
+      "state": "Sabah",
+      "member": "Datuk Jonathan bin Yasin",
+      "party": "GRS",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P180",
+      "seat": "Keningau",
+      "state": "Sabah",
+      "member": "Datuk Seri Panglima Dr. Jeffrey Gapari Kitingan",
+      "party": "STAR",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "State Assembly Member for Tambunan, Sabah",
+        "ms": "ADUN Sabah bagi Tambunan"
+      }
+    },
+    {
+      "code": "P181",
+      "seat": "Tenom",
+      "state": "Sabah",
+      "member": "Riduan bin Rubin",
+      "party": "KDM",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P182",
+      "seat": "Pensiangan",
+      "state": "Sabah",
+      "member": "Dato' Sri Arthur Joseph Kurup",
+      "party": "BN-PBRS",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Natural Resources and Environmental Sustainability; State Assembly Member for Sook, Sabah",
+        "ms": "Menteri Sumber Asli dan Kelestarian Alam, ADUN Sabah bagi Sook"
+      }
+    },
+    {
+      "code": "P183",
+      "seat": "Beluran",
+      "state": "Sabah",
+      "member": "Datuk Seri Dr. Ronald Kiandee",
+      "party": "PN-BERSATU",
+      "elected": "1999-11-29",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P184",
+      "seat": "Libaran",
+      "state": "Sabah",
+      "member": "Datuk Suhaimi bin Nasir",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P185",
+      "seat": "Batu Sapi",
+      "state": "Sabah",
+      "member": "Datuk Khairul Firdaus bin Akbar Khan",
+      "party": "GRS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Human Resources",
+        "ms": "Timbalan Menteri Sumber Manusia"
+      }
+    },
+    {
+      "code": "P186",
+      "seat": "Sandakan",
+      "state": "Sabah",
+      "member": "Vivian Wong Shir Yee 黄诗怡",
+      "party": "PH-DAP",
+      "elected": "2019-05-11",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P187",
+      "seat": "Kinabatangan",
+      "state": "Sabah",
+      "member": "Datuk Mohd Kurniawan Naim bin Moktar",
+      "party": "BN-UMNO",
+      "elected": "2026-01-24",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P188",
+      "seat": "Lahad Datu",
+      "state": "Sabah",
+      "member": "Dato' Dr. Mohammad Yusof bin Haji Apdal",
+      "party": "WARISAN",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Science, Technology and Innovation; State Assembly Member for Silam, Sabah",
+        "ms": "Timbalan Menteri Sains, Teknologi dan Inovasi, ADUN Sabah bagi Silam"
+      }
+    },
+    {
+      "code": "P189",
+      "seat": "Semporna",
+      "state": "Sabah",
+      "member": "Datuk Seri Panglima Haji Mohd Shafie bin Haji Apdal",
+      "party": "WARISAN",
+      "elected": "1995-04-25",
+      "coalition": null,
+      "role": {
+        "en": "Leader of the Opposition in the Sabah State Legislative Assembly; State Assembly Member for Senallang, Sabah",
+        "ms": "Ketua Pembangkang Dewan Undangan Negeri Sabah, ADUN Sabah bagi Senallang"
+      }
+    },
+    {
+      "code": "P190",
+      "seat": "Tawau",
+      "state": "Sabah",
+      "member": "Datuk Lo Su Fui 罗思辉",
+      "party": "GRS-PBS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister in the Prime Minister's Department (Federal Territories)",
+        "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan)"
+      }
+    },
+    {
+      "code": "P191",
+      "seat": "Kalabakan",
+      "state": "Sabah",
+      "member": "Datuk Andi Muhammad Suryady bin Bandy",
+      "party": "BN-UMNO",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P192",
+      "seat": "Mas Gading",
+      "state": "Sarawak",
+      "member": "Mordi anak Bimol",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Youth and Sports",
+        "ms": "Timbalan Menteri Belia dan Sukan"
+      }
+    },
+    {
+      "code": "P193",
+      "seat": "Santubong",
+      "state": "Sarawak",
+      "member": "Dato' Sri Hajah Nancy binti Shukri",
+      "party": "GPS-PBB",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Women, Family and Community Development",
+        "ms": "Menteri Pembangunan Wanita, Keluarga dan Masyarakat"
+      }
+    },
+    {
+      "code": "P194",
+      "seat": "Petra Jaya",
+      "state": "Sarawak",
+      "member": "Datuk Amar Haji Fadillah bin Haji Yusof",
+      "party": "GPS-PBB",
+      "elected": "2004-03-21",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Prime Minister and Minister of Energy and Water Transformation",
+        "ms": "Timbalan Perdana Menteri, Menteri Peralihan Tenaga dan Air"
+      }
+    },
+    {
+      "code": "P195",
+      "seat": "Bandar Kuching",
+      "state": "Sarawak",
+      "member": "Dr. Kelvin Yii Lee Wuen 俞利文",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P196",
+      "seat": "Stampin",
+      "state": "Sarawak",
+      "member": "Chong Chieng Jen 张健仁",
+      "party": "PH-DAP",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Leader of the Opposition in the Sarawak State Legislative Assembly; State Assembly Member for Padungan, Sarawak",
+        "ms": "Ketua Pembangkang Dewan Undangan Negeri Sarawak, ADUN Sarawak bagi Padungan"
+      }
+    },
+    {
+      "code": "P197",
+      "seat": "Kota Samarahan",
+      "state": "Sarawak",
+      "member": "Datuk Hajah Rubiah binti Wang",
+      "party": "GPS-PBB",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Rural and Regional Development",
+        "ms": "Timbalan Menteri Kemajuan Desa dan Wilayah"
+      }
+    },
+    {
+      "code": "P198",
+      "seat": "Puncak Borneo",
+      "state": "Sarawak",
+      "member": "Datuk Willie anak Mongin",
+      "party": "GPS-PBB",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P199",
+      "seat": "Serian",
+      "state": "Sarawak",
+      "member": "Dato' Sri Dr. Richard Riot anak Jaem",
+      "party": "GPS-SUPP",
+      "elected": "1990-10-21",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P200",
+      "seat": "Batang Sadong",
+      "state": "Sarawak",
+      "member": "Rodiyah binti Sapiee",
+      "party": "GPS-PBB",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P201",
+      "seat": "Batang Lupar",
+      "state": "Sarawak",
+      "member": "Mohamad Shafizan bin Kepli",
+      "party": "GPS-PBB",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P202",
+      "seat": "Sri Aman",
+      "state": "Sarawak",
+      "member": "Dato' Sri Doris Sophia anak Brodi",
+      "party": "GPS-PRS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P203",
+      "seat": "Lubok Antu",
+      "state": "Sarawak",
+      "member": "Roy Angau anak Gingkoi",
+      "party": "GPS-PRS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P204",
+      "seat": "Betong",
+      "state": "Sarawak",
+      "member": "Dato' Dr. Richard Rapu @ Aman anak Begri",
+      "party": "GPS-PBB",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P205",
+      "seat": "Saratok",
+      "state": "Sarawak",
+      "member": "Datuk Ali anak Biju",
+      "party": "BERSATU",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P206",
+      "seat": "Tanjong Manis",
+      "state": "Sarawak",
+      "member": "Dato Ir. Haji Yusuf bin Haji Abd Wahab",
+      "party": "GPS-PBB",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P207",
+      "seat": "Igan",
+      "state": "Sarawak",
+      "member": "Haji Ahmad Johnie bin Zawawi",
+      "party": "GPS-PBB",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P208",
+      "seat": "Sarikei",
+      "state": "Sarawak",
+      "member": "Dato' Sri Huang Tiong Sii 范长锡",
+      "party": "GPS-SUPP",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Agriculture and Commodities; State Assembly Member for Repok, Sarawak",
+        "ms": "Timbalan Menteri Perladangan dan Komiditi, ADUN Sarawak bagi Repok"
+      }
+    },
+    {
+      "code": "P209",
+      "seat": "Julau",
+      "state": "Sarawak",
+      "member": "Datuk Larry Sng Wei Shien 孙伟瑄",
+      "party": "PBM",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P210",
+      "seat": "Kanowit",
+      "state": "Sarawak",
+      "member": "Datuk Aaron Ago anak Dagang",
+      "party": "GPS-PRS",
+      "elected": "2004-03-21",
+      "coalition": null,
+      "role": {
+        "en": "Minister of National Unity",
+        "ms": "Menteri Perpaduan Negera"
+      }
+    },
+    {
+      "code": "P211",
+      "seat": "Lanang",
+      "state": "Sarawak",
+      "member": "Alice Lau Kiong Yieng 刘强燕",
+      "party": "PH-DAP",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Speaker of the House of Representatives",
+        "ms": "Timbalan Yang di-Pertua Dewan Rakyat"
+      }
+    },
+    {
+      "code": "P212",
+      "seat": "Sibu",
+      "state": "Sarawak",
+      "member": "Oscar Ling Chai Yew 林财耀",
+      "party": "PH-DAP",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P213",
+      "seat": "Mukah",
+      "state": "Sarawak",
+      "member": "Dato Hajah Hanifah Hajar binti Abdul Taib",
+      "party": "GPS-PBB",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Health",
+        "ms": "Timbalan Menteri Kesihatan"
+      }
+    },
+    {
+      "code": "P214",
+      "seat": "Selangau",
+      "state": "Sarawak",
+      "member": "Edwin anak Banta",
+      "party": "GPS-PRS",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P215",
+      "seat": "Kapit",
+      "state": "Sarawak",
+      "member": "Dato Sri Alexander Nanta Linggi",
+      "party": "GPS-PBB",
+      "elected": "1999-11-29",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Works",
+        "ms": "Menteri Kerja Raya"
+      }
+    },
+    {
+      "code": "P216",
+      "seat": "Hulu Rajang",
+      "state": "Sarawak",
+      "member": "Datuk Wilson Ugak anak Kumbong",
+      "party": "GPS-PRS",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Digital",
+        "ms": "Timbalan Menteri Digital"
+      }
+    },
+    {
+      "code": "P217",
+      "seat": "Bintulu",
+      "state": "Sarawak",
+      "member": "Dato Sri Tiong King Sing 张庆信",
+      "party": "GPS-PDP",
+      "elected": "1999-11-29",
+      "coalition": null,
+      "role": {
+        "en": "Minister of Tourism, Arts and Culture; State Assembly Member for Dudong, Sarawak",
+        "ms": "Menteri Pelancongan, Seni dan Budaya, ADUN Sarawak bagi Dudong"
+      }
+    },
+    {
+      "code": "P218",
+      "seat": "Sibuti",
+      "state": "Sarawak",
+      "member": "Dato Lukanisman bin Awang Sauni",
+      "party": "GPS-PBB",
+      "elected": "2018-05-09",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Foreign Affairs",
+        "ms": "Timbalan Menteri Luar Negeri"
+      }
+    },
+    {
+      "code": "P219",
+      "seat": "Miri",
+      "state": "Sarawak",
+      "member": "Chiew Choon Man 赵俊文",
+      "party": "PH-PKR",
+      "elected": "2022-11-19",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Tourism, Arts and Culture",
+        "ms": "Timbalan Menteri Pelancongan, Seni dan Budaya"
+      }
+    },
+    {
+      "code": "P220",
+      "seat": "Baram",
+      "state": "Sarawak",
+      "member": "Dato Anyi Ngau",
+      "party": "GPS-PDP",
+      "elected": "2013-05-05",
+      "coalition": null,
+      "role": null
+    },
+    {
+      "code": "P221",
+      "seat": "Limbang",
+      "state": "Sarawak",
+      "member": "Datuk Haji Hasbi bin Haji Habibollah",
+      "party": "GPS-PBB",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": {
+        "en": "Deputy Minister of Transport",
+        "ms": "Timbalan Menteri Pengangkutan"
+      }
+    },
+    {
+      "code": "P222",
+      "seat": "Lawas",
+      "state": "Sarawak",
+      "member": "Dato Henry Sum Agong",
+      "party": "GPS-PBB",
+      "elected": "2008-03-08",
+      "coalition": null,
+      "role": null
+    }
+  ],
+  "cabinet": [
+    {
+      "role": {
+        "en": "Prime Minister and Minister of Finance",
+        "ms": "Perdana Menteri, Menteri Kewangan"
+      },
+      "member": "Dato' Seri Anwar bin Ibrahim",
+      "party": "PH-PKR",
+      "seat": "Tambun",
+      "state": "Perak",
+      "otherOffice": null,
+      "since": "2022-11-24"
+    },
+    {
+      "role": {
+        "en": "Deputy Prime Minister and Minister of Rural and Regional Development",
+        "ms": "Timbalan Perdana Menteri, Menteri Kemajuan Desa dan Wilayah"
+      },
+      "member": "Dato' Seri Dr. Ahmad Zahid bin Hamidi",
+      "party": "BN-UMNO",
+      "seat": "Bagan Datuk",
+      "state": "Perak",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Prime Minister and Minister of Energy and Water Transformation",
+        "ms": "Timbalan Perdana Menteri, Menteri Peralihan Tenaga dan Air"
+      },
+      "member": "Datuk Amar Haji Fadillah bin Haji Yusof",
+      "party": "GPS-PBB",
+      "seat": "Petra Jaya",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Minister in the Prime Minister's Department (Law and Institutional Reform)",
+        "ms": "Menteri di Jabatan Perdana Menteri (Undang-undang dan Reformasi Institusi)"
+      },
+      "member": "Dato' Sri Azalina binti Othman Said",
+      "party": "BN-UMNO",
+      "seat": "Pengerang",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister in the Prime Minister's Department (Law and Institutional Reform)",
+        "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Undang-undang dan Reformasi Institusi)"
+      },
+      "member": "M. Kulasegaran a/l V. Murugeson",
+      "party": "PH-DAP",
+      "seat": "Ipoh Barat",
+      "state": "Perak",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Minister in the Prime Minister's Department (Sabah and Sarawak)",
+        "ms": "Menteri di Jabatan Perdana Menteri (Sabah dan Sarawak)"
+      },
+      "member": "Datuk Mustapha @ Mohd Yunus bin Sakmud",
+      "party": "PH-PKR",
+      "seat": "Sepanggar",
+      "state": "Sabah",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister in the Prime Minister's Department (Religious Affairs)",
+        "ms": "Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama)"
+      },
+      "member": "Dr. Zulkifli bin Hasan",
+      "party": "IND",
+      "seat": "Senator",
+      "state": "-",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister in the Prime Minister's Department (Religious Affairs)",
+        "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Hal Ehwal Agama)"
+      },
+      "member": "Marhamah binti Rosli",
+      "party": "IND",
+      "seat": "Senator",
+      "state": "-",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister in the Prime Minister's Department (Federal Territories)",
+        "ms": "Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan)"
+      },
+      "member": "Hannah Yeoh Tseow Suan",
+      "party": "PH-DAP",
+      "seat": "Segambut",
+      "state": "W.P. Kuala Lumpur",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister in the Prime Minister's Department (Federal Territories)",
+        "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan)"
+      },
+      "member": "Datuk Lo Su Fui",
+      "party": "GRS-PBS",
+      "seat": "Tawau",
+      "state": "Sabah",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Transport",
+        "ms": "Menteri Pengangkutan"
+      },
+      "member": "Anthony Loke Siew Fook",
+      "party": "PH-DAP",
+      "seat": "Seremban",
+      "state": "Negeri Sembilan",
+      "otherOffice": null,
+      "since": null
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Transport",
+        "ms": "Timbalan Menteri Pengangkutan"
+      },
+      "member": "Datuk Haji Hasbi bin Haji Habibollah",
+      "party": "GPS-PBB",
+      "seat": "Limbang",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2022-12-10"
+    },
+    {
+      "role": {
+        "en": "Minister of Agriculture and Food Security",
+        "ms": "Menteri Pertanian dan Keterjaminan Makanan"
+      },
+      "member": "Datuk Seri Haji Mohamad bin Sabu",
+      "party": "PH-AMANAH",
+      "seat": "Kota Raja",
+      "state": "Selangor",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Agriculture and Food Security",
+        "ms": "Timbalan Menteri Pertanian dan Keterjaminan Makanan"
+      },
+      "member": "Datuk Chan Foong Hin",
+      "party": "PH-DAP",
+      "seat": "Kota Kinabalu",
+      "state": "Sabah",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Housing and Local Government",
+        "ms": "Menteri Perumahan dan Kerajaan Tempatan"
+      },
+      "member": "Nga Kor Ming",
+      "party": "PH-DAP",
+      "seat": "Teluk Intan",
+      "state": "Perak",
+      "otherOffice": "Perak State Assemblyman for Kepayang",
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Housing and Local Government",
+        "ms": "Timbalan Menteri Perumahan dan Kerajaan Tempatan"
+      },
+      "member": "Datuk Hajah Aiman Athirah binti Sabu",
+      "party": "PH-AMANAH",
+      "seat": "Sepang",
+      "state": "Selangor",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Minister of Foreign Affairs",
+        "ms": "Menteri Luar Negeri"
+      },
+      "member": "Dato' Seri Utama Haji Mohamad bin Haji Hasan",
+      "party": "BN-UMNO",
+      "seat": "Rembau",
+      "state": "Negeri Sembilan",
+      "otherOffice": "Negeri Sembilan State Assemblyman for Rantau",
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Foreign Affairs",
+        "ms": "Timbalan Menteri Luar Negeri"
+      },
+      "member": "Dato Lukanisman bin Awang Sauni",
+      "party": "GPS-PBB",
+      "seat": "Sibuti",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Works",
+        "ms": "Menteri Kerja Raya"
+      },
+      "member": "Dato Sri Alexander Nanta Linggi",
+      "party": "GPS-PBB",
+      "seat": "Kapit",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Works",
+        "ms": "Timbalan Menteri Kerja Raya"
+      },
+      "member": "Datuk Seri Dr. Haji Ahmad bin Haji Maslan",
+      "party": "BN-UMNO",
+      "seat": "Pontian",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Minister of Home Affairs",
+        "ms": "Menteri Dalam Negeri"
+      },
+      "member": "Datuk Seri Saifuddin Nasution bin Ismail",
+      "party": "PH-PKR",
+      "seat": "Senator",
+      "state": "-",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Home Affairs",
+        "ms": "Timbalan Menteri Dalam Negeri"
+      },
+      "member": "Datuk Seri Dr. Shamsul Anuar bin Haji Nasarah",
+      "party": "BN-UMNO",
+      "seat": "Lenggong",
+      "state": "Perak",
+      "otherOffice": null,
+      "since": "2022-12-10"
+    },
+    {
+      "role": {
+        "en": "Minister of Defence",
+        "ms": "Menteri Pertahanan"
+      },
+      "member": "Dato' Seri Haji Mohamed Khaled bin Nordin",
+      "party": "BN-UMNO",
+      "seat": "Kota Tinggi",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Defence",
+        "ms": "Timbalan Menteri Pertahanan"
+      },
+      "member": "Haji Adly bin Zahari",
+      "party": "PH-AMANAH",
+      "seat": "Alor Gajah",
+      "state": "Malacca",
+      "otherOffice": null,
+      "since": "2022-12-10"
+    },
+    {
+      "role": {
+        "en": "Minister of Science, Technology and Innovation",
+        "ms": "Menteri Sains, Teknologi dan Inovasi"
+      },
+      "member": "Datuk Chang Lih Kang",
+      "party": "PH-PKR",
+      "seat": "Tanjong Malim",
+      "state": "Perak",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Science, Technology and Innovation",
+        "ms": "Timbalan Menteri Sains, Teknologi dan Inovasi"
+      },
+      "member": "Dato' Dr. Mohammad Yusof bin Haji Apdal",
+      "party": "WARISAN",
+      "seat": "Lahad Datu",
+      "state": "Sabah",
+      "otherOffice": "Sabah State Assemblyman for Silam",
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Minister of Women, Family and Community Development",
+        "ms": "Menteri Pembangunan Wanita, Keluarga dan Masyarakat"
+      },
+      "member": "Dato' Sri Hajah Nancy binti Shukri",
+      "party": "GPS-PBB",
+      "seat": "Santubong",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Women, Family and Community Development",
+        "ms": "Timbalan Menteri Pembangunan Wanita, Keluarga dan Masyarakat"
+      },
+      "member": "Lim Hui Ying",
+      "party": "PH-DAP",
+      "seat": "Tanjong",
+      "state": "Penang",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Higher Education",
+        "ms": "Menteri Pendidikan Tinggi"
+      },
+      "member": "Dato' Seri Diraja Dr. Zambry bin Abdul Kadir",
+      "party": "BN-UMNO",
+      "seat": "Senator",
+      "state": "-",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Higher Education",
+        "ms": "Timbalan Menteri Pendidikan Tinggi"
+      },
+      "member": "Adam Adli bin Abdul Halim",
+      "party": "PH-PKR",
+      "seat": "Hang Tuah Jaya",
+      "state": "Malacca",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Tourism, Arts and Culture",
+        "ms": "Menteri Pelancongan, Seni dan Budaya"
+      },
+      "member": "Dato Sri Tiong King Sing",
+      "party": "GPS-PDP",
+      "seat": "Bintulu",
+      "state": "Sarawak",
+      "otherOffice": "Sarawak State Assemblyman for Dudong",
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Tourism, Arts and Culture",
+        "ms": "Timbalan Menteri Pelancongan, Seni dan Budaya"
+      },
+      "member": "Chiew Choon Man",
+      "party": "PH-PKR",
+      "seat": "Miri",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Communications",
+        "ms": "Menteri Komunikasi"
+      },
+      "member": "Dato' Seri Ahmad Fahmi bin Mohamed Fadzil",
+      "party": "PH-PKR",
+      "seat": "Lembah Pantai",
+      "state": "W.P. Kuala Lumpur",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Communications",
+        "ms": "Timbalan Menteri Komunikasi"
+      },
+      "member": "Teo Nie Ching",
+      "party": "PH-DAP",
+      "seat": "Kulai",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2022-12-10"
+    },
+    {
+      "role": {
+        "en": "Minister of Education",
+        "ms": "Menteri Pendidikan"
+      },
+      "member": "Datuk Seri Fadhlina binti Sidek",
+      "party": "PH-PKR",
+      "seat": "Nibong Tebal",
+      "state": "Penang",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Education",
+        "ms": "Timbalan Menteri Pendidikan"
+      },
+      "member": "Wong Kah Woh",
+      "party": "PH-DAP",
+      "seat": "Taiping",
+      "state": "Perak",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Minister of National Unity",
+        "ms": "Menteri Perpaduan Negara"
+      },
+      "member": "Datuk Aaron Ago anak Dagang",
+      "party": "GPS-PRS",
+      "seat": "Kanowit",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2022-12-03"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of National Unity",
+        "ms": "Timbalan Menteri Perpaduan Negara"
+      },
+      "member": "Yuneswaran a/l Ramaraj",
+      "party": "PH-PKR",
+      "seat": "Segamat",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Investment, Trade and Industry",
+        "ms": "Menteri Pelaburan, Perdagangan dan Industri"
+      },
+      "member": "Datuk Seri Johari bin Abdul Ghani",
+      "party": "BN-UMNO",
+      "seat": "Titiwangsa",
+      "state": "W.P. Kuala Lumpur",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Investment, Trade and Industry",
+        "ms": "Timbalan Menteri Pelaburan, Perdagangan dan Industri"
+      },
+      "member": "Sim Tze Tzin",
+      "party": "PH-PKR",
+      "seat": "Bayan Baru",
+      "state": "Penang",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Domestic Trade and Cost of Living",
+        "ms": "Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup"
+      },
+      "member": "Datuk Armizan bin Mohd Ali",
+      "party": "GRS",
+      "seat": "Papar",
+      "state": "Sabah",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Domestic Trade and Cost of Living",
+        "ms": "Timbalan Menteri Perdagangan Dalam Negeri dan Kos Sara Hidup"
+      },
+      "member": "Datuk Dr. Fuziah binti Salleh",
+      "party": "PH-PKR",
+      "seat": "Senator",
+      "state": "-",
+      "otherOffice": null,
+      "since": "2022-12-10"
+    },
+    {
+      "role": {
+        "en": "Minister of Digital",
+        "ms": "Menteri Digital"
+      },
+      "member": "Gobind Singh Deo s/o Karpal Singh",
+      "party": "PH-DAP",
+      "seat": "Damansara",
+      "state": "Selangor",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Digital",
+        "ms": "Timbalan Menteri Digital"
+      },
+      "member": "Datuk Wilson Ugak anak Kumbong",
+      "party": "GPS-PRS",
+      "seat": "Hulu Rajang",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Minister of Health",
+        "ms": "Menteri Kesihatan"
+      },
+      "member": "Datuk Seri Haji Dr. Dzulkefly bin Ahmad",
+      "party": "PH-AMANAH",
+      "seat": "Kuala Selangor",
+      "state": "Selangor",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Health",
+        "ms": "Timbalan Menteri Kesihatan"
+      },
+      "member": "Dato Hajah Hanifah Hajar binti Abdul Taib",
+      "party": "GPS-PBB",
+      "seat": "Mukah",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Finance II",
+        "ms": "Menteri Kewangan II"
+      },
+      "member": "Datuk Seri Amir Hamzah bin Azizan",
+      "party": "IND",
+      "seat": "Senator",
+      "state": "-",
+      "otherOffice": null,
+      "since": "2023-12-12"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Finance",
+        "ms": "Timbalan Menteri Kewangan"
+      },
+      "member": "Liew Chin Tong 刘镇东",
+      "party": "PH-DAP",
+      "seat": "Iskandar Puteri",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Entrepreneur and Cooperatives Development",
+        "ms": "Menteri Pembangunan Usahawan dan Koperasi"
+      },
+      "member": "Steven Sim Chee Keong",
+      "party": "PH-DAP",
+      "seat": "Bukit Mertajam",
+      "state": "Penang",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Entrepreneur and Cooperatives Development",
+        "ms": "Timbalan Menteri Pembangunan Usahawan dan Koperasi"
+      },
+      "member": "Datuk Mohamad bin Alamin",
+      "party": "BN-UMNO",
+      "seat": "Kimanis",
+      "state": "Sabah",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Agriculture and Commodities",
+        "ms": "Menteri Perladangan dan Komiditi"
+      },
+      "member": "Datuk Seri Dr. Noraini binti Ahmad",
+      "party": "BN-UMNO",
+      "seat": "Parit Sulong",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Agriculture and Commodities",
+        "ms": "Timbalan Menteri Perladangan dan Komiditi"
+      },
+      "member": "Dato' Sri Huang Tiong Sii",
+      "party": "GPS-SUPP",
+      "seat": "Sarikei",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Natural Resources and Environmental Sustainability",
+        "ms": "Menteri Sumber Asli dan Kelestarian Alam"
+      },
+      "member": "Dato' Sri Arthur Joseph Kurup",
+      "party": "BN-PBRS",
+      "seat": "Pensiangan",
+      "state": "Sabah",
+      "otherOffice": "Sabah State Assemblyman for Sook",
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Natural Resources and Environmental Sustainability",
+        "ms": "Timbalan Menteri Sumber Asli dan Kelestarian Alam"
+      },
+      "member": "Syed Ibrahim bin Syed Noh",
+      "party": "PH-PKR",
+      "seat": "Ledang",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Human Resources",
+        "ms": "Menteri Sumber Manusia"
+      },
+      "member": "Dato' Sri Ramanan Ramakrishnan",
+      "party": "PH-PKR",
+      "seat": "Sungai Buloh",
+      "state": "Selangor",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Human Resources",
+        "ms": "Timbalan Menteri Sumber Manusia"
+      },
+      "member": "Datuk Khairul Firdaus bin Akbar Khan",
+      "party": "GRS",
+      "seat": "Batu Sapi",
+      "state": "Sabah",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Economy",
+        "ms": "Menteri Ekonomi"
+      },
+      "member": "Haji Akmal Nasrullah bin Mohd Nasir",
+      "party": "PH-PKR",
+      "seat": "Johor Bahru",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Economy",
+        "ms": "Timbalan Menteri Ekonomi"
+      },
+      "member": "Dato' Indera Mohd Shahar bin Abdullah",
+      "party": "BN-UMNO",
+      "seat": "Paya Besar",
+      "state": "Pahang",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Youth and Sports",
+        "ms": "Menteri Belia dan Sukan"
+      },
+      "member": "Dr. Mohammed Taufiq bin Johari",
+      "party": "PH-PKR",
+      "seat": "Sungai Petani",
+      "state": "Kedah",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Youth and Sports",
+        "ms": "Timbalan Menteri Belia dan Sukan"
+      },
+      "member": "Mordi anak Bimol",
+      "party": "PH-DAP",
+      "seat": "Mas Gading",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Rural and Regional Development",
+        "ms": "Timbalan Menteri Kemajuan Desa dan Wilayah"
+      },
+      "member": "Datuk Hajah Rubiah binti Wang",
+      "party": "GPS-PBB",
+      "seat": "Kota Samarahan",
+      "state": "Sarawak",
+      "otherOffice": null,
+      "since": "2022-12-10"
+    },
+    {
+      "role": {
+        "en": "Deputy Minister of Energy and Water Transformation",
+        "ms": "Timbalan Menteri Peralihan Tenaga dan Air"
+      },
+      "member": "Dato' Sri Haji Abdul Rahman bin Haji Mohamad",
+      "party": "BN-UMNO",
+      "seat": "Lipis",
+      "state": "Pahang",
+      "otherOffice": null,
+      "since": "2025-12-17"
+    }
+  ]
+}

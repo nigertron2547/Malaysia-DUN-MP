@@ -1,0 +1,137 @@
+import React, { useMemo, useState } from 'react';
+import {
+  SafeAreaView, ScrollView, View, Text, TextInput, Pressable,
+} from 'react-native';
+import { StatusBar as ExpoStatusBar } from 'expo-status-bar';
+import './App.css';
+import parliamentData from './data/parliament.json';
+import dunData from './data/dun.json';
+
+const fmt = n => new Intl.NumberFormat('en-MY').format(n);
+const css = (...names) => ({ $$css: true, _: names.filter(Boolean).join(' ') });
+const unique = xs => [...new Set(xs.filter(Boolean))].sort((a,b)=>String(a).localeCompare(String(b)));
+const COPY = {
+  en: {
+    subtitle:'MALAYSIA · ELECTED REPRESENTATIVES', explorer:'DATA EXPLORER', eyebrow:'THE PEOPLE’S REPRESENTATIVES',
+    heroTitle:'Know who speaks\nfor your constituency.', heroCopy:'Explore the members of Malaysia’s Parliament and State Legislative Assemblies.',
+    heroFoot:'A clearer view of representation', parliamentTab:'Parliament', dunTab:'State Assemblies',
+    parliamentKicker:'THE 15TH DEWAN RAKYAT (19 DECEMBER 2022 - PRESENT)', dunKicker:'STATE LEGISLATIVE ASSEMBLIES',
+    parliamentTitle:'Information on the Members of the Dewan Rakyat', dunTitle:'Information on the Members of the DUN',
+    members:'Members', cabinet:'Cabinet', mpCount:'MEMBERS OF PARLIAMENT', dunCount:'ASSEMBLY MEMBERS',
+    seats:'ELECTORAL SEATS', assemblies:'STATE ASSEMBLIES', cabinetPosts:'CABINET POSTS', partyLabels:'PARTY LABELS',
+    searchCabinet:'Search ministers, roles, party...', search:'Search by name, seat, party or state...', allStates:'All states',
+    cabinetTitle:'Cabinet of Malaysia', representatives:'Representatives', record:'record', records:'records', matching:'matching',
+    sort:'NAME A—Z', noResults:'No representatives found', trySearch:'Try another name, seat or state.',
+    party:'PARTY', coalition:'COALITION', portfolio:'PORTFOLIO', office:'OFFICE', cabinetPortfolio:'CABINET PORTFOLIO',
+    independent:'Independent', footerCopy:'A public directory built from the supplied parliamentary and state assembly workbooks.',
+    freshness:'Data reflects the provided files and may not include later changes.'
+  },
+  ms: {
+    subtitle:'MALAYSIA · WAKIL RAKYAT DIPILIH', explorer:'PENEROKA DATA', eyebrow:'WAKIL RAKYAT ANDA',
+    heroTitle:'Kenali wakil yang\nbersuara untuk anda.', heroCopy:'Terokai ahli Dewan Rakyat dan Dewan Undangan Negeri di seluruh Malaysia.',
+    heroFoot:'Kenali perwakilan dengan lebih jelas', parliamentTab:'Dewan Rakyat', dunTab:'Dewan Undangan Negeri',
+    parliamentKicker:'DEWAN RAKYAT KE-15 (19 DISEMBER 2022 - KINI)', dunKicker:'DEWAN UNDANGAN NEGERI',
+    parliamentTitle:'Maklumat Ahli-ahli Dewan Rakyat', dunTitle:'Maklumat Ahli-ahli Dewan Undangan Negeri',
+    members:'Ahli', cabinet:'Kabinet', mpCount:'AHLI PARLIMEN', dunCount:'AHLI DEWAN UNDANGAN NEGERI',
+    seats:'KERUSI PILIHAN RAYA', assemblies:'DEWAN UNDANGAN NEGERI', cabinetPosts:'JAWATAN KABINET', partyLabels:'LABEL PARTI',
+    searchCabinet:'Cari menteri, jawatan atau parti...', search:'Cari nama, kawasan, parti atau negeri...', allStates:'Semua negeri',
+    cabinetTitle:'Kabinet Malaysia', representatives:'Wakil rakyat', record:'rekod', records:'rekod', matching:'sepadan dengan',
+    sort:'NAMA A—Z', noResults:'Tiada wakil ditemui', trySearch:'Cuba nama, kawasan atau negeri lain.',
+    party:'PARTI', coalition:'GABUNGAN', portfolio:'PORTFOLIO', office:'JAWATAN', cabinetPortfolio:'PORTFOLIO KABINET',
+    independent:'Bebas', footerCopy:'Direktori awam berdasarkan fail Parlimen dan Dewan Undangan Negeri yang diberikan.',
+    freshness:'Data berdasarkan fail yang diberikan dan mungkin tidak merangkumi perubahan terkini.'
+  }
+};
+
+function Pill({ children, tone = 'orange' }) {
+  return <View style={css('pill',`pill-${tone}`)}><Text style={css('pill-text')}>{children}</Text></View>;
+}
+
+function PersonCard({ person, isDun = false, t }) {
+  const roleText = isDun ? person.office : person.role?.[t.language];
+  return <View style={css("person-card")}>
+    <View style={css("card-top")}>
+      <View style={css("initial")}><Text style={css("initial-text")}>{(person.member || '?').split(' ').filter(Boolean).slice(-1)[0]?.[0] || '?'}</Text></View>
+      <View style={css("grow-min")}>
+        <Text style={css("person-name")} numberOfLines={2}>{person.member}</Text>
+        <Text style={css("seat-line")}>{person.code} {person.seat}{person.state ? `, ${person.state} ` : ''}</Text>
+      </View>
+    </View>
+    <View style={css("card-rule")} />
+    <View style={css("meta-row")}>
+      <View style={css("grow")}><Text style={css("meta-label")}>{t.party}</Text><Text style={css("meta-value")}>{person.party || t.independent}</Text></View>
+      {person.coalition ? <View style={css("grow")}><Text style={css("meta-label")}>{t.coalition}</Text><Text style={css("meta-value")} numberOfLines={1}>{person.coalition}</Text></View> : null}
+    </View>
+    {roleText ? <View style={css("office-box")}><Text style={css("office-label")}>{isDun ? t.portfolio : t.office}</Text><Text style={css("office-text")} numberOfLines={3}>{roleText}</Text></View> : null}
+  </View>;
+}
+
+export default function App() {
+  const [tab,setTab] = useState('Parliament');
+  const [query,setQuery] = useState('');
+  const [stateFilter,setStateFilter] = useState('All states');
+  const [mode,setMode] = useState('Members');
+  const [lang,setLang] = useState('en');
+  const t = {...COPY[lang],language:lang};
+  const data = tab === 'Parliament' ? parliamentData.members : dunData;
+  const cabinet = parliamentData.cabinet;
+  const states = useMemo(()=>[t.allStates,...unique(data.map(p=>p.state))],[data,t.allStates]);
+  const displayed = useMemo(()=>{
+    const q=query.trim().toLowerCase();
+    return data.filter(p => (stateFilter===t.allStates||p.state===stateFilter) &&
+      (!q || [p.member,p.seat,p.state,p.party,p.code,p.coalition,p.role?.en,p.role?.ms].filter(Boolean).some(v=>String(v).toLowerCase().includes(q))));
+  },[data,query,stateFilter,t.allStates]);
+  const partyCount = unique(data.map(p=>p.party)).length;
+  const visible = tab === 'Parliament' && mode === 'Cabinet' ? cabinet.filter(p=>!query || [p.member,p.role?.en,p.role?.ms,p.party,p.seat].filter(Boolean).some(v=>String(v).toLowerCase().includes(query.toLowerCase()))) : displayed;
+
+  const selectTab = next => { setTab(next); setMode('Members'); setStateFilter(t.allStates); setQuery(''); };
+  return <SafeAreaView style={css("safe")}>
+    <ExpoStatusBar style="dark" />
+    <ScrollView style={css("page-scroll")} keyboardShouldPersistTaps="handled">
+    <View style={css("page")}>
+      <View style={css("header")}>
+        <View style={css("brand-mark")}><Text style={css("brand-mark-text")}>SR</Text></View>
+        <View style={css('brand-copy')}><Text style={css("brand")}>SUARA RAKYAT</Text><Text style={css("brand-sub")}>{t.subtitle}</Text></View>
+        <Pressable accessibilityRole="button" accessibilityLabel={lang==='en'?'Tukar bahasa ke Bahasa Melayu':'Switch language to English'} onPress={()=>{const next=lang==='en'?'ms':'en';setLang(next);setStateFilter(current=>current===COPY[lang].allStates?COPY[next].allStates:current)}} style={css("language-button")}><Text style={css("language-text")}>{lang==='en'?'BM':'EN'}</Text></Pressable>
+        <View style={css("live")}><View style={css("live-dot")}/><Text style={css("live-text")}>{t.explorer}</Text></View>
+      </View>
+
+      <View style={css("hero")}>
+        <View style={css("hero-text-wrap")}>
+          <Text style={css("eyebrow")}>{t.eyebrow}</Text>
+          <Text style={css("hero-title")}>{t.heroTitle}</Text>
+          <Text style={css("hero-copy")}>{t.heroCopy}</Text>
+        </View>
+      </View>
+
+      <View style={css("tabs")}>
+        {[t.parliamentTab,t.dunTab].map((name,i)=><Pressable key={name} onPress={()=>selectTab(i===0?'Parliament':'DUN')} style={css('tab',tab===(i===0?'Parliament':'DUN')&&'tab-active')}>
+          <Text style={css('tab-num',tab===(i===0?'Parliament':'DUN')&&'tab-num-active')}>{`0${i+1}`}</Text><Text style={css('tab-text',tab===(i===0?'Parliament':'DUN')&&'tab-text-active')}>{name}</Text>
+        </Pressable>)}
+      </View>
+
+      <View style={css("section-intro")}>
+        <View style={css("grow")}><Text style={css("section-kicker")}>{tab==='Parliament'?t.parliamentKicker:t.dunKicker}</Text><Text style={css("section-title")}>{tab==='Parliament'?t.parliamentTitle:t.dunTitle}</Text></View>
+        <View style={css("source-tag")}><View style={css("source-dot")}/><Text style={css("source-text")}>{t.source}</Text></View>
+      </View>
+
+      {tab==='Parliament' ? <View style={css('mode-switch')}>{['Members','Cabinet'].map(m=><Pressable onPress={()=>{setMode(m);setStateFilter(t.allStates)}} key={m} style={css('mode-button',mode===m&&'mode-active')}><Text style={css('mode-text',mode===m&&'mode-text-active')}>{m==='Members'?t.members:t.cabinet}</Text>{m==='Members'&&<Text style={css('mode-count',mode===m&&'mode-text-active')}>{fmt(parliamentData.members.length)}</Text>}</Pressable>)}</View> : null}
+
+      <View style={css("stats")}>
+        <View style={css("stat")}><Text style={css("stat-value")}>{fmt(tab==='Parliament'?parliamentData.members.length:dunData.length)}</Text><Text style={css("stat-label")}>{tab==='Parliament'?t.mpCount:t.dunCount}</Text></View>
+        <View style={css("stat-divider")}/>
+        <View style={css("stat")}><Text style={css("stat-value")}>{tab==='Parliament'?'222':String(unique(dunData.map(p=>p.state)).length).padStart(2,'0')}</Text><Text style={css("stat-label")}>{tab==='Parliament'?t.seats:t.assemblies}</Text></View>
+        <View style={css("stat-divider")}/>
+        <View style={css("stat")}><Text style={css("stat-value")}>{mode==='Cabinet'&&tab==='Parliament'?fmt(cabinet.length):String(partyCount).padStart(2,'0')}</Text><Text style={css("stat-label")}>{mode==='Cabinet'&&tab==='Parliament'?t.cabinetPosts:t.partyLabels}</Text></View>
+      </View>
+
+      <View style={css("search-wrap")}><Text style={css("search-icon")}>⌕</Text><TextInput value={query} onChangeText={setQuery} placeholder={tab==='Parliament'&&mode==='Cabinet'?t.searchCabinet:t.search} placeholderTextColor="#A89989" style={css("search")} /></View>
+      {!(tab==='Parliament'&&mode==='Cabinet') ? <ScrollView horizontal style={css('filters')} showsHorizontalScrollIndicator={false}>{states.map(s=><Pressable key={s} onPress={()=>setStateFilter(s)} style={css('filter-chip',stateFilter===s&&'filter-chip-active')}><Text style={css('filter-text',stateFilter===s&&'filter-text-active')}>{s}</Text></Pressable>)}</ScrollView> : null}
+
+      <View style={css("list-heading")}><View><Text style={css("list-title")}>{tab==='Parliament'&&mode==='Cabinet'?t.cabinetTitle:stateFilter===t.allStates?t.representatives:stateFilter}</Text><Text style={css("list-sub")}>{fmt(visible.length)} {visible.length===1?t.representative:t.representatives} {query?`${t.matching} “${query}”`:''}</Text></View><Text style={css("sort-label")}>{t.sort}</Text></View>
+      {visible.length ? <View style={css('grid')}>{visible.map((p,i)=>tab==='Parliament'&&mode==='Cabinet'?<View key={`${p.member}-${i}`} style={css('person-card')}><View style={css('card-top')}><View style={css('initial','initial-gold')}><Text style={css('initial-text','initial-gold-text')}>{p.member?.[0]||'M'}</Text></View><View style={css('grow-min')}><Text style={css('person-name')} numberOfLines={2}>{p.member}</Text><Text style={css('seat-line')}>{p.seat}{p.state?`, ${p.state}`:''}</Text></View><Pill tone="green">{p.party||t.cabinet}</Pill></View><View style={css('office-box')}><Text style={css('office-label')}>{t.cabinetPortfolio}</Text><Text style={css('office-text')}>{p.role?.[lang]||''}</Text>{p.otherOffice?<Text style={css('office-text')}>{p.otherOffice}</Text>:null}</View></View>:<PersonCard key={`${p.code}-${i}`} person={p} isDun={tab==='DUN'} t={t}/>)}</View> : <View style={css('empty')}><Text style={css('empty-icon')}>⌕</Text><Text style={css('empty-title')}>{t.noResults}</Text><Text style={css('empty-copy')}>{t.trySearch}</Text></View>}
+      <View style={css("footer")}><Text style={css("footer-title")}>SUARA RAKYAT</Text><Text style={css("footer-copy")}>{t.footerCopy}</Text><Text style={css("footer-note")}>{t.freshness}</Text></View>
+    </View>
+    </ScrollView>
+  </SafeAreaView>;
+}

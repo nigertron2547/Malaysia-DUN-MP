@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "Suara Rakyat",
+    "slug": "suara-rakyat",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": { "backgroundColor": "#f7f1e8" },
+    "web": { "bundler": "metro" }
+  }
+}
