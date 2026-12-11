@@ -7,7 +7,8 @@
     "start": "expo start",
     "web": "expo start --web",
     "android": "expo start --android",
-    "ios": "expo start --ios"
+    "ios": "expo start --ios",
+    "format": "prettier --write App.js App.css app.json package.json README.md"
   },
   "dependencies": {
     "@expo/metro-runtime": "~5.0.5",
@@ -19,6 +20,7 @@
     "react-native-web": "0.20.0"
   },
   "devDependencies": {
-    "@babel/core": "^7.25.2"
+    "@babel/core": "^7.25.2",
+    "prettier": "^3.10.2"
   }
 }
