@@ -68,7 +68,7 @@ const COPY = {
     cabinetPortfolio: "CABINET PORTFOLIO",
     independent: "Independent",
     footerCopy: "2026 © MYWAKIL.",
-    freshness: "Data last updated on 11/12/2026",
+    freshness: "Data last updated on 13/12/2026",
   },
   ms: {
     subtitle: "WAKIL-WAKIL RAKYAT PILIHAN ANDA, DI SATU TEMPAT.",
@@ -109,7 +109,7 @@ const COPY = {
     cabinetPortfolio: "PORTFOLIO KABINET",
     independent: "Bebas",
     footerCopy: "2026 © MYWAKIL.",
-    freshness: "Data dikemas kini pada 11/12/2026",
+    freshness: "Data dikemas kini pada 13/12/2026",
   },
 };
 

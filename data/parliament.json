@@ -2119,7 +2119,10 @@
       "party": "Democratic Action Party (DAP)",
       "elected": "2018-05-09",
       "coalition": null,
-      "role": null
+      "role": {
+        "en": "Sarawak State Assembly Member for Q11 Batu Lintang, P195 Bandar Kuching",
+        "ms": "ADUN Sarawak bagi Q11 Batu Lintang, P195 Bandar Kuching"
+      }
     },
     {
       "code": "P196",
@@ -2129,10 +2132,7 @@
       "party": "Democratic Action Party (DAP)",
       "elected": "2018-05-09",
       "coalition": null,
-      "role": {
-        "en": "Leader of the Opposition in the Sarawak State Legislative Assembly; State Assembly Member for Padungan, Sarawak",
-        "ms": "Ketua Pembangkang Dewan Undangan Negeri Sarawak, ADUN Sarawak bagi Padungan"
-      }
+      "role": null
     },
     {
       "code": "P197",
@@ -2256,8 +2256,8 @@
       "elected": "2022-11-19",
       "coalition": null,
       "role": {
-        "en": "Deputy Minister of Agriculture and Commodities; State Assembly Member for Repok, Sarawak",
-        "ms": "Timbalan Menteri Perladangan dan Komiditi, ADUN Sarawak bagi Repok"
+        "en": "Deputy Minister of Agriculture and Commodities; Sarawak State Assembly Member for Q45 Repok, P208 Sarikei",
+        "ms": "Timbalan Menteri Perladangan dan Komiditi; ADUN Sarawak bagi Q45 Repok, P208 Sarikei"
       }
     },
     {
@@ -2268,7 +2268,10 @@
       "party": "PBM",
       "elected": "2018-05-09",
       "coalition": null,
-      "role": null
+      "role": {
+        "en": "Sarawak State Assembly Member for Q61 Pelagus, P215 Kapit",
+        "ms": "ADUN Sarawak bagi Q61 Pelagus, P215 Kapit"
+      }
     },
     {
       "code": "P210",
@@ -2280,7 +2283,7 @@
       "coalition": null,
       "role": {
         "en": "Minister of National Unity",
-        "ms": "Menteri Perpaduan Negera"
+        "ms": "Menteri Perpaduan Negara"
       }
     },
     {
@@ -2364,8 +2367,8 @@
       "elected": "1999-11-29",
       "coalition": null,
       "role": {
-        "en": "Minister of Tourism, Arts and Culture; State Assembly Member for Dudong, Sarawak",
-        "ms": "Menteri Pelancongan, Seni dan Budaya, ADUN Sarawak bagi Dudong"
+        "en": "Minister of Tourism, Arts and Culture; Sarawak State Assembly Member for Q52 Dudong, P211 Lanang",
+        "ms": "Menteri Pelancongan, Seni dan Budaya; ADUN Sarawak bagi Q52 Dudong, P211 Lanang"
       }
     },
     {
@@ -2991,18 +2994,6 @@
       "state": "Sarawak",
       "otherOffice": null,
       "since": "2025-12-17"
-    },
-    {
-      "role": {
-        "en": "Minister of Finance II",
-        "ms": "Menteri Kewangan II"
-      },
-      "member": "Datuk Seri Amir Hamzah bin Azizan",
-      "party": "IND",
-      "seat": "Senator",
-      "state": "",
-      "otherOffice": null,
-      "since": "2023-12-12"
     },
     {
       "role": {

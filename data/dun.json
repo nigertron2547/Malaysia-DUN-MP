@@ -5274,7 +5274,7 @@
     "state": "Sabah",
     "seat": "-",
     "parliamentarySeat": "-",
-    "member": "Chin Shu Ying 陈俗仁",
+    "member": "Chin Shu Ying",
     "party": "Liberal Democratic Party (LDP)",
     "office": null,
     "coalition": null
@@ -5284,7 +5284,7 @@
     "state": "Sabah",
     "seat": "-",
     "parliamentarySeat": "-",
-    "member": "Grace Lee Li Mei 李莉咪",
+    "member": "Grace Lee Li Mei",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
     "coalition": null
@@ -5294,7 +5294,7 @@
     "state": "Sabah",
     "seat": "-",
     "parliamentarySeat": "-",
-    "member": "Roger Chin Ken Fong ",
+    "member": "Roger Chin Ken Fong",
     "party": "IND",
     "office": null,
     "coalition": null
@@ -5314,10 +5314,10 @@
     "state": "Sarawak",
     "seat": "Tasik Biru",
     "parliamentarySeat": "Mas Gading",
-    "member": "Datuk Henry Harry anak Jinep",
+    "member": "Datuk Henry @ Harry anak Jinep",
     "party": "Progressive Democratic Party (PDP)",
     "office": "Timbalan Menteri Pengangkutan",
-    "coalition": "Pakatan Harapan (PH)"
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q03",
@@ -5327,7 +5327,7 @@
     "member": "Azizul Annuar bin Adenan",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": "IND"
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q04",
@@ -5337,7 +5337,7 @@
     "member": "Datuk Dr. Haji Abdul Rahman bin Haji Junaidi",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri di Jabatan Premier (DBKU, Hal Ehwal Islam dan Penyelaras Projek untuk Agensi Pembangunan Wilayah)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q05",
@@ -5347,7 +5347,7 @@
     "member": "Datuk Dr. Haji Hazland bin Abang Hipni",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Tenaga dan Kelestarian Alam",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q06",
@@ -5357,7 +5357,7 @@
     "member": "Fazzrudin bin Abdul Rahman",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q07",
@@ -5367,7 +5367,7 @@
     "member": "Datuk Hajah Sharifah Hasidah binti Sayeed Aman Ghazali",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri di Jabatan Premier (Undang-undang, MA63 dan Hubungan Negeri-Persekutuan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q08",
@@ -5377,17 +5377,17 @@
     "member": "Datuk Ibrahim bin Haji Baki",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Utiliti dan Telekomunikasi (Utiliti)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q09",
     "state": "Sarawak",
     "seat": "Padungan",
     "parliamentarySeat": "Bandar Kuching",
-    "member": "Chong Chien Jen",
+    "member": "Michael Kong Feng Nian",
     "party": "Democratic Action Party (DAP)",
-    "office": "Ketua Pembangkang, Ahli Parlimen P196 Stampin",
-    "coalition": null
+    "office": null,
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "Q10",
@@ -5397,17 +5397,17 @@
     "member": "Violet Wong Wui Wui",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "Q11",
     "state": "Sarawak",
     "seat": "Batu Lintang",
     "parliamentarySeat": "Bandar Kuching",
-    "member": "See Chee How",
-    "party": "IND",
-    "office": null,
-    "coalition": null
+    "member": "Dr. Kelvin Yii Lee Wuen",
+    "party": "Democratic Action Party (DAP)",
+    "office": "Member of the Dewan Rakyat for P195 Bandar Kuching",
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "Q12",
@@ -5417,7 +5417,7 @@
     "member": "Yap Yau Sin",
     "party": "Sarawak United People's Party (SUPP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q13",
@@ -5427,7 +5427,7 @@
     "member": "Lo Khere Chiang",
     "party": "Sarawak United People's Party (SUPP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q14",
@@ -5437,7 +5437,7 @@
     "member": "Prof. Datuk Amar Dr. Sim Kui Hian",
     "party": "Sarawak United People's Party (SUPP)",
     "office": "Timbalan Premier, Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q15",
@@ -5447,17 +5447,17 @@
     "member": "Dato Sri Abdul Karim bin Rahman Hamzah",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Menteri Pelancongan, Industri Kreatif dan Seni Persembahan, Menteri Pembangunan Belia, Sukan dan Usahawan",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q16",
     "state": "Sarawak",
     "seat": "Muara Tuang",
     "parliamentarySeat": "Kota Samarahan",
-    "member": "Idris bin Buang",
+    "member": "Dayang Nurfizawati binti Abang Abdul Karim",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q17",
@@ -5467,7 +5467,7 @@
     "member": "Hamzah bin Brahim",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q18",
@@ -5477,7 +5477,7 @@
     "member": "Miro anak Simuh",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q19",
@@ -5487,7 +5487,7 @@
     "member": "Datuk Dr. Jerip anak Susil",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Pengangkutan",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q20",
@@ -5497,7 +5497,7 @@
     "member": "Dato Sri Roland Sagah Wee Inn",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Menteri Pendidikan, Inovasi dan Pembangunan Bakat",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q21",
@@ -5507,7 +5507,7 @@
     "member": "Simon Sinang anak Bada",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q22",
@@ -5517,7 +5517,7 @@
     "member": "Datuk Maclaine @ Martin Ben",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah (Pembangunan Wilayah)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q23",
@@ -5527,7 +5527,7 @@
     "member": "John anak Ilus",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q24",
@@ -5537,17 +5537,17 @@
     "member": "Datuk Ir. Aidel bin Lariwoo",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Pembangunan Infrastruktur dan Pelabuhan (Pembangunan Infrastruktur)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q25",
     "state": "Sarawak",
     "seat": "Simunjan",
     "parliamentarySeat": "Batang Sadong",
-    "member": "Awla bin Dris",
+    "member": "Yussuf bin Chik",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q26",
@@ -5557,7 +5557,7 @@
     "member": "Tan Sri Datuk Patinggi Abang Abdul Rahman Zohari bin Tun Abang Openg",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Premier, Menteri Kewangan dan Ekonomi Baharu I, Menteri Sumber Asli dan Pembangunan Bandar I, Menteri Tenaga dan Kelestarian Alam",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q27",
@@ -5567,7 +5567,7 @@
     "member": "Dato Sri Haji Julaihi bin Haji Narawi",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Menteri Utiliti dan Telekomunikasi",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q28",
@@ -5577,17 +5577,17 @@
     "member": "Dayang Noorazah binti Awang Sohor",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q29",
     "state": "Sarawak",
     "seat": "Beting Maro",
     "parliamentarySeat": "Batang Lupar",
-    "member": "Razaili bin Gapor",
+    "member": "Awang Nashfarini bin Awang Sarbini",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q30",
@@ -5597,7 +5597,7 @@
     "member": "Datuk Snowdan Donald Lawan",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": "Timbalan Menteri Pelancongan, Industri Kreatif dan Seni Persembahan (Industri Kreatif dan Seni Persembahan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q31",
@@ -5607,17 +5607,17 @@
     "member": "Mong anak Dagang",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q32",
     "state": "Sarawak",
     "seat": "Simanggang",
     "parliamentarySeat": "Sri Aman",
-    "member": "Datuk Francis Harden anak Hollis",
+    "member": "Leonard Libau anak Anol",
     "party": "Sarawak United People's Party (SUPP)",
     "office": "Timbalan Menteri Pendidikan, Inovasi dan Pembangunan Bakan (Pembangunan Bakan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q33",
@@ -5627,7 +5627,7 @@
     "member": "Johnical Rayong anak Ngipa",
     "party": "Progressive Democratic Party (PDP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q34",
@@ -5637,7 +5637,7 @@
     "member": "Datuk Dr. Malcolm Mussen anak Lamoh",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": "Timbalan Menteri Perdagangan Antarabangsa dan Pelaburan",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q35",
@@ -5647,7 +5647,7 @@
     "member": "Datuk Ricky @ Mohammad Razi bin Sitam",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti (Pembangunan Kesejahteraan Komuniti)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q36",
@@ -5657,7 +5657,7 @@
     "member": "Datuk Gerald Rentap Jabu",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Pembangunan Belia, Sukan dan Usahawan (Pembangunan Belia dan Sukan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q37",
@@ -5667,7 +5667,7 @@
     "member": "Datuk Amar Douglas Uggah Embas",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Premier, Menteri Kewangan dan Ekonomi Baharu II, Menteri Infrastruktur dan Pembangunan Pelabuhan",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q38",
@@ -5677,7 +5677,7 @@
     "member": "Mohamad bin Duri",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q39",
@@ -5687,17 +5687,17 @@
     "member": "Friday anak Belik",
     "party": "Progressive Democratic Party (PDP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q40",
     "state": "Sarawak",
     "seat": "Kabong",
     "parliamentarySeat": "Saratok",
-    "member": "Mohd Chee bin Kadir",
+    "member": "Nor-E-Fadzwie bin Salleh",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q41",
@@ -5707,7 +5707,7 @@
     "member": "Datuk Haji Talif @ Len bin Salleh",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Sumber Asli dan Pembangunan Bandar",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q42",
@@ -5717,7 +5717,7 @@
     "member": "Datuk Abdullah bin Haji Saidol",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri di Jabatan Premier (Hal Ehwal Korporat dan UKAS)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q43",
@@ -5727,7 +5727,7 @@
     "member": "Mohd Safiee bin Ahmad",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q44",
@@ -5737,7 +5737,7 @@
     "member": "Dato Murshid Diraja Dr. Juanda Jaya",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri di Jabatan Premier (Integriti dan Ombudsman)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q45",
@@ -5747,7 +5747,7 @@
     "member": "Dato' Sri Huang Tiong Sii",
     "party": "Sarawak United People's Party (SUPP)",
     "office": "Ahli Parlimen P208 Sarikei, Timbalan Menteri Perladangan dan Komiditi",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q46",
@@ -5757,7 +5757,7 @@
     "member": "Datuk Ding Kuong Hiing",
     "party": "Sarawak United People's Party (SUPP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q47",
@@ -5767,7 +5767,7 @@
     "member": "William Mawan anak Ikom",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q48",
@@ -5777,7 +5777,7 @@
     "member": "Rolland Duat anak Jubin",
     "party": "Progressive Democratic Party (PDP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q49",
@@ -5785,9 +5785,9 @@
     "seat": "Ngemah",
     "parliamentarySeat": "Kanowit",
     "member": "Anyi anak Jana",
-    "party": "Parti Rakyat Sarawak (PRS)",
+    "party": "IND",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "Q50",
@@ -5797,7 +5797,7 @@
     "member": "Allan Siden anak Gramong",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q51",
@@ -5807,7 +5807,7 @@
     "member": "Joseph Chieng Jin Ek",
     "party": "Sarawak United People's Party (SUPP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q52",
@@ -5817,17 +5817,17 @@
     "member": "Dato' Sri Tiong King Sing",
     "party": "Progressive Democratic Party (PDP)",
     "office": "Ahli Parlimen P217 Bintulu, Menteri Pelancongan, Seni dan Budaya",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q53",
     "state": "Sarawak",
     "seat": "Bawang Assan",
     "parliamentarySeat": "Sibu",
-    "member": "Dato Sri Wong Soon Koh",
+    "member": "Kelvin Lau Kor Jie",
     "party": "Progressive Democratic Party (PDP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q54",
@@ -5837,7 +5837,7 @@
     "member": "Datuk Michael Tiang Ming Tee",
     "party": "Sarawak United People's Party (SUPP)",
     "office": "Timbalan Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan (Kerajaan Tempatan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q55",
@@ -5847,7 +5847,7 @@
     "member": "Datuk Dr. Haji Annuar bin Rapaee",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Pendidikan, Inovasi dan Pembangunan Bakan (Pendidikan dan Inovasi)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q56",
@@ -5857,7 +5857,7 @@
     "member": "Dato Sri Hajah Fatimah Ting binti Abdullah",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q57",
@@ -5867,7 +5867,7 @@
     "member": "Royston bin Valentine",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q58",
@@ -5877,7 +5877,7 @@
     "member": "Abdul Yakub bin Arbi",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q59",
@@ -5887,7 +5887,7 @@
     "member": "Christopher Gira anak Sambang",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q60",
@@ -5897,17 +5897,17 @@
     "member": "John Sikie anak Tayai",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": "Menteri di Jabatan Premier",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q61",
     "state": "Sarawak",
     "seat": "Pelagus",
     "parliamentarySeat": "Kapit",
-    "member": "Wilson Nyabong Ijang",
-    "party": "Parti Rakyat Sarawak (PRS)",
-    "office": null,
-    "coalition": null
+    "member": "Datuk Larry Sng Wei Shien",
+    "party": "Parti Bangsa Malaysia (PBM)",
+    "office": "Member of the Dewan Rakyat for P209 Julau",
+    "coalition": "N/A"
   },
   {
     "code": "Q62",
@@ -5917,7 +5917,7 @@
     "member": "Lidam anak Assan",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q63",
@@ -5927,7 +5927,7 @@
     "member": "Datuk Jefferson Jamit anak Unyat",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri di Jabatan Premier (Undang-undang dan Adat Istiadat Orang Asli)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q64",
@@ -5937,7 +5937,7 @@
     "member": "Nicholas Kudi anak Jantai Masing",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q65",
@@ -5947,7 +5947,7 @@
     "member": "Datuk Liwan Lagang",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": "Timbalan Menteri Utiliti dan Telekomunikasi (Telekomunikasi)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q66",
@@ -5957,7 +5957,7 @@
     "member": "Kennedy Chukpai anak Ugon",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q67",
@@ -5967,7 +5967,7 @@
     "member": "Iskandar bin Turkee",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q68",
@@ -5977,7 +5977,7 @@
     "member": "Johnny Pang Leong Ming",
     "party": "Sarawak United People's Party (SUPP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q69",
@@ -5987,7 +5987,7 @@
     "member": "Dato Sri Dr. Stephen Rundi anak Utom",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q70",
@@ -5997,17 +5997,17 @@
     "member": "Datuk Majang anak Renggi",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": "Timbalan Menteri Pembangunan Infrastruktur dan Pelabuhan (Pembangunan Pelabuhan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q71",
     "state": "Sarawak",
     "seat": "Bekenu",
     "parliamentarySeat": "Sibuti",
-    "member": "Datuk Hajah Rosey binti Haji Yunus",
+    "member": "Nurfatin Syafawani binti Tahamat",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti (Pembangunan Wanita dan Kanak-kanak)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q72",
@@ -6017,7 +6017,7 @@
     "member": "Datuk Dr. Ripin bin Lamat",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Pembangunan Belia, Sukan dan Usahawan (Pembangunan Usahawan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q73",
@@ -6027,7 +6027,7 @@
     "member": "Datuk Sebastian Ting Chiew Yew",
     "party": "Sarawak United People's Party (SUPP)",
     "office": "Timbalan Menteri Pelancongan, Industri Kreatif dan Seni Persembahan (Pelancongan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q74",
@@ -6037,7 +6037,7 @@
     "member": "Adam Yii Siew Sang",
     "party": "Sarawak United People's Party (SUPP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q75",
@@ -6047,7 +6047,7 @@
     "member": "Dato Sri Lee Kim Shin",
     "party": "Sarawak United People's Party (SUPP)",
     "office": "Menteri Pengangkutan",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q76",
@@ -6057,7 +6057,7 @@
     "member": "Datuk Dr. Penguang anak Manggil",
     "party": "Progressive Democratic Party (PDP)",
     "office": "Timbalan Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan (Kesihatan Awam dan Perumahan)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q77",
@@ -6067,7 +6067,7 @@
     "member": "Dennis Ngau",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q78",
@@ -6077,7 +6077,7 @@
     "member": "Datuk Gerawat Gala",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri di Jabatan Premier (Buruh, Imigresen dan Pemantauan Projek)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q79",
@@ -6087,17 +6087,17 @@
     "member": "Datuk Dr. Haji Abdul Rahman bin Haji Ismail",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah (Pemodenan Pertanian)",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q80",
     "state": "Sarawak",
     "seat": "Batu Danau",
     "parliamentarySeat": "Limbang",
-    "member": "Paulus Palu anak Gumbang",
+    "member": "Jack anak Liam",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q81",
@@ -6107,7 +6107,7 @@
     "member": "Baru Bian",
     "party": "Progressive Democratic Party (PDP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
     "code": "Q82",
@@ -6117,6 +6117,6 @@
     "member": "Datuk Amar Haji Awang Tengah bin Ali Hasan",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": "Timbalan Premier, Menteri Sumber Asli dan Pembangunan Bandar II, Menteri Perdagangan Antarabangsa, Industri dan Pelaburan",
-    "coalition": null
+    "coalition": "Gabungan Parti Sarawak (GPS)"
   }
 ]
