@@ -18,6 +18,14 @@ const unique = (xs) =>
   [...new Set(xs.filter(Boolean))].sort((a, b) =>
     String(a).localeCompare(String(b)),
   );
+const localizedValue = (value, language) =>
+  value && typeof value === "object"
+    ? value[language] || value.en || value.ms || ""
+    : value || "";
+const localizedValues = (value) =>
+  value && typeof value === "object"
+    ? [value.en, value.ms].filter(Boolean)
+    : [value].filter(Boolean);
 const getCabinetPartyTone = (label) => {
   const party = String(label || "").toUpperCase();
   if (party.includes("PH")) return "ph";
@@ -27,6 +35,20 @@ const getCabinetPartyTone = (label) => {
   if (party.includes("GRS")) return "grs";
   if (party.includes("WARISAN")) return "warisan";
   return "green";
+};
+const getAbbreviation = (value) => {
+  if (!value) return "";
+  const text = String(value).trim();
+  const match = text.match(/\(([^()]+)\)\s*$/);
+  return match ? match[1] : text;
+};
+const getMemberPartyLabel = (person) => {
+  const coalition = getAbbreviation(person.coalition);
+  const party = getAbbreviation(person.party);
+  if (coalition && coalition !== "N/A" && party) {
+    return `${coalition} · ${party}`;
+  }
+  return party || coalition;
 };
 const COPY = {
   en: {
@@ -52,13 +74,13 @@ const COPY = {
     partyLabels: "PARTIES",
     searchCabinet: "Search ministers, roles, party...",
     search: "Search by name, seat, party or state...",
-    allStates: "All states",
+    allStates: "All States and Federal Territories",
     cabinetTitle: "Cabinet of Malaysia",
+    representative: "Representative",
     representatives: "Representatives",
     record: "record",
     records: "records",
     matching: "matching",
-    sort: "NAME A—Z",
     noResults: "No representatives found",
     trySearch: "Try another name, seat or state.",
     party: "PARTY",
@@ -69,11 +91,13 @@ const COPY = {
     independent: "Independent",
     footerCopy: "2026 © MYWAKIL.",
     freshness: "Data last updated on 13/12/2026",
+    sinceLabel: "Since",
+    vacatedLabel: "Vacated since",
   },
   ms: {
     subtitle: "WAKIL-WAKIL RAKYAT PILIHAN ANDA, DI SATU TEMPAT.",
     eyebrow: "WAKIL RAKYAT ANDA",
-    heroTitle: "Kenali wakil yang\nbersuara untuk anda.",
+    heroTitle: "Kenali wakil yang bersuara untuk anda.",
     heroCopy:
       "Terokai ahli Dewan Rakyat dan Dewan Undangan Negeri di seluruh Malaysia.",
     heroFoot: "Kenali perwakilan dengan lebih jelas",
@@ -93,13 +117,13 @@ const COPY = {
     partyLabels: "PARTI",
     searchCabinet: "Cari menteri, jawatan atau parti...",
     search: "Cari nama, kawasan, parti atau negeri...",
-    allStates: "Semua negeri",
+    allStates: "Semua Negeri dan Wilayah Persekutuan",
     cabinetTitle: "Kabinet Malaysia",
+    representative: "Wakil rakyat",
     representatives: "Wakil rakyat",
     record: "rekod",
     records: "rekod",
     matching: "sepadan dengan",
-    sort: "NAMA A—Z",
     noResults: "Tiada wakil ditemui",
     trySearch: "Cuba nama, kawasan atau negeri lain.",
     party: "PARTI",
@@ -110,6 +134,8 @@ const COPY = {
     independent: "Bebas",
     footerCopy: "2026 © MYWAKIL.",
     freshness: "Data dikemas kini pada 13/12/2026",
+    sinceLabel: "Sejak",
+    vacatedLabel: "Dikosongkan sejak",
   },
 };
 
@@ -132,10 +158,28 @@ function PersonCard({ person, isDun = false, t }) {
           </Text>
           <Text style={css("seat-line")}>
             {person.code} {person.seat}
-            {person.state ? `, ${person.state} ` : ""} <br />
-            {person.elected ? `Since ${person.elected}` : ""}
+            {person.state
+              ? `, ${localizedValue(person.state, t.language)} `
+              : ""}{" "}
+            <br />
+            {person.elected
+              ? `${t.sinceLabel} ${person.elected}`
+              : person.vacated
+                ? `${t.vacatedLabel} ${person.vacated}`
+                : ""}
           </Text>
         </View>
+        {!isDun ? (
+          <Pill
+            tone={getCabinetPartyTone(
+              person.coalition && person.coalition !== "N/A"
+                ? person.coalition
+                : person.party,
+            )}
+          >
+            {getMemberPartyLabel(person)}
+          </Pill>
+        ) : null}
       </View>
       <View style={css("card-rule")} />
       <View style={css("meta-row")}>
@@ -169,26 +213,32 @@ function PersonCard({ person, isDun = false, t }) {
 export default function App() {
   const [tab, setTab] = useState("Parliament");
   const [query, setQuery] = useState("");
-  const [stateFilter, setStateFilter] = useState("All states");
+  const [stateFilter, setStateFilter] = useState(
+    "All States and Federal Territories",
+  );
   const [mode, setMode] = useState("Members");
   const [lang, setLang] = useState("en");
   const t = { ...COPY[lang], language: lang };
   const data = tab === "Parliament" ? parliamentData.members : dunData;
   const cabinet = parliamentData.cabinet;
   const states = useMemo(
-    () => [t.allStates, ...unique(data.map((p) => p.state))],
-    [data, t.allStates],
+    () => [
+      t.allStates,
+      ...unique(data.map((p) => localizedValue(p.state, lang))),
+    ],
+    [data, lang, t.allStates],
   );
   const displayed = useMemo(() => {
     const q = query.trim().toLowerCase();
     return data.filter(
       (p) =>
-        (stateFilter === t.allStates || p.state === stateFilter) &&
+        (stateFilter === t.allStates ||
+          localizedValue(p.state, lang) === stateFilter) &&
         (!q ||
           [
             p.member,
             p.seat,
-            p.state,
+            ...localizedValues(p.state),
             p.party,
             p.code,
             p.coalition,
@@ -198,7 +248,7 @@ export default function App() {
             .filter(Boolean)
             .some((v) => String(v).toLowerCase().includes(q))),
     );
-  }, [data, query, stateFilter, t.allStates]);
+  }, [data, lang, query, stateFilter, t.allStates]);
   const partyCount = unique(data.map((p) => p.party)).length;
   const visible =
     tab === "Parliament" && mode === "Cabinet"
@@ -253,11 +303,16 @@ export default function App() {
               onPress={() => {
                 const next = lang === "en" ? "ms" : "en";
                 setLang(next);
-                setStateFilter((current) =>
-                  current === COPY[lang].allStates
-                    ? COPY[next].allStates
-                    : current,
-                );
+                setStateFilter((current) => {
+                  if (current === COPY[lang].allStates)
+                    return COPY[next].allStates;
+                  const selectedState = data.find(
+                    (person) => localizedValue(person.state, lang) === current,
+                  );
+                  return selectedState
+                    ? localizedValue(selectedState.state, next)
+                    : COPY[next].allStates;
+                });
               }}
               style={css("language-button")}
             >
@@ -463,7 +518,7 @@ export default function App() {
                         </Text>
                         <Text style={css("seat-line")}>
                           {p.seat}
-                          {p.state ? `, ${p.state}` : ""}
+                          {p.state ? `, ${localizedValue(p.state, lang)}` : ""}
                         </Text>
                       </View>
                       <Pill tone={getCabinetPartyTone(p.party)}>

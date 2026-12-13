@@ -2107,7 +2107,7 @@
     "member": "Angeline Koo Haai Yen",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "A43",
@@ -2117,7 +2117,7 @@
     "member": "Mohd Azlan bin Helmi",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": "Komunikasi, Multimedia, Organisasi Bukan Kerajaan",
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "A44",
@@ -2127,7 +2127,7 @@
     "member": "Dato' Seri Ir. Haji Mohammad Nizar bin Jamaluddin",
     "party": "Parti Amanah Negara (AMANAH)",
     "office": "Infrastruktur, Tenaga, Air, Pengangkutan Awam",
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "A45",
@@ -2137,7 +2137,7 @@
     "member": "Wong Chai Yi",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "A46",
@@ -2147,7 +2147,7 @@
     "member": "Sandrea Ng Shy Ching",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": "Perumahan, Kerajaan Tempatan",
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "A47",
@@ -2157,7 +2157,7 @@
     "member": "Choong Shin Heng",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "A48",
@@ -2167,7 +2167,7 @@
     "member": "Mohamad Yusri bin Bakir",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "A49",
@@ -2177,7 +2177,7 @@
     "member": "Dato' Zainol Fadzi bin Paharudin",
     "party": "Parti Wawasan Negara (WAWASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "A50",
@@ -2187,7 +2187,7 @@
     "member": "Zafarulazhan bin Zan",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "A51",
@@ -2197,7 +2197,7 @@
     "member": "Haji Rosli bin Abd Rahman",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "A52",
@@ -2207,7 +2207,7 @@
     "member": "Norhaslinda binti Zakaria",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "A53",
@@ -2217,7 +2217,7 @@
     "member": "Dato' Shahrul Zaman bin Yahya",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "A54",
@@ -2227,7 +2227,7 @@
     "member": "Wasanthee d/o Sinnasamy",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "A55",
@@ -2237,7 +2237,7 @@
     "member": "Woo Kah Leong",
     "party": "Democratic Action Party (DAP)",
     "office": "Perdagangan Dalam Negeri, Koperasi, Hal Ehwal Pengguna, Kampung Baru Cina",
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "A56",
@@ -2247,7 +2247,7 @@
     "member": "Nadziruddin bin Mohamed Bandi",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "A57",
@@ -2257,7 +2257,7 @@
     "member": "Dato' Sivanesan a/l Achalingam",
     "party": "Democratic Action Party (DAP)",
     "office": "Sumber Manusia, Kesihatan, Hal Ehwal Komuniti India",
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "A58",
@@ -2267,7 +2267,7 @@
     "member": "Muhammad Zulfadli bin Zainal",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "A59",
@@ -2277,7 +2277,7 @@
     "member": "Salina binti Samsudin",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"  
   },
   {
     "code": "C01",
@@ -2307,7 +2307,7 @@
     "member": "Dato' Mustapha bin Haji Long",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": "Pakatan Harapan (PH)"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C04",
@@ -2317,7 +2317,7 @@
     "member": "Dato' Sri Tuan Ibrahim bin Tuan Man",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": "Ketua Pembangkang, Ahli Parlimen P024 Kubang Kerian",
-    "coalition": "Ikatan Prihatin Rakyat (IPR)"
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C05",
@@ -2327,7 +2327,7 @@
     "member": "Dato' Sri Mohd Soffi bin Abd Razak",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Perladangan, Industri Asas Tani, Bioteknologi, Pendidikan",
-    "coalition": "IND"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C06",
@@ -2337,7 +2337,7 @@
     "member": "Dato' Abd Aziz bin Mat Kiram",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C07",
@@ -2347,7 +2347,7 @@
     "member": "Tengku Zulpuri Shah bin Raja Puji",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "C08",
@@ -2357,7 +2357,7 @@
     "member": "Fadzli bin Mohamad Kamal",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Komunikasi dan Multimedia, Belia dan Sukan, Hal Ehwal NGO",
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C09",
@@ -2367,7 +2367,7 @@
     "member": "Mohd Zakhwan bin Ahmad Badarddin",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C10",
@@ -2377,7 +2377,7 @@
     "member": "Ustaz Zuridan bin Mohd Daud",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C11",
@@ -2387,7 +2387,7 @@
     "member": "Ustaz Yohanis bin Ahmad",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C12",
@@ -2397,27 +2397,27 @@
     "member": "Dato' Haji Andansura bin Rabu",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C13",
     "state": "Pahang",
     "seat": "Semambu",
     "parliamentarySeat": "Indera Mahkota",
-    "member": "Chan Chun Kuang 陈俊广",
+    "member": "Chan Chun Kuang",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "C14",
     "state": "Pahang",
     "seat": "Teruntum",
     "parliamentarySeat": "Kuantan",
-    "member": "Sim Chon Siang 沈春祥",
+    "member": "Sim Chon Siang",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": "Hal Ehwal Pengguna, Sumber Manusia",
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "C15",
@@ -2427,7 +2427,7 @@
     "member": "Dato' Haji Rosli bin Abdul Jabar",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C16",
@@ -2437,7 +2437,7 @@
     "member": "Dato' Sri Shafik Fauzan bin Sharif",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C17",
@@ -2447,7 +2447,7 @@
     "member": "Mohamad Ayub bin Mat Ashri",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C18",
@@ -2455,9 +2455,9 @@
     "seat": "Lepar",
     "parliamentarySeat": "Paya Besar",
     "member": "Mohd Yazid bin Mohd Yunus",
-    "party": "IPR-BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
-    "coalition": null
+    "coalition": "Ikatan Prihatin Rakyat (IPR)"
   },
   {
     "code": "C19",
@@ -2467,7 +2467,7 @@
     "member": "Mohd Tarmizi bin Yahaya",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C20",
@@ -2477,7 +2477,7 @@
     "member": "Mohammad Rafiq Khan bin Ahmad Khan",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C21",
@@ -2487,7 +2487,7 @@
     "member": "Dato' Mohamad Nizar bin Mohamad Najib",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Pelaburan, Industri",
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C22",
@@ -2497,7 +2497,7 @@
     "member": "Dato' Seri Mohd Fakhruddin bin Mohd Ariff",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Perumahan, Kerajaan Tempatan, Teknologi Hijau",
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C23",
@@ -2507,7 +2507,7 @@
     "member": "Dato' Mohd Sharim bin Md Zain",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C24",
@@ -2517,7 +2517,7 @@
     "member": "Dato' Mohd Sofian bin Abd Jalil",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C25",
@@ -2525,9 +2525,9 @@
     "seat": "Kuala Sentul",
     "parliamentarySeat": "Maran",
     "member": "Dato' Haji Jasri bin Jamaludin",
-    "party": "IPR-BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
-    "coalition": null
+    "coalition": "Ikatan Prihatin Rakyat (IPR)"
   },
   {
     "code": "C26",
@@ -2537,7 +2537,7 @@
     "member": "Ustaz Mujibur Rahman bin Ishak ",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C27",
@@ -2547,7 +2547,7 @@
     "member": "Dato' Rodzuan bin Zaaba",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C28",
@@ -2557,7 +2557,7 @@
     "member": "Dato' Sri Syed Ibrahim bin Syed Ahmad",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Hal Ehwal Islam, Pembangunan Luar Bandar, Hal Ehwal Orang Asli",
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C29",
@@ -2567,17 +2567,17 @@
     "member": "Ustaz Haji Shahril Azman bin Abd Halim",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C30",
     "state": "Pahang",
     "seat": "Mentakab",
     "parliamentarySeat": "Temerloh",
-    "member": "Woo Chee Wan 胡智云",
+    "member": "Woo Chee Wan",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "C31",
@@ -2587,7 +2587,7 @@
     "member": "Hassan Omar",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C32",
@@ -2597,27 +2597,27 @@
     "member": "Hassanuddin Salim",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C33",
     "state": "Pahang",
     "seat": "Bilut",
     "parliamentarySeat": "Bentong",
-    "member": "Lee Chin Chen 李政贤",
+    "member": "Lee Chin Chen",
     "party": "Democratic Action Party (DAP)",
     "office": "Timbalan Yang di-Pertua DUN",
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "C34",
     "state": "Pahang",
     "seat": "Ketari",
     "parliamentarySeat": "Bentong",
-    "member": "Thomas Su Keong Siong 苏建祥",
+    "member": "Thomas Su Keong Siong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "C35",
@@ -2627,7 +2627,7 @@
     "member": "Arumugam s/o Veerappa Pillai",
     "party": "Malaysian Indian Congress (MIC)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C36",
@@ -2637,7 +2637,7 @@
     "member": "Dato' Amizar bin Abu Adam",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Hal Ehwal FELDA, Koperasi, Pembangunan Usahawan",
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C37",
@@ -2647,17 +2647,17 @@
     "member": "Dato' Sabariah binti Saidan",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Kebajikan Awam, Pembangunan Wanita dan Keluarga",
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C38",
     "state": "Pahang",
     "seat": "Triang",
     "parliamentarySeat": "Bera",
-    "member": "Leong Yu Man 梁耀雯",
+    "member": "Leong Yu Man",
     "party": "Democratic Action Party (DAP)",
     "office": "Perpaduan, Pelancongan dan Budaya",
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "C39",
@@ -2667,7 +2667,7 @@
     "member": "Khairulnizam bin Mohamad Zuldin",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C40",
@@ -2677,7 +2677,7 @@
     "member": "Ustaz Nazri bin Ahmad",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "C41",
@@ -2687,7 +2687,7 @@
     "member": "Dato' Razali bin Kassim",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Kerja Raya, Pengangkutan Awam, Kesihatan, Alam Sekitar",
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C42",
@@ -2697,57 +2697,57 @@
     "member": "Dato' Mohd Johari bin Hussain",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Pahang",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Haris Salleh bin Hamzah",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Pahang",
-    "seat": "-",
-    "parliamentarySeat": "-",
-    "member": "Dato' Wong Tat Chee 黄达柱",
+    "seat": "",
+    "parliamentarySeat": "",
+    "member": "Dato' Wong Tat Chee",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Pahang",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Rizal bin Jamin",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Pahang",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Mohd Fadzli bin Mohd Ramly",
     "party": "Parti Amanah Negara (AMANAH)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Pahang",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Dato' Ahmad Irshadi bin Abdullah Al-Qari",
     "party": "IND",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B01",
@@ -2757,7 +2757,7 @@
     "member": "Dato' Haji Rizam bin Haji Ismail",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Pembangunan Luar Bandar, Kelestarian Kampung Tradisional, Perpaduan Negera, Hal Ehwal Pengguna dan Koperasi",
-    "coalition": "Pakatan Harapan (PH)"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "B02",
@@ -2767,7 +2767,7 @@
     "member": "Sallehen bin Mukhyi",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": "BERSATU"
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B03",
@@ -2784,10 +2784,10 @@
     "state": "Selangor",
     "seat": "Sekinchan",
     "parliamentarySeat": "Sungai Besar",
-    "member": "Dato' Ng Suee Lim 黄瑞林",
+    "member": "Dato' Ng Suee Lim",
     "party": "Democratic Action Party (DAP)",
     "office": "Pembangunan Kerajaan Tempatan, Pelancongan, Pembangunan Kampung Baru",
-    "coalition": "Barisan Nasional (BN)"
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B05",
@@ -2797,14 +2797,14 @@
     "member": "Mui'zzuddeen bin Mahyuddin",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": "IND"
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B06",
     "state": "Selangor",
     "seat": "Kuala Kubu Baharu",
     "parliamentarySeat": "Hulu Selangor",
-    "member": "Pang Sock Tao 彭小桃",
+    "member": "Pang Sock Tao",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -2815,9 +2815,9 @@
     "seat": "Batang Kali",
     "parliamentarySeat": "Hulu Selangor",
     "member": "Muhammad Muhaimin Harith bin Abdullah Sani",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B08",
@@ -2835,9 +2835,9 @@
     "seat": "Permatang",
     "parliamentarySeat": "Tanjong Karang",
     "member": "Nurul Syazwani binti Noh",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B10",
@@ -2845,9 +2845,9 @@
     "seat": "Bukit Melawati",
     "parliamentarySeat": "Kuala Selangor",
     "member": "Dato' Noorazley bin Yahya",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B11",
@@ -2865,9 +2865,9 @@
     "seat": "Jeram",
     "parliamentarySeat": "Kuala Selangor",
     "member": "Dato' Harrison bin Hassan",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B13",
@@ -2875,16 +2875,16 @@
     "seat": "Kuang",
     "parliamentarySeat": "Selayang",
     "member": "Mohd Rafiq bin Mohd Abdullah",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B14",
     "state": "Selangor",
     "seat": "Rawang",
     "parliamentarySeat": "Selayang",
-    "member": "Chua Wei Kiat 蔡伟杰",
+    "member": "Chua Wei Kiat",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
     "coalition": null
@@ -2915,9 +2915,9 @@
     "seat": "Gombak Setia",
     "parliamentarySeat": "Gombak",
     "member": "Muhammad Hilman bin Idham",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B18",
@@ -2925,9 +2925,9 @@
     "seat": "Hulu Kelang",
     "parliamentarySeat": "Gombak",
     "member": "Dato' Seri Mohamed Azmin bin Ali",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B19",
@@ -2964,7 +2964,7 @@
     "state": "Selangor",
     "seat": "Teratai",
     "parliamentarySeat": "Pandan",
-    "member": "Yew Jia Haur 游佳豪",
+    "member": "Yew Jia Haur",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -2994,7 +2994,7 @@
     "state": "Selangor",
     "seat": "Kajang",
     "parliamentarySeat": "Bangi",
-    "member": "David Cheong Kian Young 张睷洋",
+    "member": "David Cheong Kian Young",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
     "coalition": null
@@ -3014,7 +3014,7 @@
     "state": "Selangor",
     "seat": "Balakong",
     "parliamentarySeat": "Bangi",
-    "member": "Wayne Ong Chun Wei 王俊伟",
+    "member": "Wayne Ong Chun Wei",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3024,7 +3024,7 @@
     "state": "Selangor",
     "seat": "Seri Kembangan",
     "parliamentarySeat": "Puchong",
-    "member": "Wong Siew Ki 王诗棋",
+    "member": "Wong Siew Ki",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3044,7 +3044,7 @@
     "state": "Selangor",
     "seat": "Kinrara",
     "parliamentarySeat": "Subang",
-    "member": "Ng Sze Han 黄思汉",
+    "member": "Ng Sze Han",
     "party": "Democratic Action Party (DAP)",
     "office": "Pelaburan dan Perdagangan, Pembangunan SME dan Wilayah Ekonomi Baharu, Mobiliti Selangor",
     "coalition": null
@@ -3054,7 +3054,7 @@
     "state": "Selangor",
     "seat": "Subang Jaya",
     "parliamentarySeat": "Subang",
-    "member": "Michelle Ng Mei Sze 黄美诗",
+    "member": "Michelle Ng Mei Sze",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3075,9 +3075,9 @@
     "seat": "Taman Medan",
     "parliamentarySeat": "Petaling Jaya",
     "member": "Dr. Afif bin Bahardin",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B34",
@@ -3094,7 +3094,7 @@
     "state": "Selangor",
     "seat": "Kampung Tunku",
     "parliamentarySeat": "Damansara",
-    "member": "Lim Yi Wei 林怡威",
+    "member": "Lim Yi Wei",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3114,7 +3114,7 @@
     "state": "Selangor",
     "seat": "Bukit Lanjan",
     "parliamentarySeat": "Damansara",
-    "member": "Pua Pei Ling 潘佩玲",
+    "member": "Pua Pei Ling",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
     "coalition": null
@@ -3194,7 +3194,7 @@
     "state": "Selangor",
     "seat": "Bandar Baru Klang",
     "parliamentarySeat": "Klang",
-    "member": "Dr. Quah Perng Fei 柯鹏飞",
+    "member": "Dr. Quah Perng Fei",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3214,7 +3214,7 @@
     "state": "Selangor",
     "seat": "Pandamaran",
     "parliamentarySeat": "Klang",
-    "member": "Tony Leong Tuck Chee 梁德志",
+    "member": "Tony Leong Tuck Chee",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3235,7 +3235,7 @@
     "seat": "Sungai Kandis",
     "parliamentarySeat": "Kota Raja",
     "member": "Wan Dzahanurin bin Ahmad",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
     "office": null,
     "coalition": null
   },
@@ -3275,9 +3275,9 @@
     "seat": "Morib",
     "parliamentarySeat": "Kuala Langat",
     "member": "Rosnizan bin Ahmad",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B54",
@@ -3295,16 +3295,16 @@
     "seat": "Dengkil",
     "parliamentarySeat": "Sepang",
     "member": "Datuk Seri Jamil bin Salleh",
-    "party": "BERSATU",
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B56",
     "state": "Selangor",
     "seat": "Sungai Pelek",
     "parliamentarySeat": "Sepang",
-    "member": "Lwi Kian Keong 雷健强",
+    "member": "Lwi Kian Keong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3314,7 +3314,7 @@
     "state": "Negeri Sembilan",
     "seat": "Chennah",
     "parliamentarySeat": "Jelebu",
-    "member": "Siow Kong Choon 萧康骏",
+    "member": "Siow Kong Choon",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
     "coalition": "Barisan Nasional (BN)"
@@ -3327,7 +3327,7 @@
     "member": "Datuk Seri Haji Jalaluddin bin Haji Alias",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": "Pakatan Harapan (PH)"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N03",
@@ -3337,7 +3337,7 @@
     "member": "Dato' Mohd Razi bin Mohd Ali",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": "Perikatan Nasional (PN)"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N04",
@@ -3347,7 +3347,7 @@
     "member": "Danni bin Rais",
     "party": "Parti Wawasan Negara (WAWASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "N05",
@@ -3384,7 +3384,7 @@
     "state": "Negeri Sembilan",
     "seat": "Bahau",
     "parliamentarySeat": "Jempol",
-    "member": "Teo Kok Seong 张国翔",
+    "member": "Teo Kok Seong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3414,7 +3414,7 @@
     "state": "Negeri Sembilan",
     "seat": "Lobak",
     "parliamentarySeat": "Seremban",
-    "member": "Chew Seh Yong 周世扬",
+    "member": "Chew Seh Yong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3424,7 +3424,7 @@
     "state": "Negeri Sembilan",
     "seat": "Temiang",
     "parliamentarySeat": "Seremban",
-    "member": "Ho Weng Wah 何永鏵",
+    "member": "Ho Weng Wah",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3514,7 +3514,7 @@
     "state": "Negeri Sembilan",
     "seat": "Bukit Kepayang",
     "parliamentarySeat": "Rasah",
-    "member": "Nicole Tan Lee Koon 陈丽群",
+    "member": "Nicole Tan Lee Koon",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3524,7 +3524,7 @@
     "state": "Negeri Sembilan",
     "seat": "Rahang",
     "parliamentarySeat": "Rasah",
-    "member": "Siau Meow Kong 萧妙光",
+    "member": "Siau Meow Kong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3534,7 +3534,7 @@
     "state": "Negeri Sembilan",
     "seat": "Mambau",
     "parliamentarySeat": "Rasah",
-    "member": "Lee Kai Yet 李凯业",
+    "member": "Lee Kai Yet",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3594,7 +3594,7 @@
     "state": "Negeri Sembilan",
     "seat": "Chuah",
     "parliamentarySeat": "Port Dickson",
-    "member": "Dato' Yew Boon Lye 杨文来",
+    "member": "Dato' Yew Boon Lye",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
     "coalition": null
@@ -3604,7 +3604,7 @@
     "state": "Negeri Sembilan",
     "seat": "Lukut",
     "parliamentarySeat": "Port Dickson",
-    "member": "Choo Ken Hwa 朱建华",
+    "member": "Choo Ken Hwa",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3664,7 +3664,7 @@
     "state": "Negeri Sembilan",
     "seat": "Repah",
     "parliamentarySeat": "Tampin",
-    "member": "Koh Kim Swee 许金水",
+    "member": "Koh Kim Swee",
     "party": "Malaysian Chinese Association (MCA)",
     "office": "Perumahan dan Kerajaan Tempatan, Pengangkutan, Hal Ehwal Bukan Islam",
     "coalition": null
@@ -3687,7 +3687,7 @@
     "member": "Datuk Seri Utama Dr. Ab Rauf bin Yusoh",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Ketua Menteri, Perancangan Ekonomi, Kewangan, Hal Ehwal Tanah, Pelaburan, Industri",
-    "coalition": "Pakatan Harapan (PH)"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M03",
@@ -3697,7 +3697,7 @@
     "member": "Datuk Hameed bin Mytheen Kunju Basheer",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Kerja Raya, Infrastruktur, Pengangkutan",
-    "coalition": "Perikatan Nasional (PN)"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M04",
@@ -3707,7 +3707,7 @@
     "member": "Abdul Hakim bin Abdul Wahid",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Timbalan EXCO Hal Ehwal Agama, Pembangunan Usahawan, Koperasi, Hal Ehwal Pengguna",
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M05",
@@ -3717,7 +3717,7 @@
     "member": "Datuk Zulkiflee bin Mohd Zin",
     "party": "United Malays National Organisation (UMNO)",
     "office": "Timbalan EXCO Kesihatan, Modal Insan",
-    "coalition": null
+    "coalition": null 
   },
   {
     "code": "M06",
@@ -3744,7 +3744,7 @@
     "state": "Melaka",
     "seat": "Machap Jaya",
     "parliamentarySeat": "Alor Gajah",
-    "member": "Datuk Ngwe Hee Sem 魏喜森",
+    "member": "Datuk Ngwe Hee Sem",
     "party": "Malaysian Chinese Association (MCA)",
     "office": "Timbalan EXCO Perancangan Ekonomi, Kewangan, Hal Ehwal Tanah, Pelaburan, Industri",
     "coalition": null
@@ -3804,7 +3804,7 @@
     "state": "Melaka",
     "seat": "Kelebang",
     "parliamentarySeat": "Tangga Batu",
-    "member": "Datuk Wira Lim Ban Hong 林万锋",
+    "member": "Datuk Wira Lim Ban Hong",
     "party": "Malaysian Chinese Association (MCA)",
     "office": "Kesihatan, Modal Insan",
     "coalition": null
@@ -3824,7 +3824,7 @@
     "state": "Melaka",
     "seat": "Ayer Keroh",
     "parliamentarySeat": "Hang Tuah Jaya",
-    "member": "Kerk Chee Yee 郭子毅",
+    "member": "Kerk Chee Yee",
     "party": "Democratic Action Party (DAP)",
     "office": "Ketua Pembangkang",
     "coalition": null
@@ -3854,7 +3854,7 @@
     "state": "Melaka",
     "seat": "Kesidang",
     "parliamentarySeat": "Kota Melaka",
-    "member": "Allex Seah Shoo Chin 谢守钦",
+    "member": "Allex Seah Shoo Chin",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3864,7 +3864,7 @@
     "state": "Melaka",
     "seat": "Kota Laksamana",
     "parliamentarySeat": "Kota Melaka",
-    "member": "Low Chee Leong 刘志俍",
+    "member": "Low Chee Leong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3884,7 +3884,7 @@
     "state": "Melaka",
     "seat": "Bandar Hilir",
     "parliamentarySeat": "Kota Melaka",
-    "member": "Leng Chau Yen 林朝雁",
+    "member": "Leng Chau Yen",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -3964,7 +3964,7 @@
     "state": "Johor",
     "seat": "Jementah",
     "parliamentarySeat": "Segamat",
-    "member": "See Ann Giap 徐安岄",
+    "member": "See Ann Giap",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
     "coalition": "Pakatan Harapan (PH)"
@@ -4004,7 +4004,7 @@
     "state": "Johor",
     "seat": "Bekok",
     "parliamentarySeat": "Labis",
-    "member": "Tan Chong 陈宗",
+    "member": "Tan Chong",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
     "coalition": null
@@ -4044,7 +4044,7 @@
     "state": "Johor",
     "seat": "Tangkak",
     "parliamentarySeat": "Ledang",
-    "member": "Datuk Haw Chin Teck 侯振德",
+    "member": "Datuk Haw Chin Teck",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
     "coalition": null
@@ -4064,7 +4064,7 @@
     "state": "Johor",
     "seat": "Bentayan",
     "parliamentarySeat": "Bakri",
-    "member": "Ng Yak Howe 黄益豪",
+    "member": "Ng Yak Howe",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -4134,7 +4134,7 @@
     "state": "Johor",
     "seat": "Yong Peng",
     "parliamentarySeat": "Ayer Hitam",
-    "member": "Ling Tian Soon 林添顺",
+    "member": "Ling Tian Soon",
     "party": "Malaysian Chinese Association (MCA)",
     "office": "Kesihatan, Alam Sekitar, Kampung Bahru",
     "coalition": null
@@ -4174,7 +4174,7 @@
     "state": "Johor",
     "seat": "Penggaram",
     "parliamentarySeat": "Batu Pahat",
-    "member": "Felicia Poh Rui Ling 傅睿琳",
+    "member": "Felicia Poh Rui Ling",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -4214,7 +4214,7 @@
     "state": "Johor",
     "seat": "Layang-Layang",
     "parliamentarySeat": "Simpang Renggam",
-    "member": "Chua Jian Boon 蔡建文",
+    "member": "Chua Jian Boon",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
     "coalition": null
@@ -4224,7 +4224,7 @@
     "state": "Johor",
     "seat": "Mengkibol",
     "parliamentarySeat": "Kluang",
-    "member": "Chu Poh Yee 徐宝仪",
+    "member": "Chu Poh Yee",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -4244,7 +4244,7 @@
     "state": "Johor",
     "seat": "Paloh",
     "parliamentarySeat": "Sembrong",
-    "member": "Lee Ting Han 李廷汉",
+    "member": "Lee Ting Han",
     "party": "Malaysian Chinese Association (MCA)",
     "office": "Pelaburan, Perdagangan, Hal Ehwal Pengguna, Sumber Manusia",
     "coalition": null
@@ -4364,7 +4364,7 @@
     "state": "Johor",
     "seat": "Johor Jaya",
     "parliamentarySeat": "Pasir Gudang",
-    "member": "Chen San San 陈珊珊",
+    "member": "Chen San San",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
     "coalition": null
@@ -4394,7 +4394,7 @@
     "state": "Johor",
     "seat": "Stulang",
     "parliamentarySeat": "Johor Bahru",
-    "member": "Andrew Chan Kah Eng 曾茄恩",
+    "member": "Andrew Chan Kah Eng",
     "party": "Democratic Action Party (DAP)",
     "office": "Ketua Pembangkang",
     "coalition": null
@@ -4464,7 +4464,7 @@
     "state": "Johor",
     "seat": "Senai",
     "parliamentarySeat": "Kulai",
-    "member": "Wong Bor Yang 黄勃揚",
+    "member": "Wong Bor Yang",
     "party": "Democratic Action Party (DAP)",
     "office": null,
     "coalition": null
@@ -4494,7 +4494,7 @@
     "state": "Johor",
     "seat": "Pekan Nanas",
     "parliamentarySeat": "Tanjong Piai",
-    "member": "Tan Eng Meng 陈勇鸣",
+    "member": "Tan Eng Meng",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
     "coalition": null
@@ -4544,7 +4544,7 @@
     "state": "Sabah",
     "seat": "Tanjong Kapur",
     "parliamentarySeat": "Kudat",
-    "member": "Datuk Ben Chong Chen Bin 张振彬",
+    "member": "Datuk Ben Chong Chen Bin",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": "Pembantu Menteri Kewangan",
     "coalition": "IND"
@@ -4694,7 +4694,7 @@
     "state": "Sabah",
     "seat": "Likas",
     "parliamentarySeat": "Kota Kinabalu",
-    "member": "Tham Yun Fook 谭永福",
+    "member": "Tham Yun Fook",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -4704,7 +4704,7 @@
     "state": "Sabah",
     "seat": "Api-Api",
     "parliamentarySeat": "Kota Kinabalu",
-    "member": "Loi Kok Liang 雷国良",
+    "member": "Loi Kok Liang",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -4714,7 +4714,7 @@
     "state": "Sabah",
     "seat": "Luyang",
     "parliamentarySeat": "Kota Kinabalu",
-    "member": "Samuel Wong Tshun Chuen 黄俊铨",
+    "member": "Samuel Wong Tshun Chuen",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -4724,7 +4724,7 @@
     "state": "Sabah",
     "seat": "Tanjong Aru",
     "parliamentarySeat": "Putatan",
-    "member": "Datuk Junz Wong Hong Jun 王鸿俊",
+    "member": "Datuk Junz Wong Hong Jun",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -4754,7 +4754,7 @@
     "state": "Sabah",
     "seat": "Kapayan",
     "parliamentarySeat": "Penampang",
-    "member": "Chin Tek Ming 陈德明",
+    "member": "Chin Tek Ming",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -5044,7 +5044,7 @@
     "state": "Sabah",
     "seat": "Karamunting",
     "parliamentarySeat": "Batu Sapi",
-    "member": "Alex Wong Tshun Khee 黄俊奇",
+    "member": "Alex Wong Tshun Khee",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -5054,7 +5054,7 @@
     "state": "Sabah",
     "seat": "Elopura",
     "parliamentarySeat": "Sandakan",
-    "member": "Calvin Chong Ket Kiun 张克骏",
+    "member": "Calvin Chong Ket Kiun",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -5064,7 +5064,7 @@
     "state": "Sabah",
     "seat": "Tanjong Papat",
     "parliamentarySeat": "Sandakan",
-    "member": "Alex Thien Ching Qiang 邓靖强",
+    "member": "Alex Thien Ching Qiang",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -5194,7 +5194,7 @@
     "state": "Sabah",
     "seat": "Sri Tanjong",
     "parliamentarySeat": "Tawau",
-    "member": "Justin Wong Yung Bin 黄勇斌",
+    "member": "Justin Wong Yung Bin",
     "party": "WARISAN",
     "office": null,
     "coalition": null
@@ -5240,60 +5240,60 @@
     "coalition": null
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Sabah",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Datuk Ceasar Mandela Malakun",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
     "coalition": null
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Sabah",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Razali Razi",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
     "coalition": null
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Sabah",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Abdul Kassim Razali",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
     "coalition": null
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Sabah",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Chin Shu Ying",
     "party": "Liberal Democratic Party (LDP)",
     "office": null,
     "coalition": null
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Sabah",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Grace Lee Li Mei",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
     "coalition": null
   },
   {
-    "code": "NOM",
+    "code": "Nominated",
     "state": "Sabah",
-    "seat": "-",
-    "parliamentarySeat": "-",
+    "seat": "",
+    "parliamentarySeat": "",
     "member": "Roger Chin Ken Fong",
     "party": "IND",
     "office": null,
