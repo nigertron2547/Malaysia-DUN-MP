@@ -6,7 +6,10 @@
     "parliamentarySeat": "Padang Besar",
     "member": "Izizam bin Ibrahim",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Hal Ehwal Agama Islam, Perumahan dan Kerajaan Tempatan, Perdagangan Dalam Negeri, Koperasi dan Konsumerisme, Pembangunan Sumber Manusia",
+    "office": {
+      "en": "Islamic Affairs, Housing and Local Government, Domestic Trade, Cooperatives and Consumerism, Human Resources Development",
+      "ms": "Hal Ehwal Agama Islam, Perumahan dan Kerajaan Tempatan, Perdagangan Dalam Negeri, Koperasi dan Konsumerisme, Pembangunan Sumber Manusia"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -66,7 +69,10 @@
     "parliamentarySeat": "Kangar",
     "member": "Datin Marzita binti Mansor",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Pembangunan Wanita, Keluarga dan Masyarakat, Pendidikan, Perpaduan Sosial, Kebajikan dan Pembasmian Kemiskinan",
+    "office": {
+      "en": "Women Development, Family and Society, Education, Social Unity, Welfare and Poverty Eradication",
+      "ms": "Pembangunan Wanita, Keluarga dan Masyarakat, Pendidikan, Perpaduan Sosial, Kebajikan dan Pembasmian Kemiskinan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -76,7 +82,10 @@
     "parliamentarySeat": "Kangar",
     "member": "Gan Ay Ling",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Ketua Pembangkang",
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -86,7 +95,10 @@
     "parliamentarySeat": "Kangar",
     "member": "Abu Bakar bin Hamzah",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Menteri Besar, Pentadbiran dan Kewangan, Perancangan Ekonomi dan Pembangunan Perindustrian, Tanah dan Sumber Asli, Pelancongan Seni dan Budaya, Kemudahan dan Infrastruktur, Keselamatan dan Hubungan Sempadan",
+    "office": {
+      "en": "Chief Minister, Administration and Finance, Economic Planning and Industrial Development, Land and Natural Resources, Tourism, Arts and Culture, Facilities and Infrastructure, Security and Border Relations",
+      "ms": "Menteri Besar, Pentadbiran dan Kewangan, Perancangan Ekonomi dan Pembangunan Perindustrian, Tanah dan Sumber Asli, Pelancongan Seni dan Budaya, Kemudahan dan Infrastruktur, Keselamatan dan Hubungan Sempadan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -106,7 +118,10 @@
     "parliamentarySeat": "Arau",
     "member": "Megat Hashirat bin Hassan",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Pertanian, Kesihatan, Pembangunan Usahawan dan Koperasi, Alam Sekitar",
+    "office": {
+      "en": "Agriculture, Health, Entrepreneurship Development and Cooperatives, Environment",
+      "ms": "Pertanian, Kesihatan, Pembangunan Usahawan dan Koperasi, Alam Sekitar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -116,7 +131,10 @@
     "parliamentarySeat": "Arau",
     "member": "Wan Zikri Afthar bin Ishak",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Belia dan Sukan, Maklumat dan Digital, Pengangkutan, Sains Teknologi dan Inovasi",
+    "office": {
+      "en": "Youth and Sports, Information and Digital, Transport, Science, Technology and Innovation",
+      "ms": "Belia dan Sukan, Maklumat dan Digital, Pengangkutan, Sains Teknologi dan Inovasi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -196,7 +214,10 @@
     "parliamentarySeat": "Kubang Pasu",
     "member": "Dato' Halimaton Shaadiah binti Saad",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Kesejahteraan Wanita, Keluarga dan Masyarakat, Perpaduan",
+    "office": {
+      "en": "Women's Well-being, Family and Society, Unity",
+      "ms": "Kesejahteraan Wanita, Keluarga dan Masyarakat, Perpaduan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -206,7 +227,10 @@
     "parliamentarySeat": "Kubang Pasu",
     "member": "Dr. Haim Hilman bin Abdullah",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Industri dan Pelaburan, Pendidikan Tinggi, Sains, Teknologi dan Inovasi",
+    "office": {
+      "en": "Industry and Investment, Higher Education, Science, Technology and Innovation",
+      "ms": "Industri dan Pelaburan, Pendidikan Tinggi, Sains, Teknologi dan Inovasi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -216,7 +240,10 @@
     "parliamentarySeat": "Padang Terap",
     "member": "Dato' Mohamad Yusoff bin Zakaria",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Kerja Raya, Sumber Asli, Belakan Air, Alam Sekitar",
+    "office": {
+      "en": "Public Works, Natural Resources, Water Supply, Environment",
+      "ms": "Kerja Raya, Sumber Asli, Belakan Air, Alam Sekitar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -266,7 +293,10 @@
     "parliamentarySeat": "Alor Setar",
     "member": "Dzowahir bin Ab Ghani",
     "party": "Parti Wawasan Negara (WAWASAN)",
-    "office": "Pertanian, Perladangan, Pengangkutan",
+    "office": {
+      "en": "Agriculture, Plantation, Transport",
+      "ms": "Pertanian, Perladangan, Pengangkutan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -286,7 +316,10 @@
     "parliamentarySeat": "Alor Setar",
     "member": "Muhamad Radhi bin Mat Din",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Konsumerisme, Kos Sara Hidup, Belia dan Sukan",
+    "office": {
+      "en": "Consumerism, Cost of Living, Youth and Sports",
+      "ms": "Konsumerisme, Kos Sara Hidup, Belia dan Sukan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -306,7 +339,10 @@
     "parliamentarySeat": "Kuala Kedah",
     "member": "Dato' Mohd Salleh bin Saidin",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Pelancongan, Budaya, Keusahawanan",
+    "office": {
+      "en": "Tourism, Culture and Entrepreneurship",
+      "ms": "Pelancongan, Budaya, Keusahawanan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -336,7 +372,10 @@
     "parliamentarySeat": "Pendang",
     "member": "Abdul Razak bin Khamis",
     "party": "Parti Wawasan Negara (WAWASAN)",
-    "office": "Timbalan Yang di-Pertua DUN",
+    "office": {
+      "en": "Deputy Speaker of the State Assembly",
+      "ms": "Timbalan Yang di-Pertua DUN"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -346,7 +385,10 @@
     "parliamentarySeat": "Jerai",
     "member": "Dato' Ustaz Mohd Azam bin Abd Samat",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pendidikan, Hal Ehwal Agama, Komunikasi",
+    "office": {
+      "en": "Education, Religious Affairs, Communications",
+      "ms": "Pendidikan, Hal Ehwal Agama, Komunikasi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -386,7 +428,10 @@
     "parliamentarySeat": "Sik",
     "member": "Dato' Seri Haji Muhammad Sanusi bin Md Nor",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Menteri Besar, Perancang Negeri, Hal Ehwal Tanah, Mineral dan Geosains, Produk Bumi, Kewangan, Syarikat Berkaitan Kerajaan, Majlis Tindakan Ekonomi Negeri, Kerjasama Luar",
+    "office": {
+      "en": "Chief Minister, State Planner, Land Affairs, Minerals and Geoscience, Natural Resources, Finance, Government-linked Companies, State Economic Action Council, International Cooperation",
+      "ms": "Menteri Besar, Perancang Negeri, Hal Ehwal Tanah, Mineral dan Geosains, Produk Bumi, Kewangan, Syarikat Berkaitan Kerajaan, Majlis Tindakan Ekonomi Negeri, Kerjasama Luar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -436,7 +481,10 @@
     "parliamentarySeat": "Sungai Petani",
     "member": "Bau Wong a/l Bau Ek",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Ketua Pembangkang",
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -466,7 +514,10 @@
     "parliamentarySeat": "Baling",
     "member": "Major (Rtd) Mansor bin Zakaria",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Perumahan, Kerajaan Tempatan, Kesihatan",
+    "office": {
+      "en": "Housing, Local Government, Health",
+      "ms": "Perumahan, Kerajaan Tempatan, Kesihatan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -476,7 +527,10 @@
     "parliamentarySeat": "Padang Serai",
     "member": "Ustazah Dato' Siti Ashah binti Ghazali",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pembangunan Luar Bandar, Kemiskinan, Pembangunan Manusia",
+    "office": {
+      "en": "Rural Development, Poverty, Human Development",
+      "ms": "Pembangunan Luar Bandar, Kemiskinan, Pembangunan Manusia"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -496,7 +550,10 @@
     "parliamentarySeat": "Kulim-Bandar Baharu",
     "member": "Wong Chia Zhen",
     "party": "Parti Gerakan Rakyat Malaysia (GERAKAN)",
-    "office": "Sumber Manusia, Hal Ehwal Cina, India dan Siam, Badan Budan Kerajaan",
+    "office": {
+      "en": "Human Resources, Chinese Affairs, India and Siam, Government Agencies",
+      "ms": "Sumber Manusia, Hal Ehwal Cina, India dan Siam, Badan Budan Kerajaan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -516,7 +573,10 @@
     "parliamentarySeat": "Tumpat",
     "member": "Dato' Wan Roslan bin Wan Hamat",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pendidikan, Pendidikan Tinggi, Teknologi Hijau, Digital dan Inovasi",
+    "office": {
+      "en": "Education, Higher Education, Green Technology, Digital and Innovation",
+      "ms": "Pendidikan, Pendidikan Tinggi, Teknologi Hijau, Digital dan Inovasi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -556,7 +616,10 @@
     "parliamentarySeat": "Pengkalan Chepa",
     "member": "Dato' Izani bin Husin",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Kerja Raya, Infrastruktur, Air, Pembangunan Luar Bandar",
+    "office": {
+      "en": "Public Works, Infrastructure, Water, Rural Development",
+      "ms": "Kerja Raya, Infrastruktur, Air, Pembangunan Luar Bandar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -566,7 +629,10 @@
     "parliamentarySeat": "Pengkalan Chepa",
     "member": "Nik Asma' Bahrum bin Nik Abdullah",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Pembagunan Islam, Dakwah, Maklumat, Komunikasi",
+    "office": {
+      "en": "Deputy Executive Councillor Islamic Development, Islamic Outreach, Information, Communications",
+      "ms": "Timbalan EXCO Pembagunan Islam, Dakwah, Maklumat, Komunikasi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -586,7 +652,10 @@
     "parliamentarySeat": "Kota Bharu",
     "member": "Dato' Rohani binti Ibrahim",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Kebajikan, Wanita dan Pembangunan Keluarga",
+    "office": {
+      "en": "Welfare, Women and Family Development",
+      "ms": "Kebajikan, Wanita dan Pembangunan Keluarga"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -626,7 +695,10 @@
     "parliamentarySeat": "Pasir Mas",
     "member": "Mohamad Nasriff bin Daud",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Pelaburan, Industri, Sumber Manusia, Perdagangan, Keusahawanan",
+    "office": {
+      "en": "Deputy Executive Councillor Investment, Industry, Human Resources, Trade, Entrepreneurship",
+      "ms": "Timbalan EXCO Pelaburan, Industri, Sumber Manusia, Perdagangan, Keusahawanan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -636,7 +708,10 @@
     "parliamentarySeat": "Pasir Mas",
     "member": "Dato' Panglima Perang Ustaz Dato' Mohd Nassuruddin bin Daud",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Menteri Besar, Perancangan, Pentadbiran Awam, Kewangan, Ekonomi, Tanah",
+    "office": {
+      "en": "Chief Minister, Planning, Public Administration, Finance, Economy, Land",
+      "ms": "Menteri Besar, Perancangan, Pentadbiran Awam, Kewangan, Ekonomi, Tanah"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -656,7 +731,10 @@
     "parliamentarySeat": "Rantau Panjang",
     "member": "Haji Kamaruzaman bin Mohamad",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Pendidikan, Pendidikan Tinggi, Teknologi Hijau, Digital, Inovasi",
+    "office": {
+      "en": "Deputy Executive Councillor Education, Higher Education, Green Technology, Digital, Innovation",
+      "ms": "Timbalan EXCO Pendidikan, Pendidikan Tinggi, Teknologi Hijau, Digital, Inovasi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -666,7 +744,10 @@
     "parliamentarySeat": "Rantau Panjang",
     "member": "Zamakhshari bin Muhamad",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Belia dan Sukan, Organisasi Bukan Kerajaan, Perpaduan Ekonomi",
+    "office": {
+      "en": "Youth and Sports, Non-governmental Organisations, Economic Unity",
+      "ms": "Belia dan Sukan, Organisasi Bukan Kerajaan, Perpaduan Ekonomi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -676,7 +757,10 @@
     "parliamentarySeat": "Kubang Kerian",
     "member": "Saizol bin Ismail",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Kerja Raya, Infrastruktur, Air, Pembangunan Luar Bandar",
+    "office": {
+      "en": "Deputy Executive Councillor Public Works, Infrastructure, Water, Rural Development",
+      "ms": "Timbalan EXCO Kerja Raya, Infrastruktur, Air, Pembangunan Luar Bandar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -686,7 +770,10 @@
     "parliamentarySeat": "Kubang Kerian",
     "member": "Abd Rahman bin Yunus",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Kerajaan Tempatan, Perumahan, Kesihatan, Alam Sekitar",
+    "office": {
+      "en": "Deputy Executive Councillor Local Government, Housing, Health, Environment",
+      "ms": "Timbalan EXCO Kerajaan Tempatan, Perumahan, Kesihatan, Alam Sekitar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -696,7 +783,10 @@
     "parliamentarySeat": "Kubang Kerian",
     "member": "Ustaz Mohd Asri bin Mat Daud",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pembagunan Islam, Dakwah, Maklumat, Pehubungan Awam",
+    "office": {
+      "en": "Islamic Development, Islamic Outreach, Information, Public Relations",
+      "ms": "Pembagunan Islam, Dakwah, Maklumat, Pehubungan Awam"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -726,7 +816,10 @@
     "parliamentarySeat": "Bachok",
     "member": "Zameri bin Mat Nawang",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Pelancongan, Budaya, Seni, Warisan",
+    "office": {
+      "en": "Deputy Executive Councillor Tourism, Culture, Arts, Heritage",
+      "ms": "Timbalan EXCO Pelancongan, Budaya, Seni, Warisan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -736,7 +829,10 @@
     "parliamentarySeat": "Ketereh",
     "member": "Wan Rohimi bin Wan Daud",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Pembangunan Wilayah, Sumber Asli, Integriti, Pembangunan Manusia, Undang-undang",
+    "office": {
+      "en": "Deputy Executive Councillor Regional Development, Natural Resources, Integriti, Human Development, Undang-undang",
+      "ms": "Timbalan EXCO Pembangunan Wilayah, Sumber Asli, Integriti, Pembangunan Manusia, Undang-undang"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -756,7 +852,10 @@
     "parliamentarySeat": "Ketereh",
     "member": "Dato' Mohamed Farid bin Mohamed Zawawi",
     "party": "Parti Wawasan Negara (WAWASAN)",
-    "office": "Timbalan Yang di-Pertua DUN",
+    "office": {
+      "en": "Deputy Speaker of the State Assembly",
+      "ms": "Timbalan Yang di-Pertua DUN"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -776,7 +875,10 @@
     "parliamentarySeat": "Tanah Merah",
     "member": "Bahari bin Mohamad Nor",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Timbalan EXCO Belia dan Sukan, Badan Bukan Kerajaan, Perpaduan Komuniti",
+    "office": {
+      "en": "Deputy Executive Councillor Youth and Sports, Non-governmental Organisations, Community Unity",
+      "ms": "Timbalan EXCO Belia dan Sukan, Badan Bukan Kerajaan, Perpaduan Komuniti"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -786,7 +888,10 @@
     "parliamentarySeat": "Tanah Merah",
     "member": "Major (Rtd) Dato' Md Anizam bin Ab Rahman",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pelaburan, Industri, Sumber Manusia, Perdagangan, Keusahawanan",
+    "office": {
+      "en": "Investment, Industry, Human Resources, Trade, Entrepreneurship",
+      "ms": "Pelaburan, Industri, Sumber Manusia, Perdagangan, Keusahawanan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -796,7 +901,10 @@
     "parliamentarySeat": "Pasir Puteh",
     "member": "Dato' Tuan Mohd Saripuddin bin Tuan Ismail",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pertanian dan Industri Asas Tani, Komoditi",
+    "office": {
+      "en": "Agriculture and Agro-based Industry, Commodities",
+      "ms": "Pertanian dan Industri Asas Tani, Komoditi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -806,7 +914,10 @@
     "parliamentarySeat": "Pasir Puteh",
     "member": "Ustazah Nor Asilah binti Mohamed Zin",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Kebajikan, Wanita dan Pembangunan Keluarga",
+    "office": {
+      "en": "Deputy Executive Councillor Welfare, Women and Family Development",
+      "ms": "Timbalan EXCO Kebajikan, Wanita dan Pembangunan Keluarga"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -846,7 +957,10 @@
     "parliamentarySeat": "Machang",
     "member": "Dato' Mohamed Fadzli bin Hassan",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan Menteri Besar, Pembangunan Wilayah, Sumber Asli, Integriti, Pembangunan Manusia, Undang-undang",
+    "office": {
+      "en": "Deputy Chief Minister, Regional Development, Natural Resources, Integriti, Human Development, Undang-undang",
+      "ms": "Timbalan Menteri Besar, Pembangunan Wilayah, Sumber Asli, Integriti, Pembangunan Manusia, Undang-undang"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -876,7 +990,10 @@
     "parliamentarySeat": "Jeli",
     "member": "Datuk Kamarudin bin Md Nor",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Pelancongan, Seni dan Budaya, Warisan",
+    "office": {
+      "en": "Tourism, Arts and Culture, Heritage",
+      "ms": "Pelancongan, Seni dan Budaya, Warisan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -906,7 +1023,10 @@
     "parliamentarySeat": "Kuala Krai",
     "member": "Hilmi bin Abdullah",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Kerajaan Tempatan, Perumahan, Kesihatan, Alam Sekitar",
+    "office": {
+      "en": "Local Government, Housing, Health, Environment",
+      "ms": "Kerajaan Tempatan, Perumahan, Kesihatan, Alam Sekitar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -946,7 +1066,10 @@
     "parliamentarySeat": "Gua Musang",
     "member": "Dato' Shaari bin Mat Hussain",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Timbalan EXCO Pertanian, Industri Asas Tani, Komoditi",
+    "office": {
+      "en": "Deputy Executive Councillor Agriculture, Agro-based Industry, Commodities",
+      "ms": "Timbalan EXCO Pertanian, Industri Asas Tani, Komoditi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -956,7 +1079,10 @@
     "parliamentarySeat": "Gua Musang",
     "member": "Dato' Mohd Syahbuddin bin Hashim",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Ketua Pembangkang",
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -976,7 +1102,10 @@
     "parliamentarySeat": "Besut",
     "member": "Haji Mohd Nurkhuzaini bin Ab Rahman",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Ekonomi Digital, Pendapatan Baharu, Perdagangan, Industri, Pelaburan",
+    "office": {
+      "en": "Economy Digital, New Revenue, Trade, Industry, Investment",
+      "ms": "Ekonomi Digital, Pendapatan Baharu, Perdagangan, Industri, Pelaburan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -996,7 +1125,10 @@
     "parliamentarySeat": "Besut",
     "member": "Mohd Husaimi bin Hussin",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Timbalan EXCO Ekonomi Digital, Pendapatan Baharu, Perdagangan, Industri, Pelaburan",
+    "office": {
+      "en": "Deputy Executive Councillor Economy Digital, New Revenue, Trade, Industry, Investment",
+      "ms": "Timbalan EXCO Ekonomi Digital, Pendapatan Baharu, Perdagangan, Industri, Pelaburan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1006,7 +1138,10 @@
     "parliamentarySeat": "Setiu",
     "member": "Dato' Dr. Azman bin Ibrahim",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Perladangan, Pertanian, Keterjaminan Makanan, Komoditi",
+    "office": {
+      "en": "Plantation, Agriculture, Food Security, Commodities",
+      "ms": "Perladangan, Pertanian, Keterjaminan Makanan, Komoditi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1016,7 +1151,10 @@
     "parliamentarySeat": "Setiu",
     "member": "Mohd Yusop bin Majid",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Timbalan EXCO Pembangunan Usahawan, Sumber Manusia, Koperasi, Hal Ehwal Pengguna",
+    "office": {
+      "en": "Deputy Executive Councillor Entrepreneurship Development, Human Resources, Cooperatives, Consumer Affairs",
+      "ms": "Timbalan EXCO Pembangunan Usahawan, Sumber Manusia, Koperasi, Hal Ehwal Pengguna"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1046,7 +1184,10 @@
     "parliamentarySeat": "Kuala Nerus",
     "member": "Haji Hishamuddin bin Abdul Karim",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Belia, Sukan, Badan Bukan Kerajaan",
+    "office": {
+      "en": "Youth, Sports, Non-governmental Organisations",
+      "ms": "Belia, Sukan, Badan Bukan Kerajaan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1056,7 +1197,10 @@
     "parliamentarySeat": "Kuala Nerus",
     "member": "Ridzuan bin Hashim",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Maklumat, Dakwah, Pelaksanaan Syariah",
+    "office": {
+      "en": "Deputy Executive Councillor Information, Islamic Outreach, Shariah Implementation",
+      "ms": "Timbalan EXCO Maklumat, Dakwah, Pelaksanaan Syariah"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1066,7 +1210,10 @@
     "parliamentarySeat": "Kuala Nerus",
     "member": "Khazan bin Che Mat",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Timbalan Yang di-Pertua DUN",
+    "office": {
+      "en": "Deputy Speaker of the State Assembly",
+      "ms": "Timbalan Yang di-Pertua DUN"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1086,7 +1233,10 @@
     "parliamentarySeat": "Kuala Terengganu",
     "member": "Dato' Wan Sukairi bin Wan Abdullah",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Kesihatan, Kerajaan Tempatan, Perumahan",
+    "office": {
+      "en": "Health, Local Government, Housing",
+      "ms": "Kesihatan, Kerajaan Tempatan, Perumahan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1096,7 +1246,10 @@
     "parliamentarySeat": "Kuala Terengganu",
     "member": "Ahmad Shah bin Muhamed",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Pendidikan, Pendidikan Tinggi, Sains dan Teknologi, Modal Insan",
+    "office": {
+      "en": "Deputy Executive Councillor Education, Higher Education, Science and Technology, Human Capital",
+      "ms": "Timbalan EXCO Pendidikan, Pendidikan Tinggi, Sains dan Teknologi, Modal Insan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1106,7 +1259,10 @@
     "parliamentarySeat": "Kuala Terengganu",
     "member": "Zuraida binti Md Noor",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Pembangunan Wanita dan Keluarga, Kebajikan, Perpaduan Negara",
+    "office": {
+      "en": "Deputy Executive Councillor Women Development and Family, Welfare, National Unity",
+      "ms": "Timbalan EXCO Pembangunan Wanita dan Keluarga, Kebajikan, Perpaduan Negara"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1116,7 +1272,10 @@
     "parliamentarySeat": "Kuala Terengganu",
     "member": "Dr. Muhammad Khalil bin Abdul Hadi",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Maklumat, Dakwah, Pelaksanaan Syariah",
+    "office": {
+      "en": "Information, Islamic Outreach, Shariah Implementation",
+      "ms": "Maklumat, Dakwah, Pelaksanaan Syariah"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1126,7 +1285,10 @@
     "parliamentarySeat": "Marang",
     "member": "Dato' Ariffin bin Deraman",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pembangunan Usahawan, Sumber Manusia, Kerjasama, Hal Ehwal Pengguna",
+    "office": {
+      "en": "Entrepreneurship Development, Human Resources, Cooperation, Consumer Affairs",
+      "ms": "Pembangunan Usahawan, Sumber Manusia, Kerjasama, Hal Ehwal Pengguna"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1136,7 +1298,10 @@
     "parliamentarySeat": "Marang",
     "member": "Dato' Mohd Nor bin Hamzah",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Yang di-Pertua DUN",
+    "office": {
+      "en": "Speaker of the State Assembly",
+      "ms": "Yang di-Pertua DUN"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1146,7 +1311,10 @@
     "parliamentarySeat": "Marang",
     "member": "Dato' Seri Ir. Dr. Ahmad Samsuri bin Mokhtar",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Menteri Besar, Ekonomi, Kewangan, Pelaburan, Tanah, Sumber Asli, Ahli Parlimen P040 Kemaman",
+    "office": {
+      "en": "Chief Minister, Economy, Finance, Investment, Land, Natural Resources, Member of Parliament P040 Kemaman",
+      "ms": "Menteri Besar, Ekonomi, Kewangan, Pelaburan, Tanah, Sumber Asli, Ahli Parlimen P040 Kemaman"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1156,7 +1324,10 @@
     "parliamentarySeat": "Marang",
     "member": "Sulaiman bin Sulong",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Pelancongan, Budaya, Alam Sekitar, Perubahan Iklim",
+    "office": {
+      "en": "Deputy Executive Councillor Tourism, Culture, Environment, Climate Change",
+      "ms": "Timbalan EXCO Pelancongan, Budaya, Alam Sekitar, Perubahan Iklim"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1166,7 +1337,10 @@
     "parliamentarySeat": "Hulu Terengganu",
     "member": "Mohd Zawawi bin Ismail",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Timbalan EXCO Infrastruktur, Utiliti, Pembangunan Luar Bandar",
+    "office": {
+      "en": "Deputy Executive Councillor Infrastructure, Utilities, Rural Development",
+      "ms": "Timbalan EXCO Infrastruktur, Utiliti, Pembangunan Luar Bandar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1176,7 +1350,10 @@
     "parliamentarySeat": "Hulu Terengganu",
     "member": "Hilmi bin Harun",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Perladangan, Pertanian, Keterjaminan Makanan, Komoditi",
+    "office": {
+      "en": "Deputy Executive Councillor Plantation, Agriculture, Food Security, Commodities",
+      "ms": "Timbalan EXCO Perladangan, Pertanian, Keterjaminan Makanan, Komoditi"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1186,7 +1363,10 @@
     "parliamentarySeat": "Hulu Terengganu",
     "member": "Dr. Mamad bin Puteh",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Ekonomi, Kewangan, Pelaburan, Tanah, Sumber Asli",
+    "office": {
+      "en": "Deputy Executive Councillor Economy, Finance, Investment, Land, Natural Resources",
+      "ms": "Timbalan EXCO Ekonomi, Kewangan, Pelaburan, Tanah, Sumber Asli"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1196,7 +1376,10 @@
     "parliamentarySeat": "Hulu Terengganu",
     "member": "Ustaz Maliaman bin Kassim",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Wanita dan Pembangunan Keluarga, Kebajikan, Perpaduan Negara",
+    "office": {
+      "en": "Women and Family Development, Welfare, National Unity",
+      "ms": "Wanita dan Pembangunan Keluarga, Kebajikan, Perpaduan Negara"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1216,7 +1399,10 @@
     "parliamentarySeat": "Dungun",
     "member": "Mohd Fadhli Rahmi bin Zulkifli",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Belia, Sukan, Badan Bukan Kerajaan",
+    "office": {
+      "en": "Deputy Executive Councillor Youth, Sports, Non-governmental Organisations",
+      "ms": "Timbalan EXCO Belia, Sukan, Badan Bukan Kerajaan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1236,7 +1422,10 @@
     "parliamentarySeat": "Dungun",
     "member": "Dato' Ustaz Haji Satiful Bahri bin Mamat",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pendidikan, Pendidikan Tinggi, Sains dan Teknologi, Modal Insan",
+    "office": {
+      "en": "Education, Higher Education, Science and Technology, Human Capital",
+      "ms": "Pendidikan, Pendidikan Tinggi, Sains dan Teknologi, Modal Insan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1246,7 +1435,10 @@
     "parliamentarySeat": "Kemaman",
     "member": "Ir. Saiful Azmi bin Suhaili",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Kesihatan, Kerajaan Tempatan, Perumahan",
+    "office": {
+      "en": "Deputy Executive Councillor Health, Local Government, Housing",
+      "ms": "Timbalan EXCO Kesihatan, Kerajaan Tempatan, Perumahan"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1256,7 +1448,10 @@
     "parliamentarySeat": "Kemaman",
     "member": "Dato' Razali bin Idris",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
-    "office": "Pelancongan, Budaya, Alam Sekitar, Perubahan Iklim",
+    "office": {
+      "en": "Tourism, Culture, Environment, Climate Change",
+      "ms": "Pelancongan, Budaya, Alam Sekitar, Perubahan Iklim"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1266,7 +1461,10 @@
     "parliamentarySeat": "Kemaman",
     "member": "Dato' Hanafiah bin Mat",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Infrastruktur, Utiliti, Pembangunan Luar Bandar",
+    "office": {
+      "en": "Infrastructure, Utilities, Rural Development",
+      "ms": "Infrastruktur, Utiliti, Pembangunan Luar Bandar"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1336,7 +1534,10 @@
     "parliamentarySeat": "Tasek Gelugor",
     "member": "Muhammad Fauzi bin Yusoff",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Ketua Pembangkang",
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1436,7 +1637,10 @@
     "parliamentarySeat": "Bukit Mertajam",
     "member": "Daniel Gooi Zi Sen",
     "party": "Democratic Action Party (DAP)",
-    "office": "Belia, Sukan, Kesihatan",
+    "office": {
+      "en": "Youth, Sports, Health",
+      "ms": "Belia, Sukan, Kesihatan"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1446,7 +1650,10 @@
     "parliamentarySeat": "Batu Kawan",
     "member": "Dato' Seri Sundarajoo a/l Somu",
     "party": "Democratic Action Party (DAP)",
-    "office": "Perumahan, Alam Sekitar",
+    "office": {
+      "en": "Housing, Environment",
+      "ms": "Perumahan, Alam Sekitar"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1466,7 +1673,10 @@
     "parliamentarySeat": "Batu Kawan",
     "member": "Goh Choon Aik",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Perdagangan, Perpaduan Komuniti",
+    "office": {
+      "en": "Trade, Community Unity",
+      "ms": "Perdagangan, Perpaduan Komuniti"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1476,7 +1686,10 @@
     "parliamentarySeat": "Nibong Tebal",
     "member": "Jason H'ng Mooi Lye",
     "party": "Democratic Action Party (DAP)",
-    "office": "Kerajaan Tempatan, Perancangan Bandar dan Desa",
+    "office": {
+      "en": "Local Government, Town and Country Planning",
+      "ms": "Kerajaan Tempatan, Perancangan Bandar dan Desa"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1496,7 +1709,10 @@
     "parliamentarySeat": "Nibong Tebal",
     "member": "Dato' Haji Rashidi bin Zinol",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pembangunan Keusahawanan, Pembangunan Luar Bandar, Agroteknologi & Keselematan Makanan",
+    "office": {
+      "en": "Entrepreneurship Development, Rural Development, Agroteknologi & Keselematan Food",
+      "ms": "Pembangunan Keusahawanan, Pembangunan Luar Bandar, Agroteknologi & Keselematan Makanan"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -1506,7 +1722,10 @@
     "parliamentarySeat": "Bukit Bendera",
     "member": "Zairil bin Khir Johari",
     "party": "Democratic Action Party (DAP)",
-    "office": "Infrastruktur, Pengangkutan, Pembangunan Digital",
+    "office": {
+      "en": "Infrastructure, Transport, Digital Development",
+      "ms": "Infrastruktur, Pengangkutan, Pembangunan Digital"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1516,7 +1735,10 @@
     "parliamentarySeat": "Bukit Bendera",
     "member": "Lim Guan Eng",
     "party": "Democratic Action Party (DAP)",
-    "office": "Ahli Parlimen P043 Bagan",
+    "office": {
+      "en": "Member of Parliament P043 Bagan",
+      "ms": "Ahli Parlimen P043 Bagan"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1546,7 +1768,10 @@
     "parliamentarySeat": "Tanjong",
     "member": "Chow Kon Yeow",
     "party": "Democratic Action Party (DAP)",
-    "office": "Ketua Menteri, Kewangan, Pembangunan Ekonomi, Tanah, Komunikasi, Ahli Parlimen P046 Batu Kawan",
+    "office": {
+      "en": "Chief Minister, Finance, Economic Development, Land, Communications, Member of Parliament P046 Batu Kawan",
+      "ms": "Ketua Menteri, Kewangan, Pembangunan Ekonomi, Tanah, Komunikasi, Ahli Parlimen P046 Batu Kawan"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1576,7 +1801,10 @@
     "parliamentarySeat": "Jelutong",
     "member": "Jagdeep Singh Deo a/l Karpal Singh",
     "party": "Democratic Action Party (DAP)",
-    "office": "Timbalan Ketua Menteri II, Pembangunan Modal Insan, Sains dan Teknologi",
+    "office": {
+      "en": "Deputy Chief Minister II, Human Capital Development, Science and Technology",
+      "ms": "Timbalan Ketua Menteri II, Pembangunan Modal Insan, Sains dan Teknologi"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1586,7 +1814,10 @@
     "parliamentarySeat": "Jelutong",
     "member": "Lim Siew Khim",
     "party": "Democratic Action Party (DAP)",
-    "office": "Pembangunan Sosial, Kebajikan, Hal Ehwal Agama Bukan Islam",
+    "office": {
+      "en": "Social Development, Welfare, Religious Affairs Non-Muslim",
+      "ms": "Pembangunan Sosial, Kebajikan, Hal Ehwal Agama Bukan Islam"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1626,7 +1857,10 @@
     "parliamentarySeat": "Bukit Gelugor",
     "member": "Wong Hon Wai",
     "party": "Democratic Action Party (DAP)",
-    "office": "Pelancongan, Ekonomi Kreatif",
+    "office": {
+      "en": "Tourism, Economy Kreatif",
+      "ms": "Pelancongan, Ekonomi Kreatif"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1656,7 +1890,10 @@
     "parliamentarySeat": "Bayan Baru",
     "member": "Dato' Dr. Mohamad bin Abdul Hamid",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Timbalan Ketua Menteri I, Pembangunan Islam, Pendidikan, Pendidikan Tinggi, Pembangunan Koperasi",
+    "office": {
+      "en": "Deputy Chief Minister I, Islamic Development, Education, Higher Education, Cooperative Development",
+      "ms": "Timbalan Ketua Menteri I, Pembangunan Islam, Pendidikan, Pendidikan Tinggi, Pembangunan Koperasi"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1666,7 +1903,10 @@
     "parliamentarySeat": "Balik Pulau",
     "member": "Dato' Azrul Mahathir bin Aziz",
     "party": "Parti Amanah Negara (AMANAH)",
-    "office": "Timbalan Yang di-Pertua DUN",
+    "office": {
+      "en": "Deputy Speaker of the State Assembly",
+      "ms": "Timbalan Yang di-Pertua DUN"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1706,7 +1946,10 @@
     "parliamentarySeat": "Gerik",
     "member": "Dato' Salbiah binti Mohamed",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Wanita, Keluarga, Kebajikan Sosial, Pembangunan Usahawan",
+    "office": {
+      "en": "Women, Family, Social Welfare, Entrepreneurship Development",
+      "ms": "Wanita, Keluarga, Kebajikan Sosial, Pembangunan Usahawan"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1726,7 +1969,10 @@
     "parliamentarySeat": "Lenggong",
     "member": "Dato' Seri Saarani bin Mohamad",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Menteri Besar, Kewangan, Keselematan, Tanah, Sumber Asli, Perancangan Ekonomi, Syarikat Berkaitan Kerajaan",
+    "office": {
+      "en": "Chief Minister, Finance, Keselematan, Land, Natural Resources, Economic Planning, Government-linked Companies",
+      "ms": "Menteri Besar, Kewangan, Keselematan, Tanah, Sumber Asli, Perancangan Ekonomi, Syarikat Berkaitan Kerajaan"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -1796,7 +2042,10 @@
     "parliamentarySeat": "Bagan Serai",
     "member": "Razman bin Zakaria",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Ketua Pembangkang",
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -1866,7 +2115,10 @@
     "parliamentarySeat": "Taiping",
     "member": "Teh Kok Lim",
     "party": "Democratic Action Party (DAP)",
-    "office": "Sains, Alam Sekitar, Teknologi Hijau",
+    "office": {
+      "en": "Science, Environment, Green Technology",
+      "ms": "Sains, Alam Sekitar, Teknologi Hijau"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1896,7 +2148,10 @@
     "parliamentarySeat": "Sungai Siput",
     "member": "Dato' Mohd Zolkafly bin Harun",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pembangunan Luar Bandar, Perladangan, Pertanian, Industri Makanan",
+    "office": {
+      "en": "Rural Development, Plantation, Agriculture, Industry Food",
+      "ms": "Pembangunan Luar Bandar, Perladangan, Pertanian, Industri Makanan"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -1906,7 +2161,10 @@
     "parliamentarySeat": "Sungai Siput",
     "member": "Loh Sze Yee",
     "party": "Democratic Action Party (DAP)",
-    "office": "Pelancongan, Industri, Pelaburan, Pembangunan Koridor",
+    "office": {
+      "en": "Tourism, Industry, Investment, Corridor Development",
+      "ms": "Pelancongan, Industri, Pelaburan, Pembangunan Koridor"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1936,7 +2194,10 @@
     "parliamentarySeat": "Ipoh Timor",
     "member": "Jenny Choy Tsi Jen",
     "party": "Democratic Action Party (DAP)",
-    "office": "Timbalan Yang di-Pertua DUN",
+    "office": {
+      "en": "Deputy Speaker of the State Assembly",
+      "ms": "Timbalan Yang di-Pertua DUN"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -1976,7 +2237,10 @@
     "parliamentarySeat": "Ipoh Barat",
     "member": "Nga Kor Ming",
     "party": "Democratic Action Party (DAP)",
-    "office": "Member of Parliament for P076 Teluk Intan, Minister for Housing and Local Government",
+    "office": {
+      "en": "Member of Parliament P076 Teluk Intan, Minister of Housing and Local Government",
+      "ms": "Ahli Parlimen P076 Teluk Intan, Menteri Perumahan dan Kerajaan Tempatan"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2076,7 +2340,10 @@
     "parliamentarySeat": "Parit",
     "member": "Dato' Khairudin bin Abu Hanipah",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pendidikan, Pendidikan Tinggi, Belia dan Sukan",
+    "office": {
+      "en": "Education, Higher Education, Youth and Sports",
+      "ms": "Pendidikan, Pendidikan Tinggi, Belia dan Sukan"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2116,7 +2383,10 @@
     "parliamentarySeat": "Kampar",
     "member": "Mohd Azlan bin Helmi",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Komunikasi, Multimedia, Organisasi Bukan Kerajaan",
+    "office": {
+      "en": "Communications, Multimedia, Non-governmental Organisations",
+      "ms": "Komunikasi, Multimedia, Organisasi Bukan Kerajaan"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2126,7 +2396,10 @@
     "parliamentarySeat": "Gopeng",
     "member": "Dato' Seri Ir. Haji Mohammad Nizar bin Jamaluddin",
     "party": "Parti Amanah Negara (AMANAH)",
-    "office": "Infrastruktur, Tenaga, Air, Pengangkutan Awam",
+    "office": {
+      "en": "Infrastructure, Energy, Water, Public Transport",
+      "ms": "Infrastruktur, Tenaga, Air, Pengangkutan Awam"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2146,7 +2419,10 @@
     "parliamentarySeat": "Gopeng",
     "member": "Sandrea Ng Shy Ching",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Perumahan, Kerajaan Tempatan",
+    "office": {
+      "en": "Housing, Local Government",
+      "ms": "Perumahan, Kerajaan Tempatan"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2236,7 +2512,10 @@
     "parliamentarySeat": "Teluk Intan",
     "member": "Woo Kah Leong",
     "party": "Democratic Action Party (DAP)",
-    "office": "Perdagangan Dalam Negeri, Koperasi, Hal Ehwal Pengguna, Kampung Baru Cina",
+    "office": {
+      "en": "Domestic Trade, Cooperatives, Consumer Affairs, New Chinese Villages",
+      "ms": "Perdagangan Dalam Negeri, Koperasi, Hal Ehwal Pengguna, Kampung Baru Cina"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2256,7 +2535,10 @@
     "parliamentarySeat": "Tanjong Malim",
     "member": "Dato' Sivanesan a/l Achalingam",
     "party": "Democratic Action Party (DAP)",
-    "office": "Sumber Manusia, Kesihatan, Hal Ehwal Komuniti India",
+    "office": {
+      "en": "Human Resources, Health, Indian Community Affairs",
+      "ms": "Sumber Manusia, Kesihatan, Hal Ehwal Komuniti India"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2277,7 +2559,7 @@
     "member": "Salina binti Samsudin",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": "Barisan Nasional (BN)"  
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "C01",
@@ -2296,7 +2578,10 @@
     "parliamentarySeat": "Cameron Highlands",
     "member": "Dato' Sri Diraja Wan Rosdy bin Wan Ismail",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Menteri Besar, Kewangan, Tanah, Sumber Asli, Tenaga dan Air, Ekonomi, Komiditi, Pertanian",
+    "office": {
+      "en": "Chief Minister, Finance, Land, Natural Resources, Energy and Water, Economy, Commodities, Agriculture",
+      "ms": "Menteri Besar, Kewangan, Tanah, Sumber Asli, Tenaga dan Air, Ekonomi, Komiditi, Pertanian"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2316,7 +2601,10 @@
     "parliamentarySeat": "Lipis",
     "member": "Dato' Sri Tuan Ibrahim bin Tuan Man",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Ketua Pembangkang, Ahli Parlimen P024 Kubang Kerian",
+    "office": {
+      "en": "Opposition Leader, Member of Parliament P024 Kubang Kerian",
+      "ms": "Ketua Pembangkang, Ahli Parlimen P024 Kubang Kerian"
+    },
     "coalition": "Perikatan Nasional (PN)"
   },
   {
@@ -2326,7 +2614,10 @@
     "parliamentarySeat": "Lipis",
     "member": "Dato' Sri Mohd Soffi bin Abd Razak",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Perladangan, Industri Asas Tani, Bioteknologi, Pendidikan",
+    "office": {
+      "en": "Plantation, Agro-based Industry, Bioteknologi, Education",
+      "ms": "Perladangan, Industri Asas Tani, Bioteknologi, Pendidikan"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2356,7 +2647,10 @@
     "parliamentarySeat": "Raub",
     "member": "Fadzli bin Mohamad Kamal",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Komunikasi dan Multimedia, Belia dan Sukan, Hal Ehwal NGO",
+    "office": {
+      "en": "Communications and Multimedia, Youth and Sports, NGO Affairs",
+      "ms": "Komunikasi dan Multimedia, Belia dan Sukan, Hal Ehwal NGO"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2416,7 +2710,10 @@
     "parliamentarySeat": "Kuantan",
     "member": "Sim Chon Siang",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Hal Ehwal Pengguna, Sumber Manusia",
+    "office": {
+      "en": "Consumer Affairs, Human Resources",
+      "ms": "Hal Ehwal Pengguna, Sumber Manusia"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2486,7 +2783,10 @@
     "parliamentarySeat": "Pekan",
     "member": "Dato' Mohamad Nizar bin Mohamad Najib",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pelaburan, Industri",
+    "office": {
+      "en": "Investment, Industry",
+      "ms": "Pelaburan, Industri"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2496,7 +2796,10 @@
     "parliamentarySeat": "Pekan",
     "member": "Dato' Seri Mohd Fakhruddin bin Mohd Ariff",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Perumahan, Kerajaan Tempatan, Teknologi Hijau",
+    "office": {
+      "en": "Housing, Local Government, Green Technology",
+      "ms": "Perumahan, Kerajaan Tempatan, Teknologi Hijau"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2556,7 +2859,10 @@
     "parliamentarySeat": "Kuala Krau",
     "member": "Dato' Sri Syed Ibrahim bin Syed Ahmad",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Hal Ehwal Islam, Pembangunan Luar Bandar, Hal Ehwal Orang Asli",
+    "office": {
+      "en": "Islamic Affairs, Rural Development, Indigenous People Affairs",
+      "ms": "Hal Ehwal Islam, Pembangunan Luar Bandar, Hal Ehwal Orang Asli"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2606,7 +2912,10 @@
     "parliamentarySeat": "Bentong",
     "member": "Lee Chin Chen",
     "party": "Democratic Action Party (DAP)",
-    "office": "Timbalan Yang di-Pertua DUN",
+    "office": {
+      "en": "Deputy Speaker of the State Assembly",
+      "ms": "Timbalan Yang di-Pertua DUN"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2636,7 +2945,10 @@
     "parliamentarySeat": "Bentong",
     "member": "Dato' Amizar bin Abu Adam",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Hal Ehwal FELDA, Koperasi, Pembangunan Usahawan",
+    "office": {
+      "en": "FELDA Affairs, Cooperatives, Entrepreneurship Development",
+      "ms": "Hal Ehwal FELDA, Koperasi, Pembangunan Usahawan"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2646,7 +2958,10 @@
     "parliamentarySeat": "Bera",
     "member": "Dato' Sabariah binti Saidan",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Kebajikan Awam, Pembangunan Wanita dan Keluarga",
+    "office": {
+      "en": "Welfare Awam, Women Development and Family",
+      "ms": "Kebajikan Awam, Pembangunan Wanita dan Keluarga"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2656,7 +2971,10 @@
     "parliamentarySeat": "Bera",
     "member": "Leong Yu Man",
     "party": "Democratic Action Party (DAP)",
-    "office": "Perpaduan, Pelancongan dan Budaya",
+    "office": {
+      "en": "Unity, Tourism and Culture",
+      "ms": "Perpaduan, Pelancongan dan Budaya"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2686,7 +3004,10 @@
     "parliamentarySeat": "Rompin",
     "member": "Dato' Razali bin Kassim",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Kerja Raya, Pengangkutan Awam, Kesihatan, Alam Sekitar",
+    "office": {
+      "en": "Public Works, Public Transport, Health, Environment",
+      "ms": "Kerja Raya, Pengangkutan Awam, Kesihatan, Alam Sekitar"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2756,7 +3077,10 @@
     "parliamentarySeat": "Sabak Bernam",
     "member": "Dato' Haji Rizam bin Haji Ismail",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pembangunan Luar Bandar, Kelestarian Kampung Tradisional, Perpaduan Negera, Hal Ehwal Pengguna dan Koperasi",
+    "office": {
+      "en": "Rural Development, Traditional Village Sustainability, National Unity, Consumer Affairs and Cooperatives",
+      "ms": "Pembangunan Luar Bandar, Kelestarian Kampung Tradisional, Perpaduan Negera, Hal Ehwal Pengguna dan Koperasi"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -2786,7 +3110,10 @@
     "parliamentarySeat": "Sungai Besar",
     "member": "Dato' Ng Suee Lim",
     "party": "Democratic Action Party (DAP)",
-    "office": "Pembangunan Kerajaan Tempatan, Pelancongan, Pembangunan Kampung Baru",
+    "office": {
+      "en": "Development Local Government, Tourism, New Village Development",
+      "ms": "Pembangunan Kerajaan Tempatan, Pelancongan, Pembangunan Kampung Baru"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -2807,7 +3134,7 @@
     "member": "Pang Sock Tao",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B07",
@@ -2815,7 +3142,7 @@
     "seat": "Batang Kali",
     "parliamentarySeat": "Hulu Selangor",
     "member": "Muhammad Muhaimin Harith bin Abdullah Sani",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
     "coalition": "N/A"
   },
@@ -2827,7 +3154,7 @@
     "member": "Dr. Mohd Zamri bin Mohd Zainuldin",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B09",
@@ -2835,7 +3162,7 @@
     "seat": "Permatang",
     "parliamentarySeat": "Tanjong Karang",
     "member": "Nurul Syazwani binti Noh",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
     "coalition": "N/A"
   },
@@ -2845,7 +3172,7 @@
     "seat": "Bukit Melawati",
     "parliamentarySeat": "Kuala Selangor",
     "member": "Dato' Noorazley bin Yahya",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
     "coalition": "N/A"
   },
@@ -2857,7 +3184,7 @@
     "member": "Jefri bin Mejan",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B12",
@@ -2865,7 +3192,7 @@
     "seat": "Jeram",
     "parliamentarySeat": "Kuala Selangor",
     "member": "Dato' Harrison bin Hassan",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
     "coalition": "N/A"
   },
@@ -2875,7 +3202,7 @@
     "seat": "Kuang",
     "parliamentarySeat": "Selayang",
     "member": "Mohd Rafiq bin Mohd Abdullah",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
     "coalition": "N/A"
   },
@@ -2887,7 +3214,7 @@
     "member": "Chua Wei Kiat",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B15",
@@ -2896,8 +3223,11 @@
     "parliamentarySeat": "Selayang",
     "member": "Anfaal binti Saari",
     "party": "Parti Amanah Negara (AMANAH)",
-    "office": "Permerkasaan Wanita dan Keluarga, Kebajikan Sosial, Ekonomi Penjagaan",
-    "coalition": null
+    "office": {
+      "en": "Permerkasaan Women and Family, Social Welfare, Economy Penjagaan",
+      "ms": "Permerkasaan Wanita dan Keluarga, Kebajikan Sosial, Ekonomi Penjagaan"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B16",
@@ -2906,8 +3236,11 @@
     "parliamentarySeat": "Gombak",
     "member": "Dato' Seri Amirudin bin Shari",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Menteri Besar, Pembangunan Tanah dan Sumber Asli, Kewangan dan Tindakan Ekonomi, Pemodenan Pentadbiran dan Pendigitalan Kerajaan, Komunikasi Strategik, Pendidikan dan Pembangunan Modal Insan, Ahli Parlimen P098 Gombak",
-    "coalition": null
+    "office": {
+      "en": "Chief Minister, Land Development and Natural Resources, Finance and Economic Action, Modernisation Administration and Digitalisation Government, Strategic Communications, Education and Human Capital Development, Member of Parliament P098 Gombak",
+      "ms": "Menteri Besar, Pembangunan Tanah dan Sumber Asli, Kewangan dan Tindakan Ekonomi, Pemodenan Pentadbiran dan Pendigitalan Kerajaan, Komunikasi Strategik, Pendidikan dan Pembangunan Modal Insan, Ahli Parlimen P098 Gombak"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B17",
@@ -2915,7 +3248,7 @@
     "seat": "Gombak Setia",
     "parliamentarySeat": "Gombak",
     "member": "Muhammad Hilman bin Idham",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
     "coalition": "N/A"
   },
@@ -2925,7 +3258,7 @@
     "seat": "Hulu Kelang",
     "parliamentarySeat": "Gombak",
     "member": "Dato' Seri Mohamed Azmin bin Ali",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
     "coalition": "N/A"
   },
@@ -2937,7 +3270,7 @@
     "member": "Mohd Kamri bin Kamaruddin",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B20",
@@ -2947,7 +3280,7 @@
     "member": "Syed Ahmad bin Syed Abdul Rahman Al-Hadad",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B21",
@@ -2956,8 +3289,11 @@
     "parliamentarySeat": "Pandan",
     "member": "Dato' Ir. Izham bin Hashim",
     "party": "Parti Amanah Negara (AMANAH)",
-    "office": "Pembangunan Infrastuktur, Pemodenan Pertanian dan Perladangan, Keselematan Makanan dan Industri Asas Tani",
-    "coalition": null
+    "office": {
+      "en": "Development Infrastuktur, Agricultural Modernisation and Plantation, Keselematan Food and Agro-based Industry",
+      "ms": "Pembangunan Infrastuktur, Pemodenan Pertanian dan Perladangan, Keselematan Makanan dan Industri Asas Tani"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B22",
@@ -2967,7 +3303,7 @@
     "member": "Yew Jia Haur",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B23",
@@ -2977,7 +3313,7 @@
     "member": "Datuk Wira Johan bin Abdul Aziz",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "B24",
@@ -2987,7 +3323,7 @@
     "member": "Nushi bin Mahfodz",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B25",
@@ -2997,7 +3333,7 @@
     "member": "David Cheong Kian Young",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B26",
@@ -3006,8 +3342,11 @@
     "parliamentarySeat": "Bangi",
     "member": "Mohd Shafie bin Ngah",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Ketua Pembangkang",
-    "coalition": null
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B27",
@@ -3017,7 +3356,7 @@
     "member": "Wayne Ong Chun Wei",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B28",
@@ -3027,7 +3366,7 @@
     "member": "Wong Siew Ki",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B29",
@@ -3037,7 +3376,7 @@
     "member": "Abbas Salimi bin Azmi",
     "party": "Parti Amanah Negara (AMANAH)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B30",
@@ -3046,8 +3385,11 @@
     "parliamentarySeat": "Subang",
     "member": "Ng Sze Han",
     "party": "Democratic Action Party (DAP)",
-    "office": "Pelaburan dan Perdagangan, Pembangunan SME dan Wilayah Ekonomi Baharu, Mobiliti Selangor",
-    "coalition": null
+    "office": {
+      "en": "Investment and Trade, SME Development and New Economic Regions, Mobiliti Selangor",
+      "ms": "Pelaburan dan Perdagangan, Pembangunan SME dan Wilayah Ekonomi Baharu, Mobiliti Selangor"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B31",
@@ -3057,7 +3399,7 @@
     "member": "Michelle Ng Mei Sze",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B32",
@@ -3066,8 +3408,11 @@
     "parliamentarySeat": "Petaling Jaya",
     "member": "Dr. Mohammad Fahmi bin Ngah",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Hal Ehwal Islam, Industri Halal, Inkurtulasi Sains, Teknologi dan Inovasi, Infrastruktur Digital",
-    "coalition": null
+    "office": {
+      "en": "Islamic Affairs, Industry Halal, Inkurtulasi Science, Technology and Innovation, Infrastructure Digital",
+      "ms": "Hal Ehwal Islam, Industri Halal, Inkurtulasi Sains, Teknologi dan Inovasi, Infrastruktur Digital"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B33",
@@ -3075,7 +3420,7 @@
     "seat": "Taman Medan",
     "parliamentarySeat": "Petaling Jaya",
     "member": "Dr. Afif bin Bahardin",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
     "coalition": "N/A"
   },
@@ -3087,7 +3432,7 @@
     "member": "Rajiv s/o Rishyakaran",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B35",
@@ -3097,7 +3442,7 @@
     "member": "Lim Yi Wei",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B36",
@@ -3106,8 +3451,11 @@
     "parliamentarySeat": "Damansara",
     "member": "Jamaliah binti Jamaluddin",
     "party": "Democratic Action Party (DAP)",
-    "office": "Kesihatan Awam, Alam Sekitar, Perubahan Iklim, Teknologi Hijau",
-    "coalition": null
+    "office": {
+      "en": "Public Health, Environment, Climate Change, Green Technology",
+      "ms": "Kesihatan Awam, Alam Sekitar, Perubahan Iklim, Teknologi Hijau"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B37",
@@ -3117,7 +3465,7 @@
     "member": "Pua Pei Ling",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B38",
@@ -3127,7 +3475,7 @@
     "member": "Dato' Dr. Ab Halim bin Tamuri",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B39",
@@ -3137,7 +3485,7 @@
     "member": "Muhammad Izuan bin Ahmad Kasim",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B40",
@@ -3146,8 +3494,11 @@
     "parliamentarySeat": "Shah Alam",
     "member": "Mohd Najwan bin Halimi",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Pembangunan Belia dan Sukan, Pemerkasaan Usahawan dan Ekonomi Kreatif, Pengurusan Bencana",
-    "coalition": null
+    "office": {
+      "en": "Youth Development and Sports, Pemerkasaan Entrepreneurship and Economy Kreatif, Disaster Management",
+      "ms": "Pembangunan Belia dan Sukan, Pemerkasaan Usahawan dan Ekonomi Kreatif, Pengurusan Bencana"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B41",
@@ -3157,7 +3508,7 @@
     "member": "Danial Al-Rashid bin Haron Aminar Rashid",
     "party": "Parti Amanah Negara (AMANAH)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B42",
@@ -3167,7 +3518,7 @@
     "member": "Mariam binti Abdul Rashid",
     "party": "Parti Amanah Negara (AMANAH)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B43",
@@ -3177,7 +3528,7 @@
     "member": "Noor Najhan bin Mohamad Salleh",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B44",
@@ -3187,7 +3538,7 @@
     "member": "Datuk Abdul Rashid bin Asari",
     "party": "IND",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "B45",
@@ -3197,7 +3548,7 @@
     "member": "Dr. Quah Perng Fei",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B46",
@@ -3207,7 +3558,7 @@
     "member": "Azmizam bin Zaman Huri",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B47",
@@ -3217,7 +3568,7 @@
     "member": "Tony Leong Tuck Chee",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B48",
@@ -3227,7 +3578,7 @@
     "member": "Dr. Gunarajah a/l R. George",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B49",
@@ -3235,9 +3586,9 @@
     "seat": "Sungai Kandis",
     "parliamentarySeat": "Kota Raja",
     "member": "Wan Dzahanurin bin Ahmad",
-    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)" ,
+    "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B50",
@@ -3247,7 +3598,7 @@
     "member": "Preakas a/l Sampunathan",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B51",
@@ -3256,8 +3607,11 @@
     "parliamentarySeat": "Kuala Langat",
     "member": "Dato' Dr. Ahmad Yunus bin Hairi",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Ahli Parlimen P112 Kuala Langat",
-    "coalition": null
+    "office": {
+      "en": "Member of Parliament P112 Kuala Langat",
+      "ms": "Ahli Parlimen P112 Kuala Langat"
+    },
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "B52",
@@ -3266,8 +3620,11 @@
     "parliamentarySeat": "Kuala Langat",
     "member": "Papparaidu a/l Veraman",
     "party": "Democratic Action Party (DAP)",
-    "office": "Sumber Manusia, Pembasmian Kemiskinan, Hal Ehwal Orang Asli dan Minoriti",
-    "coalition": null
+    "office": {
+      "en": "Human Resources, Poverty Eradication, Indigenous People Affairs and Minorities",
+      "ms": "Sumber Manusia, Pembasmian Kemiskinan, Hal Ehwal Orang Asli dan Minoriti"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B53",
@@ -3286,8 +3643,11 @@
     "parliamentarySeat": "Sepang",
     "member": "Datuk Borhan bin Aman Shah",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Perumahan dan Pembangunan Bandar Lestari, Budaya, Adat Resam dan Warisan Melayu",
-    "coalition": null
+    "office": {
+      "en": "Housing and Urban Development Lestari, Culture, Adat Resam and Heritage Malay",
+      "ms": "Perumahan dan Pembangunan Bandar Lestari, Budaya, Adat Resam dan Warisan Melayu"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "B55",
@@ -3307,7 +3667,7 @@
     "member": "Lwi Kian Keong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N01",
@@ -3357,7 +3717,7 @@
     "member": "Mohd Fairuz bin Mohd Isa",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "N06",
@@ -3367,7 +3727,7 @@
     "member": "Dato' Haji Mustapha bin Nagoor",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N07",
@@ -3376,8 +3736,11 @@
     "parliamentarySeat": "Jempol",
     "member": "Dato' Haji Mohd Zaidy bin Abdul Kadir",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pendidikan, Pendidikan Tinggi, Modal Insan dan Sumber Manusia, Pelancongan",
-    "coalition": null
+    "office": {
+      "en": "Education, Higher Education, Human Capital and Human Resources, Tourism",
+      "ms": "Pendidikan, Pendidikan Tinggi, Modal Insan dan Sumber Manusia, Pelancongan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N08",
@@ -3387,7 +3750,7 @@
     "member": "Teo Kok Seong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N09",
@@ -3397,7 +3760,7 @@
     "member": "Datuk Haji Mohd Asna bin Haji Amin",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N10",
@@ -3406,8 +3769,11 @@
     "parliamentarySeat": "Seremban",
     "member": "Arul Kumar a/l Jambunathan",
     "party": "Democratic Action Party (DAP)",
-    "office": "Ketua Pembangkang",
-    "coalition": null
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N11",
@@ -3417,7 +3783,7 @@
     "member": "Chew Seh Yong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N12",
@@ -3427,7 +3793,7 @@
     "member": "Ho Weng Wah",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N13",
@@ -3437,7 +3803,7 @@
     "member": "Datuk Razali bin Abu Samah",
     "party": "Parti Wawasan Negara (WAWASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "N14",
@@ -3447,7 +3813,7 @@
     "member": "Dato' Dr. Mohamad Rafie bin Abdul Malek",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "N15",
@@ -3456,8 +3822,11 @@
     "parliamentarySeat": "Kuala Pilah",
     "member": "Dato' Haji Ismail bin Haji Lasim",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Menteri Besar, Hal Ehwal Islam dan Keselematan, Kewangan, Tanah dan Sumber Asli, Pelaburan, Industri, Infrastruktur dan Utiliti, Inftastruktur dan Kemudahan Awam, Hal Ehwal Luar Bandar, Pembangunan Koridor, FELDA",
-    "coalition": null
+    "office": {
+      "en": "Chief Minister, Islamic Affairs and Keselematan, Finance, Land and Natural Resources, Investment, Industry, Infrastructure and Utilities, Inftastruktur and Facilities Awam, Rural Affairs, Corridor Development, FELDA",
+      "ms": "Menteri Besar, Hal Ehwal Islam dan Keselematan, Kewangan, Tanah dan Sumber Asli, Pelaburan, Industri, Infrastruktur dan Utiliti, Inftastruktur dan Kemudahan Awam, Hal Ehwal Luar Bandar, Pembangunan Koridor, FELDA"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N16",
@@ -3467,7 +3836,7 @@
     "member": "Muhammad Sufian bin Maradzi",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N17",
@@ -3476,8 +3845,11 @@
     "parliamentarySeat": "Kuala Pilah",
     "member": "Mohamad Qayyum bin Abd Jalil",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Belia dan Sukan, Sains, Teknologi dan Inovasi, Komunikasi dan Maklumat",
-    "coalition": null
+    "office": {
+      "en": "Youth and Sports, Science, Technology and Innovation, Communications and Information",
+      "ms": "Belia dan Sukan, Sains, Teknologi dan Inovasi, Komunikasi dan Maklumat"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N18",
@@ -3487,7 +3859,7 @@
     "member": "S Leza bin Md Yasin",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N19",
@@ -3497,7 +3869,7 @@
     "member": "Dato' Haji Saiful Yazan bin Sulaiman",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N20",
@@ -3507,7 +3879,7 @@
     "member": "Siti Nur Umaira binti Hashim",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N21",
@@ -3517,7 +3889,7 @@
     "member": "Nicole Tan Lee Koon",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N22",
@@ -3527,7 +3899,7 @@
     "member": "Siau Meow Kong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N23",
@@ -3537,7 +3909,7 @@
     "member": "Lee Kai Yet",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N24",
@@ -3547,7 +3919,7 @@
     "member": "Mugunthan a/l Subramaniam",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N25",
@@ -3556,8 +3928,11 @@
     "parliamentarySeat": "Rembau",
     "member": "Haji Kamarol Ridzuan bin Mohd Zain",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan Yang di-Pertua DUN",
-    "coalition": null
+    "office": {
+      "en": "Deputy Speaker of the State Assembly",
+      "ms": "Timbalan Yang di-Pertua DUN"
+    },
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "N26",
@@ -3567,7 +3942,7 @@
     "member": "Dato' Haji Zaifulbahri bin Haji Idris",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N27",
@@ -3576,8 +3951,11 @@
     "parliamentarySeat": "Rembau",
     "member": "Dato' Seri Utama Haji Mohamad bin Haji Hasan",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Ahli Parlimen P131 Rembau, Menteri Luar Negeri",
-    "coalition": null
+    "office": {
+      "en": "Member of Parliament P131 Rembau, Minister of Foreign Affairs",
+      "ms": "Ahli Parlimen P131 Rembau, Menteri Luar Negeri"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N28",
@@ -3586,8 +3964,11 @@
     "parliamentarySeat": "Rembau",
     "member": "Suhaimi bin Aini",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Kesihatan, Hal Ehwal Wanita dan Kebajikan Sosial, Seni dan Budaya",
-    "coalition": null
+    "office": {
+      "en": "Health, Women Affairs and Social Welfare, Arts and Culture",
+      "ms": "Kesihatan, Hal Ehwal Wanita dan Kebajikan Sosial, Seni dan Budaya"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N29",
@@ -3597,7 +3978,7 @@
     "member": "Dato' Yew Boon Lye",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N30",
@@ -3607,7 +3988,7 @@
     "member": "Choo Ken Hwa",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N31",
@@ -3616,8 +3997,11 @@
     "parliamentarySeat": "Port Dickson",
     "member": "Haji Abdul Fatah bin Zakaria",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Perpaduan Negara, Integrasi, Badan Bukan Kerajaan (NGO), Konsumerisme",
-    "coalition": null
+    "office": {
+      "en": "National Unity, Integration, Non-governmental Organisations (NGO), Consumerism",
+      "ms": "Perpaduan Negara, Integrasi, Badan Bukan Kerajaan (NGO), Konsumerisme"
+    },
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "N32",
@@ -3627,7 +4011,7 @@
     "member": "Dato' Mohd Faizal bin Ramli",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N33",
@@ -3637,7 +4021,7 @@
     "member": "Dato' Dr. Rajasekaran a/l Gunnasekaran",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "N34",
@@ -3646,8 +4030,11 @@
     "parliamentarySeat": "Tampin",
     "member": "Haji Ridzuan bin Ahmad",
     "party": "Parti Wawasan Negara (WAWASAN)",
-    "office": "Koperasi, Pertainan, Keterjaminan Makanan, Kos Sara Hidup, Perubahan Iklim",
-    "coalition": null
+    "office": {
+      "en": "Cooperatives, Agriculture, Food Security, Cost of Living, Climate Change",
+      "ms": "Koperasi, Pertainan, Keterjaminan Makanan, Kos Sara Hidup, Perubahan Iklim"
+    },
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "N35",
@@ -3657,7 +4044,7 @@
     "member": "Suhaimizan bin Bizar",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "N36",
@@ -3666,8 +4053,11 @@
     "parliamentarySeat": "Tampin",
     "member": "Koh Kim Swee",
     "party": "Malaysian Chinese Association (MCA)",
-    "office": "Perumahan dan Kerajaan Tempatan, Pengangkutan, Hal Ehwal Bukan Islam",
-    "coalition": null
+    "office": {
+      "en": "Housing and Local Government, Transport, Non-Muslim Affairs",
+      "ms": "Perumahan dan Kerajaan Tempatan, Pengangkutan, Hal Ehwal Bukan Islam"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M01",
@@ -3676,7 +4066,10 @@
     "parliamentarySeat": "Masjid Tanah",
     "member": "Datuk Rosli bin Abdullah",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Pertanian, Alam Sekitar, Pengurusan Bencana",
+    "office": {
+      "en": "Deputy Executive Councillor Agriculture, Environment, Disaster Management",
+      "ms": "Timbalan EXCO Pertanian, Alam Sekitar, Pengurusan Bencana"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -3686,7 +4079,10 @@
     "parliamentarySeat": "Masjid Tanah",
     "member": "Datuk Seri Utama Dr. Ab Rauf bin Yusoh",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Ketua Menteri, Perancangan Ekonomi, Kewangan, Hal Ehwal Tanah, Pelaburan, Industri",
+    "office": {
+      "en": "Chief Minister, Economic Planning, Finance, Land Affairs, Investment, Industry",
+      "ms": "Ketua Menteri, Perancangan Ekonomi, Kewangan, Hal Ehwal Tanah, Pelaburan, Industri"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -3696,7 +4092,10 @@
     "parliamentarySeat": "Masjid Tanah",
     "member": "Datuk Hameed bin Mytheen Kunju Basheer",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Kerja Raya, Infrastruktur, Pengangkutan",
+    "office": {
+      "en": "Public Works, Infrastructure, Transport",
+      "ms": "Kerja Raya, Infrastruktur, Pengangkutan"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -3706,7 +4105,10 @@
     "parliamentarySeat": "Masjid Tanah",
     "member": "Abdul Hakim bin Abdul Wahid",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Hal Ehwal Agama, Pembangunan Usahawan, Koperasi, Hal Ehwal Pengguna",
+    "office": {
+      "en": "Deputy Executive Councillor Religious Affairs, Entrepreneurship Development, Cooperatives, Consumer Affairs",
+      "ms": "Timbalan EXCO Hal Ehwal Agama, Pembangunan Usahawan, Koperasi, Hal Ehwal Pengguna"
+    },
     "coalition": "Barisan Nasional (BN)"
   },
   {
@@ -3716,8 +4118,11 @@
     "parliamentarySeat": "Masjid Tanah",
     "member": "Datuk Zulkiflee bin Mohd Zin",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Kesihatan, Modal Insan",
-    "coalition": null 
+    "office": {
+      "en": "Deputy Executive Councillor Health, Human Capital",
+      "ms": "Timbalan EXCO Kesihatan, Modal Insan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M06",
@@ -3726,8 +4131,11 @@
     "parliamentarySeat": "Alor Gajah",
     "member": "Ahmad Morazril bin Abd Aziz",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Sains, Teknologi, Inovasi, Komunikasi Digital",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Science, Technology, Innovation, Communications Digital",
+      "ms": "Timbalan EXCO Sains, Teknologi, Inovasi, Komunikasi Digital"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M07",
@@ -3736,8 +4144,11 @@
     "parliamentarySeat": "Alor Gajah",
     "member": "Nadarajah a/l Sellappa",
     "party": "Malaysian Indian Congress (MIC)",
-    "office": "Belia, Sukan, Badan Bukan Kerajaan (NGO)",
-    "coalition": null
+    "office": {
+      "en": "Youth, Sports, Non-governmental Organisations (NGO)",
+      "ms": "Belia, Sukan, Badan Bukan Kerajaan (NGO)"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M08",
@@ -3746,8 +4157,11 @@
     "parliamentarySeat": "Alor Gajah",
     "member": "Datuk Ngwe Hee Sem",
     "party": "Malaysian Chinese Association (MCA)",
-    "office": "Timbalan EXCO Perancangan Ekonomi, Kewangan, Hal Ehwal Tanah, Pelaburan, Industri",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Economic Planning, Finance, Land Affairs, Investment, Industry",
+      "ms": "Timbalan EXCO Perancangan Ekonomi, Kewangan, Hal Ehwal Tanah, Pelaburan, Industri"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M09",
@@ -3756,8 +4170,11 @@
     "parliamentarySeat": "Alor Gajah",
     "member": "Datuk Dr. Mustafa bin Musa",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Kerja Raya, Infrastruktur, Pengangkutan",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Public Works, Infrastructure, Transport",
+      "ms": "Timbalan EXCO Kerja Raya, Infrastruktur, Pengangkutan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M10",
@@ -3766,8 +4183,11 @@
     "parliamentarySeat": "Alor Gajah",
     "member": "Datuk Dr. Fairul Nizam bin Roslan",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pelancongan, Warisan, Budaya, Perpaduan",
-    "coalition": null
+    "office": {
+      "en": "Tourism, Heritage, Culture, Unity",
+      "ms": "Pelancongan, Warisan, Budaya, Perpaduan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M11",
@@ -3776,8 +4196,11 @@
     "parliamentarySeat": "Tangga Batu",
     "member": "Datuk Rais bin Yasin",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Hal Ehwal Agama, Pembangunan Usahawan, Koperasi, Hal Ehwal Pengguna",
-    "coalition": null
+    "office": {
+      "en": "Religious Affairs, Entrepreneurship Development, Cooperatives, Consumer Affairs",
+      "ms": "Hal Ehwal Agama, Pembangunan Usahawan, Koperasi, Hal Ehwal Pengguna"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M12",
@@ -3786,8 +4209,11 @@
     "parliamentarySeat": "Tangga Batu",
     "member": "Datuk Tuminah binti Kadi @ Mohd Hashim",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Pendidikan, Pendidikan Tinggi, Pembangunan Pendidikan dan Latihan Teknikal dan Vokasional (TVET)",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Education, Higher Education, Technical and Vocational Education and Training Development (TVET)",
+      "ms": "Timbalan EXCO Pendidikan, Pendidikan Tinggi, Pembangunan Pendidikan dan Latihan Teknikal dan Vokasional (TVET)"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M13",
@@ -3796,8 +4222,11 @@
     "parliamentarySeat": "Tangga Batu",
     "member": "Haji Rafie bin Ahmad",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Timbalan EXCO Belia, Sukan, Badan Bukan Kerajaan (NGO)",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Youth, Sports, Non-governmental Organisations (NGO)",
+      "ms": "Timbalan EXCO Belia, Sukan, Badan Bukan Kerajaan (NGO)"
+    },
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "M14",
@@ -3806,8 +4235,11 @@
     "parliamentarySeat": "Tangga Batu",
     "member": "Datuk Wira Lim Ban Hong",
     "party": "Malaysian Chinese Association (MCA)",
-    "office": "Kesihatan, Modal Insan",
-    "coalition": null
+    "office": {
+      "en": "Health, Human Capital",
+      "ms": "Kesihatan, Modal Insan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M15",
@@ -3816,8 +4248,11 @@
     "parliamentarySeat": "Hang Tuah Jaya",
     "member": "Siti Aisyah binti Mahmood",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Pembangunan Wanita, Pembangunan Keluarga, Pembangunan Masyarakat",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Women Development, Family Development, Community Development",
+      "ms": "Timbalan EXCO Pembangunan Wanita, Pembangunan Keluarga, Pembangunan Masyarakat"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M16",
@@ -3826,8 +4261,11 @@
     "parliamentarySeat": "Hang Tuah Jaya",
     "member": "Kerk Chee Yee",
     "party": "Democratic Action Party (DAP)",
-    "office": "Ketua Pembangkang",
-    "coalition": null
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "M17",
@@ -3836,8 +4274,11 @@
     "parliamentarySeat": "Hang Tuah Jaya",
     "member": "Haji Muhammad Ridzuan bin Mohd Sarif",
     "party": "Parti Islam Se-Malaysia (PAS)",
-    "office": "Pertanian, Alam Sekitar, Pengurusan Bencana",
-    "coalition": null
+    "office": {
+      "en": "Agriculture, Environment, Disaster Management",
+      "ms": "Pertanian, Alam Sekitar, Pengurusan Bencana"
+    },
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "M18",
@@ -3846,8 +4287,11 @@
     "parliamentarySeat": "Hang Tuah Jaya",
     "member": "Datuk Mohd Ridhwan bin Mohd Ali",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pendidikan, Pendidikan Tinggi, Pembangunan Pendidikan dan Latihan Teknikal dan Vokasional (TVET)",
-    "coalition": null
+    "office": {
+      "en": "Education, Higher Education, Technical and Vocational Education and Training Development (TVET)",
+      "ms": "Pendidikan, Pendidikan Tinggi, Pembangunan Pendidikan dan Latihan Teknikal dan Vokasional (TVET)"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M19",
@@ -3857,7 +4301,7 @@
     "member": "Allex Seah Shoo Chin",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "M20",
@@ -3867,7 +4311,7 @@
     "member": "Low Chee Leong",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "M21",
@@ -3876,8 +4320,11 @@
     "parliamentarySeat": "Kota Melaka",
     "member": "Datuk Mohd Noor Helmy bin Abdul Halem",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Perancangan Ekonomi, Kewangan, Hal Ehwal Tanah, Pelaburan, Industri",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Economic Planning, Finance, Land Affairs, Investment, Industry",
+      "ms": "Timbalan EXCO Perancangan Ekonomi, Kewangan, Hal Ehwal Tanah, Pelaburan, Industri"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M22",
@@ -3887,7 +4334,7 @@
     "member": "Leng Chau Yen",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "M23",
@@ -3896,8 +4343,11 @@
     "parliamentarySeat": "Kota Melaka",
     "member": "Datuk Wira Abdul Razak bin Abdul Rahman",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Perumahan, Kerajaan Tempatan, Kemajuan Bandar Luar",
-    "coalition": null
+    "office": {
+      "en": "Housing, Local Government, Rural and Urban Development",
+      "ms": "Perumahan, Kerajaan Tempatan, Kemajuan Bandar Luar"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M24",
@@ -3907,7 +4357,7 @@
     "member": "Mohd Yadzil bin Yaakub",
     "party": "Parti Wawasan Negara (WAWASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "M25",
@@ -3916,8 +4366,11 @@
     "parliamentarySeat": "Jasin",
     "member": "Datuk Khaidhirah binti Abu Zahar",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pembangunan Wanita, Pembangunan Keluarga, Pembangunan Masyarakat",
-    "coalition": null
+    "office": {
+      "en": "Women Development, Family Development, Community Development",
+      "ms": "Pembangunan Wanita, Pembangunan Keluarga, Pembangunan Masyarakat"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M26",
@@ -3926,8 +4379,11 @@
     "parliamentarySeat": "Jasin",
     "member": "Datuk Azman bin Abdullah",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Pelancongan, Warisan, Budaya, Perpaduan",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Tourism, Heritage, Culture, Unity",
+      "ms": "Timbalan EXCO Pelancongan, Warisan, Budaya, Perpaduan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M27",
@@ -3936,8 +4392,11 @@
     "parliamentarySeat": "Jasin",
     "member": "Datuk Dr. Muhamad Akmal bin Saleh",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Sains, Teknologi, Inovasi, Komunikasi Digital",
-    "coalition": null
+    "office": {
+      "en": "Science, Technology, Innovation, Communications Digital",
+      "ms": "Sains, Teknologi, Inovasi, Komunikasi Digital"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "M28",
@@ -3946,8 +4405,11 @@
     "parliamentarySeat": "Jasin",
     "member": "Jezlee bin Pit",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Timbalan EXCO Perumahan, Kerajaan Tempatan, Pembangunan Luar Bandar",
-    "coalition": null
+    "office": {
+      "en": "Deputy Executive Councillor Housing, Local Government, Rural Development",
+      "ms": "Timbalan EXCO Perumahan, Kerajaan Tempatan, Pembangunan Luar Bandar"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J01",
@@ -3967,7 +4429,7 @@
     "member": "See Ann Giap",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
-    "coalition": "Pakatan Harapan (PH)"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J03",
@@ -3977,7 +4439,7 @@
     "member": "Haji Anuar bin Abdul Manap",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J04",
@@ -3987,7 +4449,7 @@
     "member": "Raven Kumar s/o Krishnasamy",
     "party": "Malaysian Indian Congress (MIC)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J05",
@@ -3997,7 +4459,7 @@
     "member": "Mohd Azahar bin Ibrahim",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J06",
@@ -4007,7 +4469,7 @@
     "member": "Tan Chong",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J07",
@@ -4017,7 +4479,7 @@
     "member": "Haji Ahmad Syar'e bin Yusof",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J08",
@@ -4026,8 +4488,11 @@
     "parliamentarySeat": "Pagoh",
     "member": "Ir. Ts. Haji Mohamad Fazli bin Salleh",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Kerja Raya, Pengangkutan, Infrastruktur, Komunikasi",
-    "coalition": null
+    "office": {
+      "en": "Public Works, Transport, Infrastructure, Communications",
+      "ms": "Kerja Raya, Pengangkutan, Infrastruktur, Komunikasi"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J09",
@@ -4037,7 +4502,7 @@
     "member": "Sahrihan bin Jani",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J10",
@@ -4047,7 +4512,7 @@
     "member": "Datuk Haw Chin Teck",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J11",
@@ -4057,7 +4522,7 @@
     "member": "Nadhirah Afiqah binti Abdul Rahim",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J12",
@@ -4067,7 +4532,7 @@
     "member": "Ng Yak Howe",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "J13",
@@ -4077,7 +4542,7 @@
     "member": "Ir. Ts. Is. Gs. PMr. Haji Nazri bin Abdul Rahman",
     "party": "Parti Amanah Negara (AMANAH)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "J14",
@@ -4087,7 +4552,7 @@
     "member": "Mohd Ghazali bin Sabari",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J15",
@@ -4097,7 +4562,7 @@
     "member": "Dato' Ashari bin Md Sarip",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J16",
@@ -4107,7 +4572,7 @@
     "member": "Haji Selamat bin Takim",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J17",
@@ -4116,8 +4581,11 @@
     "parliamentarySeat": "Parit Sulong",
     "member": "Haji Mohd Fared bin Haji Mohd Khalid",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Hal Ehwal Agama Islam",
-    "coalition": null
+    "office": {
+      "en": "Islamic Affairs",
+      "ms": "Hal Ehwal Agama Islam"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J18",
@@ -4127,7 +4595,7 @@
     "member": "Dato' Haji Zulkurnain bin Haji Kamisan",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J19",
@@ -4136,8 +4604,11 @@
     "parliamentarySeat": "Ayer Hitam",
     "member": "Ling Tian Soon",
     "party": "Malaysian Chinese Association (MCA)",
-    "office": "Kesihatan, Alam Sekitar, Kampung Bahru",
-    "coalition": null
+    "office": {
+      "en": "Health, Environment, Village New",
+      "ms": "Kesihatan, Alam Sekitar, Kampung Bahru"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J20",
@@ -4147,7 +4618,7 @@
     "member": "Datuk Haji Samsolbari bin Jamali",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J21",
@@ -4157,7 +4628,7 @@
     "member": "Datuk Mohamad Najib bin Samuri",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J22",
@@ -4167,7 +4638,7 @@
     "member": "Hajah Nor Rashidah binti Haji Ramli",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J23",
@@ -4177,7 +4648,7 @@
     "member": "Felicia Poh Rui Ling",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "J24",
@@ -4187,7 +4658,7 @@
     "member": "Haji Mohd Yusla bin Ismail",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J25",
@@ -4197,7 +4668,7 @@
     "member": "Haji Zaidi bin Japar",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J26",
@@ -4206,8 +4677,11 @@
     "parliamentarySeat": "Simpang Renggam",
     "member": "Dato' Onn Hafiz bin Ghazi",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Menteri Besar, Sumber Asli, Pentadbiran, Kewangan, Perancangan, Pembangunan Ekonomi, Pelancongan",
-    "coalition": null
+    "office": {
+      "en": "Chief Minister, Natural Resources, Administration, Finance, Planning, Economic Development, Tourism",
+      "ms": "Menteri Besar, Sumber Asli, Pentadbiran, Kewangan, Perancangan, Pembangunan Ekonomi, Pelancongan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J27",
@@ -4217,7 +4691,7 @@
     "member": "Chua Jian Boon",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J28",
@@ -4227,7 +4701,7 @@
     "member": "Chu Poh Yee",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "J29",
@@ -4237,7 +4711,7 @@
     "member": "Syed Hussein bin Syed Abdullah",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J30",
@@ -4246,8 +4720,11 @@
     "parliamentarySeat": "Sembrong",
     "member": "Lee Ting Han",
     "party": "Malaysian Chinese Association (MCA)",
-    "office": "Pelaburan, Perdagangan, Hal Ehwal Pengguna, Sumber Manusia",
-    "coalition": null
+    "office": {
+      "en": "Investment, Trade, Consumer Affairs, Human Resources",
+      "ms": "Pelaburan, Perdagangan, Hal Ehwal Pengguna, Sumber Manusia"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J31",
@@ -4257,7 +4734,7 @@
     "member": "Rugendran Vellayan",
     "party": "Malaysian Indian Congress (MIC)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J32",
@@ -4267,7 +4744,7 @@
     "member": "Hajah Alwiyah binti Talib",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J33",
@@ -4277,7 +4754,7 @@
     "member": "Mohd Youzaimi bin Haji Yusof",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J34",
@@ -4286,8 +4763,11 @@
     "parliamentarySeat": "Tenggara",
     "member": "Dr. Muhammad Naqib bin Md Ghazali",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pendidikan, Maklumat",
-    "coalition": null
+    "office": {
+      "en": "Education, Information",
+      "ms": "Pendidikan, Maklumat"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J35",
@@ -4297,7 +4777,7 @@
     "member": "Dato' Sri Dr. Haji Adham bin Baba",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J36",
@@ -4307,7 +4787,7 @@
     "member": "Muszaide bin Makmor",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J37",
@@ -4317,7 +4797,7 @@
     "member": "Norlizah binti Noh",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J38",
@@ -4327,7 +4807,7 @@
     "member": "Fauziah binti Misri",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J39",
@@ -4337,7 +4817,7 @@
     "member": "Aznan bin Tamin",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J40",
@@ -4347,7 +4827,7 @@
     "member": "Dato' Haji Abdul Halim bin Suleiman",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J41",
@@ -4357,7 +4837,7 @@
     "member": "Prof. Dr. Maszlee bin Malik",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "J42",
@@ -4367,7 +4847,7 @@
     "member": "Chen San San",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J43",
@@ -4377,7 +4857,7 @@
     "member": "Haji Baharudin bin Mohamed Taib",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J44",
@@ -4386,8 +4866,11 @@
     "parliamentarySeat": "Johor Bahru",
     "member": "Haji Mohd Hairi bin Mad Shah",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Belia dan Sukan, Pembangunan Usahawan, Syarikat-syarikat",
-    "coalition": null
+    "office": {
+      "en": "Youth and Sports, Entrepreneurship Development, Companies",
+      "ms": "Belia dan Sukan, Pembangunan Usahawan, Syarikat-syarikat"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J45",
@@ -4396,8 +4879,11 @@
     "parliamentarySeat": "Johor Bahru",
     "member": "Andrew Chan Kah Eng",
     "party": "Democratic Action Party (DAP)",
-    "office": "Ketua Pembangkang",
-    "coalition": null
+    "office": {
+      "en": "Opposition Leader",
+      "ms": "Ketua Pembangkang"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "J46",
@@ -4406,8 +4892,11 @@
     "parliamentarySeat": "Pulai",
     "member": "Pannir Selvam Paliksina",
     "party": "Malaysian Indian Congress (MIC)",
-    "office": "Perpaduan, Budaya, Warisan",
-    "coalition": null
+    "office": {
+      "en": "Unity, Culture, Heritage",
+      "ms": "Perpaduan, Budaya, Warisan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J47",
@@ -4417,7 +4906,7 @@
     "member": "Datuk Haji Ramlee bin Bohani",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J48",
@@ -4427,7 +4916,7 @@
     "member": "Kartiyaini A/P Jeyapalan",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "J49",
@@ -4437,7 +4926,7 @@
     "member": "Datuk Haji Pandak bin Ahmad",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J50",
@@ -4446,8 +4935,11 @@
     "parliamentarySeat": "Kulai",
     "member": "Dato' Haji Mohd Jafni bin Md Shukor",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Perumahan, Kerajaan Tempatan",
-    "coalition": null
+    "office": {
+      "en": "Housing, Local Government",
+      "ms": "Perumahan, Kerajaan Tempatan"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J51",
@@ -4457,7 +4949,7 @@
     "member": "Kumaran Ramakrishnan",
     "party": "Malaysian Indian Congress (MIC)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J52",
@@ -4467,7 +4959,7 @@
     "member": "Wong Bor Yang",
     "party": "Democratic Action Party (DAP)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "J53",
@@ -4477,7 +4969,7 @@
     "member": "Dato' Haji Mohd Sumali bin Reduan",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J54",
@@ -4486,8 +4978,11 @@
     "parliamentarySeat": "Pontian",
     "member": "Hajah Hasrunizah binti Haji Hassan",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Wanita, Keluarga dan Pembangunan Komuniti",
-    "coalition": null
+    "office": {
+      "en": "Women, Family and Development Komuniti",
+      "ms": "Wanita, Keluarga dan Pembangunan Komuniti"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J55",
@@ -4497,7 +4992,7 @@
     "member": "Tan Eng Meng",
     "party": "Malaysian Chinese Association (MCA)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "J56",
@@ -4506,8 +5001,11 @@
     "parliamentarySeat": "Tanjong Piai",
     "member": "Haji Md Israk bin Abdullah",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pertanian, Industri Asas Tani, Pembangunan Bandar Luar",
-    "coalition": null
+    "office": {
+      "en": "Agriculture, Agro-based Industry, Rural Development",
+      "ms": "Pertanian, Industri Asas Tani, Pembangunan Bandar Luar"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "S01",
@@ -4527,7 +5025,7 @@
     "member": "Datuk Harun bin Durabi",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": "WARISAN"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "S03",
@@ -4536,8 +5034,11 @@
     "parliamentarySeat": "Kudat",
     "member": "Dato' Sri Dr. Ruddy bin Awah",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Pembantu Menteri Kerja Raya dan Utiliti",
-    "coalition": "Barisan Nasional (BN)"
+    "office": {
+      "en": "Assistant Minister Public Works and Utilities",
+      "ms": "Pembantu Menteri Kerja Raya dan Utiliti"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S04",
@@ -4546,8 +5047,11 @@
     "parliamentarySeat": "Kudat",
     "member": "Datuk Ben Chong Chen Bin",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Pembantu Menteri Kewangan",
-    "coalition": "IND"
+    "office": {
+      "en": "Assistant Minister of Finance",
+      "ms": "Pembantu Menteri Kewangan"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S05",
@@ -4556,8 +5060,11 @@
     "parliamentarySeat": "Kota Marudu",
     "member": "Datuk Julita Mojungki",
     "party": "Parti Bersatu Sabah (PBS)",
-    "office": "Menteri Wanita, Kesihatan dan Kesejahteraan Komuniti",
-    "coalition": "Pakatan Harapan (PH)"
+    "office": {
+      "en": "Minister Women, Health and Well-being Komuniti",
+      "ms": "Menteri Wanita, Kesihatan dan Kesejahteraan Komuniti"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S06",
@@ -4566,8 +5073,11 @@
     "parliamentarySeat": "Kota Marudu",
     "member": "Datuk Dr. Maijol Mahap",
     "party": "IND",
-    "office": "Pembantu Menteri Kerajaan Tempatan dan Perumahan",
-    "coalition": "STAR"
+    "office": {
+      "en": "Assistant Minister Local Government and Housing",
+      "ms": "Pembantu Menteri Kerajaan Tempatan dan Perumahan"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S07",
@@ -4576,8 +5086,11 @@
     "parliamentarySeat": "Kota Marudu",
     "member": "Datuk Hendrus Anding",
     "party": "Parti Bersatu Sabah (PBS)",
-    "office": "Pembantu Menteri Pertanian, Perikanan dan Industri Makanan",
-    "coalition": "Perikatan Nasional (PN)"
+    "office": {
+      "en": "Assistant Minister of Agriculture, Fisheries and Food Industry",
+      "ms": "Pembantu Menteri Pertanian, Perikanan dan Industri Makanan"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S08",
@@ -4586,8 +5099,11 @@
     "parliamentarySeat": "Kota Marudu",
     "member": "Datuk Fairuz bin Renddan",
     "party": "IND",
-    "office": "Pembantu Menteri Kerajaan Tempatan dan Perumahan",
-    "coalition": "KDM"
+    "office": {
+      "en": "Assistant Minister Local Government and Housing",
+      "ms": "Pembantu Menteri Kerajaan Tempatan dan Perumahan"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S09",
@@ -4597,7 +5113,7 @@
     "member": "Datuk Mohd Arsad bin Bistari",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S10",
@@ -4605,9 +5121,12 @@
     "seat": "Usukan",
     "parliamentarySeat": "Kota Belud",
     "member": "Isnaraissah Munirah binti Majilis @ Fakharudy",
-    "party": "WARISAN",
-    "office": "Ahli Parlimen P169 Kota Belud",
-    "coalition": null
+    "party": "Parti Warisan (WARISAN)",
+    "office": {
+      "en": "Member of Parliament P169 Kota Belud",
+      "ms": "Ahli Parlimen P169 Kota Belud"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S11",
@@ -4616,8 +5135,11 @@
     "parliamentarySeat": "Kota Belud",
     "member": "Datuk Ewon Benedick",
     "party": "United Progressive Kinabalu Organisation (UPKO)",
-    "office": "Timbalan Ketua Menteri, Menteri Pembangunan Industri, Keusahawanan dan Pengangkutan,  Ahli Parlimen P174 Penampang",
-    "coalition": null
+    "office": {
+      "en": "Deputy Chief Minister, Minister of Industrial Development, Entrepreneurship and Transport,  Member of Parliament P174 Penampang",
+      "ms": "Timbalan Ketua Menteri, Menteri Pembangunan Industri, Keusahawanan dan Pengangkutan,  Ahli Parlimen P174 Penampang"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S12",
@@ -4626,8 +5148,11 @@
     "parliamentarySeat": "Tuaran",
     "member": "Datuk Seri Panglima Haji Hajiji bin Haji Noor",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Ketua Menteri",
-    "coalition": null
+    "office": {
+      "en": "Chief Minister",
+      "ms": "Ketua Menteri"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S13",
@@ -4637,7 +5162,7 @@
     "member": "Datuk Jasnih bin Daya",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S14",
@@ -4646,8 +5171,11 @@
     "parliamentarySeat": "Tuaran",
     "member": "Datuk Seri Panglima Wilfred Madius bin Tangau",
     "party": "United Progressive Kinabalu Organisation (UPKO)",
-    "office": "Ahli Parlimen P170 Tuaran",
-    "coalition": null
+    "office": {
+      "en": "Member of Parliament P170 Tuaran",
+      "ms": "Ahli Parlimen P170 Tuaran"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S15",
@@ -4656,8 +5184,11 @@
     "parliamentarySeat": "Tuaran",
     "member": "Datuk Joniston bin Lumai @ Bangkuai",
     "party": "Parti Bersatu Sabah (PBS)",
-    "office": "Pembantu Menteri di Jabatan Ketua Menteri",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister in Department Chief Minister",
+      "ms": "Pembantu Menteri di Jabatan Ketua Menteri"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S16",
@@ -4667,7 +5198,7 @@
     "member": "Datuk Dr. Aliakbar bin Gulasan",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": null
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "S17",
@@ -4675,9 +5206,9 @@
     "seat": "Darau",
     "parliamentarySeat": "Sepanggar",
     "member": "Azhar bin Datuk Haji Matussin",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S18",
@@ -4685,9 +5216,9 @@
     "seat": "Inanam",
     "parliamentarySeat": "Sepanggar",
     "member": "Edna Jessica Majimbun",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S19",
@@ -4695,9 +5226,9 @@
     "seat": "Likas",
     "parliamentarySeat": "Kota Kinabalu",
     "member": "Tham Yun Fook",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S20",
@@ -4705,9 +5236,9 @@
     "seat": "Api-Api",
     "parliamentarySeat": "Kota Kinabalu",
     "member": "Loi Kok Liang",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S21",
@@ -4715,9 +5246,9 @@
     "seat": "Luyang",
     "parliamentarySeat": "Kota Kinabalu",
     "member": "Samuel Wong Tshun Chuen",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S22",
@@ -4725,9 +5256,9 @@
     "seat": "Tanjong Aru",
     "parliamentarySeat": "Putatan",
     "member": "Datuk Junz Wong Hong Jun",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S23",
@@ -4737,7 +5268,7 @@
     "member": "Datuk Awang Ahmad Sah bin Datuk Haji Sahari",
     "party": "IND",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S24",
@@ -4747,7 +5278,7 @@
     "member": "Shah Alfie Yahya bin Ahmad Shah",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S25",
@@ -4755,9 +5286,9 @@
     "seat": "Kapayan",
     "parliamentarySeat": "Penampang",
     "member": "Chin Tek Ming",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S26",
@@ -4767,7 +5298,7 @@
     "member": "Datuk Donald Peter Mojuntin",
     "party": "United Progressive Kinabalu Organisation (UPKO)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S27",
@@ -4776,8 +5307,11 @@
     "parliamentarySeat": "Papar",
     "member": "Datuk Juil bin Nuatim",
     "party": "Parti Bersatu Sabah (PBS)",
-    "office": "Pembantu Menteri Pembangunan Luar Bandar",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister Rural Development",
+      "ms": "Pembantu Menteri Pembangunan Luar Bandar"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S28",
@@ -4787,7 +5321,7 @@
     "member": "Dato' Sri Haji Ghulamhaidar @ Yusof bin Khan Bahadar",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S29",
@@ -4797,7 +5331,7 @@
     "member": "Datuk Haji Pengiran Saifuddin bin Pengiran Tahir Petra",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S30",
@@ -4805,9 +5339,9 @@
     "seat": "Bongawan",
     "parliamentarySeat": "Kimanis",
     "member": "Dr. Daud bin Yusof",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S31",
@@ -4816,8 +5350,11 @@
     "parliamentarySeat": "Kimanis",
     "member": "Datuk Dr. Haji Mohd Arifin bin Datuk Haji Mohd Arif",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Menteri Kerajaan Tempatan dan Perumahan",
-    "coalition": null
+    "office": {
+      "en": "Minister Local Government and Housing",
+      "ms": "Menteri Kerajaan Tempatan dan Perumahan"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S32",
@@ -4826,8 +5363,11 @@
     "parliamentarySeat": "Beaufort",
     "member": "Datuk Isnin bin Haji Aliasnih",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Pembantu Menteri di Jabatan Ketua Menteri",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister in Department Chief Minister",
+      "ms": "Pembantu Menteri di Jabatan Ketua Menteri"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S33",
@@ -4836,8 +5376,11 @@
     "parliamentarySeat": "Beaufort",
     "member": "Datuk Limus bin Jury",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Pembantu Menteri Kerja Raya dan Utiliti",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister Public Works and Utilities",
+      "ms": "Pembantu Menteri Kerja Raya dan Utiliti"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S34",
@@ -4846,8 +5389,11 @@
     "parliamentarySeat": "Sipitang",
     "member": "Datuk Haji Ruslan bin Muharam",
     "party": "Parti Bersatu Sabah (PBS)",
-    "office": "Pembantu Menteri Pertanian, Perikanan dan Industri Makanan",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister of Agriculture, Fisheries and Food Industry",
+      "ms": "Pembantu Menteri Pertanian, Perikanan dan Industri Makanan"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S35",
@@ -4855,9 +5401,9 @@
     "seat": "Sindumin",
     "parliamentarySeat": "Sipitang",
     "member": "Yusri bin Pungut",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S36",
@@ -4866,8 +5412,11 @@
     "parliamentarySeat": "Ranau",
     "member": "Datuk Seri Panglima Dr. Joachim Gunsalam",
     "party": "Parti Bersatu Sabah (PBS)",
-    "office": "Timbalan Ketua Menteri dan Menteri Kerja Raya dan Utiliti",
-    "coalition": null
+    "office": {
+      "en": "Deputy Chief Minister and Minister Public Works and Utilities",
+      "ms": "Timbalan Ketua Menteri dan Menteri Kerja Raya dan Utiliti"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S37",
@@ -4876,8 +5425,11 @@
     "parliamentarySeat": "Ranau",
     "member": "Datuk Seri Panglima Haji Masidi bin Manjun",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Timbalan Ketua Menteri dan Menteri Kewangan",
-    "coalition": null
+    "office": {
+      "en": "Deputy Chief Minister and Minister of Finance",
+      "ms": "Timbalan Ketua Menteri dan Menteri Kewangan"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S38",
@@ -4885,9 +5437,9 @@
     "seat": "Paginatan",
     "parliamentarySeat": "Ranau",
     "member": "Datuk Haji Rusdin @ Musidi bin Riman",
-    "party": "KDM",
+    "party": "Parti Kesejahteraan Demokratik Masyarakat (KDM)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S39",
@@ -4895,9 +5447,12 @@
     "seat": "Tambunan",
     "parliamentarySeat": "Keningau",
     "member": "Datuk Seri Panglima Dr. Jeffrey Gapari Kitingan",
-    "party": "STAR",
-    "office": "Ahli Parlimen P180 Keningau",
-    "coalition": null
+    "party": "Parti Solidariti Tanah Airku (STAR)",
+    "office": {
+      "en": "Member of Parliament P180 Keningau",
+      "ms": "Ahli Parlimen P180 Keningau"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S40",
@@ -4905,9 +5460,12 @@
     "seat": "Bingkor",
     "parliamentarySeat": "Keningau",
     "member": "Datuk Mohd Ishak bin Ayub",
-    "party": "STAR",
-    "office": "Pembantu Menteri Kewangan",
-    "coalition": null
+    "party": "Parti Solidariti Tanah Airku (STAR)",
+    "office": {
+      "en": "Assistant Minister of Finance",
+      "ms": "Pembantu Menteri Kewangan"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S41",
@@ -4917,7 +5475,7 @@
     "member": "Datuk Nik Mohd Nadzri bin Nik Zawawi",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "S42",
@@ -4926,8 +5484,11 @@
     "parliamentarySeat": "Tenom",
     "member": "Datuk Jamawi bin Ja'afar",
     "party": "Parti Keadilan Rakyat (PKR)",
-    "office": "Menteri Pertanian, Perikanan dan Industri Makanan",
-    "coalition": null
+    "office": {
+      "en": "Minister of Agriculture, Fisheries and Food Industry",
+      "ms": "Menteri Pertanian, Perikanan dan Industri Makanan"
+    },
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "S43",
@@ -4936,8 +5497,11 @@
     "parliamentarySeat": "Tenom",
     "member": "Datuk Rubin bin Balang",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Menteri Pembangunan Luar Bandar",
-    "coalition": null
+    "office": {
+      "en": "Minister Rural Development",
+      "ms": "Menteri Pembangunan Luar Bandar"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S44",
@@ -4946,8 +5510,11 @@
     "parliamentarySeat": "Pensiangan",
     "member": "Jordan Jude Ellron",
     "party": "IND",
-    "office": "Pembantu Menteri Pendidikan, Sains, Teknologi dan Inovasi",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister of Education, Science, Technology and Innovation",
+      "ms": "Pembantu Menteri Pendidikan, Sains, Teknologi dan Inovasi"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S45",
@@ -4956,8 +5523,11 @@
     "parliamentarySeat": "Pensiangan",
     "member": "Dato' Sri Arthur Joseph Kurup",
     "party": "Parti Bersatu Rakyat Sabah (PBRS)",
-    "office": "Ahli Parlimen P182 Pensiangan, Menteri Sumber Asli dan Kelestarian Alam",
-    "coalition": null
+    "office": {
+      "en": "Member of Parliament P182 Pensiangan, Minister of Natural Resources and Environmental Sustainability",
+      "ms": "Ahli Parlimen P182 Pensiangan, Menteri Sumber Asli dan Kelestarian Alam"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "S46",
@@ -4967,7 +5537,7 @@
     "member": "Datuk Abdul Ghani Mohamed Yassin",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S47",
@@ -4976,8 +5546,11 @@
     "parliamentarySeat": "Beluran",
     "member": "Datuk Jonnybone J Kurum",
     "party": "Parti Bersatu Sabah (PBS)",
-    "office": "Pembantu Menteri Pembangunan Industri, Keusahawanan dan Pengangkutan",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister of Industrial Development, Entrepreneurship and Transport",
+      "ms": "Pembantu Menteri Pembangunan Industri, Keusahawanan dan Pengangkutan"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S48",
@@ -4986,8 +5559,11 @@
     "parliamentarySeat": "Beluran",
     "member": "Datuk James bin Ratib",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Menteri Pendidikan, Sains, Teknologi dan Inovasi",
-    "coalition": null
+    "office": {
+      "en": "Minister of Education, Science, Technology and Innovation",
+      "ms": "Menteri Pendidikan, Sains, Teknologi dan Inovasi"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S49",
@@ -4996,8 +5572,11 @@
     "parliamentarySeat": "Beluran",
     "member": "Datuk Samad bin Jambri",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Pembantu Menteri Pembangunan Luar Bandar",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister Rural Development",
+      "ms": "Pembantu Menteri Pembangunan Luar Bandar"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S50",
@@ -5005,9 +5584,9 @@
     "seat": "Gum-Gum",
     "parliamentarySeat": "Libaran",
     "member": "Arunarsin Taib",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S51",
@@ -5017,7 +5596,7 @@
     "member": "Haji Hazem Mubarak Musa",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S52",
@@ -5025,9 +5604,9 @@
     "seat": "Sungai Sibuga",
     "parliamentarySeat": "Libaran",
     "member": "Nurulasah binti Hassan Alban",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S53",
@@ -5035,9 +5614,9 @@
     "seat": "Sekong",
     "parliamentarySeat": "Batu Sapi",
     "member": "Alias Sani",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S54",
@@ -5045,9 +5624,9 @@
     "seat": "Karamunting",
     "parliamentarySeat": "Batu Sapi",
     "member": "Alex Wong Tshun Khee",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S55",
@@ -5055,9 +5634,9 @@
     "seat": "Elopura",
     "parliamentarySeat": "Sandakan",
     "member": "Calvin Chong Ket Kiun",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S56",
@@ -5065,9 +5644,9 @@
     "seat": "Tanjong Papat",
     "parliamentarySeat": "Sandakan",
     "member": "Alex Thien Ching Qiang",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S57",
@@ -5077,7 +5656,7 @@
     "member": "Datuk Masiung Banah",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S58",
@@ -5087,7 +5666,7 @@
     "member": "Mohd Ismail bin Ayob",
     "party": "United Malays National Organisation (UMNO)",
     "office": null,
-    "coalition": null
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "S59",
@@ -5096,8 +5675,11 @@
     "parliamentarySeat": "Kinabatangan",
     "member": "Datuk Jafry bin Ariffin",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Menteri Pelancongan, Budaya dan Alam Sekitar",
-    "coalition": null
+    "office": {
+      "en": "Minister of Tourism, Culture and Environment",
+      "ms": "Menteri Pelancongan, Budaya dan Alam Sekitar"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "S60",
@@ -5105,9 +5687,9 @@
     "seat": "Tungku",
     "parliamentarySeat": "Lahad Datu",
     "member": "Assaffal bin P. Alian",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S61",
@@ -5115,9 +5697,9 @@
     "seat": "Segama",
     "parliamentarySeat": "Lahad Datu",
     "member": "Muhammad bin Abdul Karim",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S62",
@@ -5125,9 +5707,12 @@
     "seat": "Silam",
     "parliamentarySeat": "Lahad Datu",
     "member": "Dato' Dr. Mohammad Yusof bin Haji Apdal",
-    "party": "WARISAN",
-    "office": "Ahli Parlimen P188 Lahad Datu, Timbalan Menteri Sains, Teknologi dan Inovasi",
-    "coalition": null
+    "party": "Parti Warisan (WARISAN)",
+    "office": {
+      "en": "Member of Parliament P188 Lahad Datu, Deputy Minister of Science, Technology and Innovation",
+      "ms": "Ahli Parlimen P188 Lahad Datu, Timbalan Menteri Sains, Teknologi dan Inovasi"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S63",
@@ -5136,8 +5721,11 @@
     "parliamentarySeat": "Lahad Datu",
     "member": "Dato' Sri Dr. Anil Jeet Singh",
     "party": "United Malays National Organisation (UMNO)",
-    "office": "Pembantu Menteri Belia, Kemajuan Sukan dan Industri Kreatif",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister Youth, Development Sports and Industry Kreatif",
+      "ms": "Pembantu Menteri Belia, Kemajuan Sukan dan Industri Kreatif"
+    },
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "S64",
@@ -5145,9 +5733,9 @@
     "seat": "Sulabayan",
     "parliamentarySeat": "Semporna",
     "member": "Datuk Dr. Haji Jaujan bin Haji Sambakong",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S65",
@@ -5155,9 +5743,12 @@
     "seat": "Senallang",
     "parliamentarySeat": "Semporna",
     "member": "Datuk Seri Panglima Haji Mohd Shafie bin Haji Apdal",
-    "party": "WARISAN",
-    "office": "Ketua Pembangkang, Ahli Parlimen P189 Semporna",
-    "coalition": null
+    "party": "Parti Warisan (WARISAN)",
+    "office": {
+      "en": "Opposition Leader, Member of Parliament P189 Semporna",
+      "ms": "Ketua Pembangkang, Ahli Parlimen P189 Semporna"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S66",
@@ -5165,9 +5756,9 @@
     "seat": "Bugaya",
     "parliamentarySeat": "Semporna",
     "member": "Haji Jamil bin Datuk Haji Hamzah",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S67",
@@ -5177,7 +5768,7 @@
     "member": "Syed Ahmad bin Syed Abas",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S68",
@@ -5186,8 +5777,11 @@
     "parliamentarySeat": "Tawau",
     "member": "Datuk Haji Nizam bin Datuk Seri Panglima Haji Abu Bakar Titingan",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Menteri Pembangunan Belia, Kemajuan Sukan dan Industri Kreatif",
-    "coalition": null
+    "office": {
+      "en": "Minister of Youth Development, Development Sports and Industry Kreatif",
+      "ms": "Menteri Pembangunan Belia, Kemajuan Sukan dan Industri Kreatif"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S69",
@@ -5195,9 +5789,9 @@
     "seat": "Sri Tanjong",
     "parliamentarySeat": "Tawau",
     "member": "Justin Wong Yung Bin",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S70",
@@ -5206,8 +5800,11 @@
     "parliamentarySeat": "Kalabakan",
     "member": "Datuk Rina binti Haji Jainal",
     "party": "IND",
-    "office": "Pembantu Menteri Wanita, Kesihatan dan Kesejahteraan Komuniti",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister Women, Health and Well-being Komuniti",
+      "ms": "Pembantu Menteri Wanita, Kesihatan dan Kesejahteraan Komuniti"
+    },
+    "coalition": "N/A"
   },
   {
     "code": "S71",
@@ -5216,8 +5813,11 @@
     "parliamentarySeat": "Kalabakan",
     "member": "Dr. Andi Muhammad Shamsureezal bin Mohd Sainal",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
-    "office": "Pembantu Menteri Pelancongan, Budaya dan Alam Sekitar",
-    "coalition": null
+    "office": {
+      "en": "Assistant Minister of Tourism, Culture and Environment",
+      "ms": "Pembantu Menteri Pelancongan, Budaya dan Alam Sekitar"
+    },
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "S72",
@@ -5225,9 +5825,9 @@
     "seat": "Merotai",
     "parliamentarySeat": "Kalabakan",
     "member": "Sarifuddin bin Hata",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "S73",
@@ -5235,9 +5835,9 @@
     "seat": "Sebatik",
     "parliamentarySeat": "Kalabakan",
     "member": "Manahing Tinggilani",
-    "party": "WARISAN",
+    "party": "Parti Warisan (WARISAN)",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "Nominated",
@@ -5247,7 +5847,7 @@
     "member": "Datuk Ceasar Mandela Malakun",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "Nominated",
@@ -5257,7 +5857,7 @@
     "member": "Razali Razi",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "Nominated",
@@ -5267,7 +5867,7 @@
     "member": "Abdul Kassim Razali",
     "party": "Parti Gagasan Rakyat Sabah (GAGASAN)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "Nominated",
@@ -5277,7 +5877,7 @@
     "member": "Chin Shu Ying",
     "party": "Liberal Democratic Party (LDP)",
     "office": null,
-    "coalition": null
+    "coalition": "Gabungan Rakyat Sabah (GRS)"
   },
   {
     "code": "Nominated",
@@ -5287,7 +5887,7 @@
     "member": "Grace Lee Li Mei",
     "party": "Parti Keadilan Rakyat (PKR)",
     "office": null,
-    "coalition": null
+    "coalition": "Pakatan Harapan (PH)"
   },
   {
     "code": "Nominated",
@@ -5297,7 +5897,7 @@
     "member": "Roger Chin Ken Fong",
     "party": "IND",
     "office": null,
-    "coalition": null
+    "coalition": "N/A"
   },
   {
     "code": "Q01",
@@ -5316,7 +5916,10 @@
     "parliamentarySeat": "Mas Gading",
     "member": "Datuk Henry @ Harry anak Jinep",
     "party": "Progressive Democratic Party (PDP)",
-    "office": "Timbalan Menteri Pengangkutan",
+    "office": {
+      "en": "Deputy Minister of Transport",
+      "ms": "Timbalan Menteri Pengangkutan"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5336,7 +5939,10 @@
     "parliamentarySeat": "Santubong",
     "member": "Datuk Dr. Haji Abdul Rahman bin Haji Junaidi",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri di Jabatan Premier (DBKU, Hal Ehwal Islam dan Penyelaras Projek untuk Agensi Pembangunan Wilayah)",
+    "office": {
+      "en": "Deputy Minister in the Premier's Department (DBKU, Islamic Affairs and Project Coordinator for Agensi Regional Development)",
+      "ms": "Timbalan Menteri di Jabatan Premier (DBKU, Hal Ehwal Islam dan Penyelaras Projek untuk Agensi Pembangunan Wilayah)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5346,7 +5952,10 @@
     "parliamentarySeat": "Santubong",
     "member": "Datuk Dr. Haji Hazland bin Abang Hipni",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Tenaga dan Kelestarian Alam",
+    "office": {
+      "en": "Deputy Minister of Energy and Environmental Sustainability",
+      "ms": "Timbalan Menteri Tenaga dan Kelestarian Alam"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5366,7 +5975,10 @@
     "parliamentarySeat": "Petra Jaya",
     "member": "Datuk Hajah Sharifah Hasidah binti Sayeed Aman Ghazali",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri di Jabatan Premier (Undang-undang, MA63 dan Hubungan Negeri-Persekutuan)",
+    "office": {
+      "en": "Deputy Minister in the Premier's Department (Undang-undang, MA63 and Hubungan State-Federal)",
+      "ms": "Timbalan Menteri di Jabatan Premier (Undang-undang, MA63 dan Hubungan Negeri-Persekutuan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5376,7 +5988,10 @@
     "parliamentarySeat": "Petra Jaya",
     "member": "Datuk Ibrahim bin Haji Baki",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Utiliti dan Telekomunikasi (Utiliti)",
+    "office": {
+      "en": "Deputy Minister Utilities and Telecommunications (Utilities)",
+      "ms": "Timbalan Menteri Utiliti dan Telekomunikasi (Utiliti)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5406,7 +6021,10 @@
     "parliamentarySeat": "Bandar Kuching",
     "member": "Dr. Kelvin Yii Lee Wuen",
     "party": "Democratic Action Party (DAP)",
-    "office": "Member of the Dewan Rakyat for P195 Bandar Kuching",
+    "office": {
+      "en": "Member of the Dewan Rakyat for P195 Bandar Kuching",
+      "ms": "Ahli Dewan Rakyat untuk P195 Bandar Kuching"
+    },
     "coalition": "Pakatan Harapan (PH)"
   },
   {
@@ -5436,7 +6054,10 @@
     "parliamentarySeat": "Stampin",
     "member": "Prof. Datuk Amar Dr. Sim Kui Hian",
     "party": "Sarawak United People's Party (SUPP)",
-    "office": "Timbalan Premier, Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan",
+    "office": {
+      "en": "Deputy Premier, Minister of Public Health, Housing and Local Government",
+      "ms": "Timbalan Premier, Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5446,7 +6067,10 @@
     "parliamentarySeat": "Kota Samarahan",
     "member": "Dato Sri Abdul Karim bin Rahman Hamzah",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Menteri Pelancongan, Industri Kreatif dan Seni Persembahan, Menteri Pembangunan Belia, Sukan dan Usahawan",
+    "office": {
+      "en": "Minister of Tourism, Creative Industries and Performing Arts, Minister of Youth Development, Sports and Entrepreneurship",
+      "ms": "Menteri Pelancongan, Industri Kreatif dan Seni Persembahan, Menteri Pembangunan Belia, Sukan dan Usahawan"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5486,7 +6110,10 @@
     "parliamentarySeat": "Puncak Borneo",
     "member": "Datuk Dr. Jerip anak Susil",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Pengangkutan",
+    "office": {
+      "en": "Deputy Minister of Transport",
+      "ms": "Timbalan Menteri Pengangkutan"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5496,7 +6123,10 @@
     "parliamentarySeat": "Puncak Borneo",
     "member": "Dato Sri Roland Sagah Wee Inn",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Menteri Pendidikan, Inovasi dan Pembangunan Bakat",
+    "office": {
+      "en": "Minister of Education, Innovation and Talent Development",
+      "ms": "Menteri Pendidikan, Inovasi dan Pembangunan Bakat"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5516,7 +6146,10 @@
     "parliamentarySeat": "Serian",
     "member": "Datuk Maclaine @ Martin Ben",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah (Pembangunan Wilayah)",
+    "office": {
+      "en": "Deputy Minister of Food Industry, Commodities and Regional Development (Regional Development)",
+      "ms": "Timbalan Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah (Pembangunan Wilayah)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5536,7 +6169,10 @@
     "parliamentarySeat": "Batang Sadong",
     "member": "Datuk Ir. Aidel bin Lariwoo",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Pembangunan Infrastruktur dan Pelabuhan (Pembangunan Infrastruktur)",
+    "office": {
+      "en": "Deputy Minister Infrastructure Development and Pelabuhan (Infrastructure Development)",
+      "ms": "Timbalan Menteri Pembangunan Infrastruktur dan Pelabuhan (Pembangunan Infrastruktur)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5556,7 +6192,10 @@
     "parliamentarySeat": "Batang Sadong",
     "member": "Tan Sri Datuk Patinggi Abang Abdul Rahman Zohari bin Tun Abang Openg",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Premier, Menteri Kewangan dan Ekonomi Baharu I, Menteri Sumber Asli dan Pembangunan Bandar I, Menteri Tenaga dan Kelestarian Alam",
+    "office": {
+      "en": "Premier, Minister of Finance and New Economy I, Minister of Natural Resources and Urban Development I, Minister of Energy and Environmental Sustainability",
+      "ms": "Premier, Menteri Kewangan dan Ekonomi Baharu I, Menteri Sumber Asli dan Pembangunan Bandar I, Menteri Tenaga dan Kelestarian Alam"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5566,7 +6205,10 @@
     "parliamentarySeat": "Batang Lupar",
     "member": "Dato Sri Haji Julaihi bin Haji Narawi",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Menteri Utiliti dan Telekomunikasi",
+    "office": {
+      "en": "Minister Utilities and Telecommunications",
+      "ms": "Menteri Utiliti dan Telekomunikasi"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5596,7 +6238,10 @@
     "parliamentarySeat": "Sri Aman",
     "member": "Datuk Snowdan Donald Lawan",
     "party": "Parti Rakyat Sarawak (PRS)",
-    "office": "Timbalan Menteri Pelancongan, Industri Kreatif dan Seni Persembahan (Industri Kreatif dan Seni Persembahan)",
+    "office": {
+      "en": "Deputy Minister of Tourism, Creative Industries and Performing Arts (Creative Industries and Performing Arts)",
+      "ms": "Timbalan Menteri Pelancongan, Industri Kreatif dan Seni Persembahan (Industri Kreatif dan Seni Persembahan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5616,7 +6261,10 @@
     "parliamentarySeat": "Sri Aman",
     "member": "Leonard Libau anak Anol",
     "party": "Sarawak United People's Party (SUPP)",
-    "office": "Timbalan Menteri Pendidikan, Inovasi dan Pembangunan Bakan (Pembangunan Bakan)",
+    "office": {
+      "en": "Deputy Minister of Education, Innovation and Talent Development (Talent Development)",
+      "ms": "Timbalan Menteri Pendidikan, Inovasi dan Pembangunan Bakan (Pembangunan Bakan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5636,7 +6284,10 @@
     "parliamentarySeat": "Lubok Antu",
     "member": "Datuk Dr. Malcolm Mussen anak Lamoh",
     "party": "Parti Rakyat Sarawak (PRS)",
-    "office": "Timbalan Menteri Perdagangan Antarabangsa dan Pelaburan",
+    "office": {
+      "en": "Deputy Minister International Trade and Investment",
+      "ms": "Timbalan Menteri Perdagangan Antarabangsa dan Pelaburan"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5646,7 +6297,10 @@
     "parliamentarySeat": "Betong",
     "member": "Datuk Ricky @ Mohammad Razi bin Sitam",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti (Pembangunan Kesejahteraan Komuniti)",
+    "office": {
+      "en": "Deputy Minister Women Development, Children and Well-being Komuniti (Development Well-being Komuniti)",
+      "ms": "Timbalan Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti (Pembangunan Kesejahteraan Komuniti)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5656,7 +6310,10 @@
     "parliamentarySeat": "Betong",
     "member": "Datuk Gerald Rentap Jabu",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Pembangunan Belia, Sukan dan Usahawan (Pembangunan Belia dan Sukan)",
+    "office": {
+      "en": "Deputy Minister of Youth Development, Sports and Entrepreneurship (Youth Development and Sports)",
+      "ms": "Timbalan Menteri Pembangunan Belia, Sukan dan Usahawan (Pembangunan Belia dan Sukan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5666,7 +6323,10 @@
     "parliamentarySeat": "Betong",
     "member": "Datuk Amar Douglas Uggah Embas",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Premier, Menteri Kewangan dan Ekonomi Baharu II, Menteri Infrastruktur dan Pembangunan Pelabuhan",
+    "office": {
+      "en": "Deputy Premier, Minister of Finance and New Economy II, Minister Infrastructure and Development Pelabuhan",
+      "ms": "Timbalan Premier, Menteri Kewangan dan Ekonomi Baharu II, Menteri Infrastruktur dan Pembangunan Pelabuhan"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5706,7 +6366,10 @@
     "parliamentarySeat": "Tanjong Manis",
     "member": "Datuk Haji Talif @ Len bin Salleh",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Sumber Asli dan Pembangunan Bandar",
+    "office": {
+      "en": "Deputy Minister of Natural Resources and Urban Development",
+      "ms": "Timbalan Menteri Sumber Asli dan Pembangunan Bandar"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5716,7 +6379,10 @@
     "parliamentarySeat": "Tanjong Manis",
     "member": "Datuk Abdullah bin Haji Saidol",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri di Jabatan Premier (Hal Ehwal Korporat dan UKAS)",
+    "office": {
+      "en": "Deputy Minister in the Premier's Department (Corporate Affairs and UKAS)",
+      "ms": "Timbalan Menteri di Jabatan Premier (Hal Ehwal Korporat dan UKAS)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5736,7 +6402,10 @@
     "parliamentarySeat": "Igan",
     "member": "Dato Murshid Diraja Dr. Juanda Jaya",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri di Jabatan Premier (Integriti dan Ombudsman)",
+    "office": {
+      "en": "Deputy Minister in the Premier's Department (Integriti and Ombudsman)",
+      "ms": "Timbalan Menteri di Jabatan Premier (Integriti dan Ombudsman)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5746,7 +6415,10 @@
     "parliamentarySeat": "Sarikei",
     "member": "Dato' Sri Huang Tiong Sii",
     "party": "Sarawak United People's Party (SUPP)",
-    "office": "Ahli Parlimen P208 Sarikei, Timbalan Menteri Perladangan dan Komiditi",
+    "office": {
+      "en": "Member of Parliament P208 Sarikei, Deputy Minister of Plantation and Commodities",
+      "ms": "Ahli Parlimen P208 Sarikei, Timbalan Menteri Perladangan dan Komiditi"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5816,7 +6488,10 @@
     "parliamentarySeat": "Lanang",
     "member": "Dato' Sri Tiong King Sing",
     "party": "Progressive Democratic Party (PDP)",
-    "office": "Ahli Parlimen P217 Bintulu, Menteri Pelancongan, Seni dan Budaya",
+    "office": {
+      "en": "Member of Parliament P217 Bintulu, Minister of Tourism, Arts and Culture",
+      "ms": "Ahli Parlimen P217 Bintulu, Menteri Pelancongan, Seni dan Budaya"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5836,7 +6511,10 @@
     "parliamentarySeat": "Sibu",
     "member": "Datuk Michael Tiang Ming Tee",
     "party": "Sarawak United People's Party (SUPP)",
-    "office": "Timbalan Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan (Kerajaan Tempatan)",
+    "office": {
+      "en": "Deputy Minister of Public Health, Housing and Local Government (Local Government)",
+      "ms": "Timbalan Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan (Kerajaan Tempatan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5846,7 +6524,10 @@
     "parliamentarySeat": "Sibu",
     "member": "Datuk Dr. Haji Annuar bin Rapaee",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Pendidikan, Inovasi dan Pembangunan Bakan (Pendidikan dan Inovasi)",
+    "office": {
+      "en": "Deputy Minister of Education, Innovation and Talent Development (Education and Innovation)",
+      "ms": "Timbalan Menteri Pendidikan, Inovasi dan Pembangunan Bakan (Pendidikan dan Inovasi)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5856,7 +6537,10 @@
     "parliamentarySeat": "Mukah",
     "member": "Dato Sri Hajah Fatimah Ting binti Abdullah",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti",
+    "office": {
+      "en": "Minister Women Development, Children and Well-being Komuniti",
+      "ms": "Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5896,7 +6580,10 @@
     "parliamentarySeat": "Selangau",
     "member": "John Sikie anak Tayai",
     "party": "Parti Rakyat Sarawak (PRS)",
-    "office": "Menteri di Jabatan Premier",
+    "office": {
+      "en": "Minister in the Premier's Department",
+      "ms": "Menteri di Jabatan Premier"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5906,7 +6593,10 @@
     "parliamentarySeat": "Kapit",
     "member": "Datuk Larry Sng Wei Shien",
     "party": "Parti Bangsa Malaysia (PBM)",
-    "office": "Member of the Dewan Rakyat for P209 Julau",
+    "office": {
+      "en": "Member of the Dewan Rakyat for P209 Julau",
+      "ms": "Ahli Dewan Rakyat untuk P209 Julau"
+    },
     "coalition": "N/A"
   },
   {
@@ -5926,7 +6616,10 @@
     "parliamentarySeat": "Kapit",
     "member": "Datuk Jefferson Jamit anak Unyat",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri di Jabatan Premier (Undang-undang dan Adat Istiadat Orang Asli)",
+    "office": {
+      "en": "Deputy Minister in the Premier's Department (Undang-undang and Customs Indigenous People)",
+      "ms": "Timbalan Menteri di Jabatan Premier (Undang-undang dan Adat Istiadat Orang Asli)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5946,7 +6639,10 @@
     "parliamentarySeat": "Hulu Rajang",
     "member": "Datuk Liwan Lagang",
     "party": "Parti Rakyat Sarawak (PRS)",
-    "office": "Timbalan Menteri Utiliti dan Telekomunikasi (Telekomunikasi)",
+    "office": {
+      "en": "Deputy Minister Utilities and Telecommunications (Telecommunications)",
+      "ms": "Timbalan Menteri Utiliti dan Telekomunikasi (Telekomunikasi)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5986,7 +6682,10 @@
     "parliamentarySeat": "Bintulu",
     "member": "Dato Sri Dr. Stephen Rundi anak Utom",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah",
+    "office": {
+      "en": "Minister of Food Industry, Commodities and Regional Development",
+      "ms": "Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -5996,7 +6695,10 @@
     "parliamentarySeat": "Bintulu",
     "member": "Datuk Majang anak Renggi",
     "party": "Parti Rakyat Sarawak (PRS)",
-    "office": "Timbalan Menteri Pembangunan Infrastruktur dan Pelabuhan (Pembangunan Pelabuhan)",
+    "office": {
+      "en": "Deputy Minister Infrastructure Development and Pelabuhan (Development Pelabuhan)",
+      "ms": "Timbalan Menteri Pembangunan Infrastruktur dan Pelabuhan (Pembangunan Pelabuhan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6006,7 +6708,10 @@
     "parliamentarySeat": "Sibuti",
     "member": "Nurfatin Syafawani binti Tahamat",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti (Pembangunan Wanita dan Kanak-kanak)",
+    "office": {
+      "en": "Deputy Minister Women Development, Children and Well-being Komuniti (Women Development and Children)",
+      "ms": "Timbalan Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti (Pembangunan Wanita dan Kanak-kanak)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6016,7 +6721,10 @@
     "parliamentarySeat": "Sibuti",
     "member": "Datuk Dr. Ripin bin Lamat",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Pembangunan Belia, Sukan dan Usahawan (Pembangunan Usahawan)",
+    "office": {
+      "en": "Deputy Minister of Youth Development, Sports and Entrepreneurship (Entrepreneurship Development)",
+      "ms": "Timbalan Menteri Pembangunan Belia, Sukan dan Usahawan (Pembangunan Usahawan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6026,7 +6734,10 @@
     "parliamentarySeat": "Miri",
     "member": "Datuk Sebastian Ting Chiew Yew",
     "party": "Sarawak United People's Party (SUPP)",
-    "office": "Timbalan Menteri Pelancongan, Industri Kreatif dan Seni Persembahan (Pelancongan)",
+    "office": {
+      "en": "Deputy Minister of Tourism, Creative Industries and Performing Arts (Tourism)",
+      "ms": "Timbalan Menteri Pelancongan, Industri Kreatif dan Seni Persembahan (Pelancongan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6046,7 +6757,10 @@
     "parliamentarySeat": "Miri",
     "member": "Dato Sri Lee Kim Shin",
     "party": "Sarawak United People's Party (SUPP)",
-    "office": "Menteri Pengangkutan",
+    "office": {
+      "en": "Minister of Transport",
+      "ms": "Menteri Pengangkutan"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6056,7 +6770,10 @@
     "parliamentarySeat": "Baram",
     "member": "Datuk Dr. Penguang anak Manggil",
     "party": "Progressive Democratic Party (PDP)",
-    "office": "Timbalan Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan (Kesihatan Awam dan Perumahan)",
+    "office": {
+      "en": "Deputy Minister of Public Health, Housing and Local Government (Public Health and Housing)",
+      "ms": "Timbalan Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan (Kesihatan Awam dan Perumahan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6076,7 +6793,10 @@
     "parliamentarySeat": "Baram",
     "member": "Datuk Gerawat Gala",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri di Jabatan Premier (Buruh, Imigresen dan Pemantauan Projek)",
+    "office": {
+      "en": "Deputy Minister in the Premier's Department (Labour, Imigresen and Project Monitoring)",
+      "ms": "Timbalan Menteri di Jabatan Premier (Buruh, Imigresen dan Pemantauan Projek)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6086,7 +6806,10 @@
     "parliamentarySeat": "Limbang",
     "member": "Datuk Dr. Haji Abdul Rahman bin Haji Ismail",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah (Pemodenan Pertanian)",
+    "office": {
+      "en": "Deputy Minister of Food Industry, Commodities and Regional Development (Agricultural Modernisation)",
+      "ms": "Timbalan Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah (Pemodenan Pertanian)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6116,7 +6839,10 @@
     "parliamentarySeat": "Lawas",
     "member": "Datuk Amar Haji Awang Tengah bin Ali Hasan",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": "Timbalan Premier, Menteri Sumber Asli dan Pembangunan Bandar II, Menteri Perdagangan Antarabangsa, Industri dan Pelaburan",
+    "office": {
+      "en": "Deputy Premier, Minister of Natural Resources and Urban Development II, Minister International Trade, Industry and Investment",
+      "ms": "Timbalan Premier, Menteri Sumber Asli dan Pembangunan Bandar II, Menteri Perdagangan Antarabangsa, Industri dan Pelaburan"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   }
 ]

@@ -35,9 +35,10 @@
       "seat": "Langkawi",
       "state": "Kedah",
       "member": "Dato' Mohd Suhaimi bin Abdullah",
-      "party": "BERSATU",
+      "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
       "elected": "2022-11-19",
-      "role": null
+      "role": null,
+      "coalition":"Perikatan Nasional (PN)"
     },
     {
       "code": "P005",
@@ -134,9 +135,9 @@
       "seat": "Merbok",
       "state": "Kedah",
       "member": "Mohd Nazri bin Abu Hassan",
-      "party": "BERSATU",
+      "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
       "elected": "2022-12-19",
-      "coalition": null,
+      "coalition": "Perikatan Nasional (PN)",
       "role": null
     },
     {
@@ -167,9 +168,9 @@
       "seat": "Padang Serai",
       "state": "Kedah",
       "member": "Dato' Azman bin Nasrudin",
-      "party": "BERSATU",
+      "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
       "elected": "2022-12-19",
-      "coalition": null,
+      "coalition": "Perikatan Nasional (PN)",
       "role": null
     },
     {
@@ -1377,9 +1378,9 @@
         "ms": "W.P Putrajaya"
       },
       "member": "Datuk Dr. Mohd Radzi bin Md Jidin",
-      "party": "BERSATU",
+      "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
       "elected": "2022-11-19",
-      "coalition": null,
+      "coalition": "Perikatan Nasional (PN)",
       "role": null
     },
     {
@@ -1574,7 +1575,7 @@
       "member": "Tan Sri Dato' Haji Muhyiddin bin Md Yassin",
       "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
       "elected": "1995-04-26",
-      "coalition": "N/A",
+      "coalition": "Perikatan Nasional (PN)",
       "role": null
     },
     {
@@ -2273,9 +2274,9 @@
       "seat": "Saratok",
       "state": "Sarawak",
       "member": "Datuk Ali anak Biju",
-      "party": "BERSATU",
+      "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
       "elected": "2018-05-09",
-      "coalition": null,
+      "coalition": "Perikatan Nasional (PN)",
       "role": null
     },
     {
@@ -2597,7 +2598,7 @@
         "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan)"
       },
       "member": "Datuk Lo Su Fui",
-      "party": "Parti Bersatu Sabah (PBS)",
+      "party": "GRS-PBS",
       "seat": "P190 Tawau",
       "state": "Sabah",
       "otherOffice": null,
