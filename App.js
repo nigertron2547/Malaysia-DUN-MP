@@ -12,6 +12,87 @@ import "./App.css";
 import parliamentData from "./data/parliament.json";
 import dunData from "./data/dun.json";
 
+const normalizeSeatName = (name) =>
+  String(name || "")
+    .trim()
+    .toLocaleLowerCase()
+    .replace(/\btanjong\b/g, "tanjung");
+const parliamentarySeatCodes = new Map(
+  parliamentData.members.map((member) => [
+    normalizeSeatName(member.seat),
+    member.code,
+  ]),
+);
+const ALL_STATES = "__all_states__";
+const STATE_FILTER_ORDER = [
+  { key: "perlis", en: "Perlis", ms: "Perlis" },
+  { key: "kedah", en: "Kedah", ms: "Kedah" },
+  { key: "kelantan", en: "Kelantan", ms: "Kelantan" },
+  { key: "terengganu", en: "Terengganu", ms: "Terengganu" },
+  { key: "penang", en: "Penang", ms: "Pulau Pinang" },
+  { key: "perak", en: "Perak", ms: "Perak" },
+  { key: "pahang", en: "Pahang", ms: "Pahang" },
+  { key: "selangor", en: "Selangor", ms: "Selangor" },
+  { key: "kuala lumpur", en: "F.T. Kuala Lumpur", ms: "W.P. Kuala Lumpur" },
+  { key: "putrajaya", en: "F.T. Putrajaya", ms: "W.P. Putrajaya" },
+  { key: "negeri sembilan", en: "Negeri Sembilan", ms: "Negeri Sembilan" },
+  { key: "malacca", en: "Malacca", ms: "Melaka" },
+  { key: "johor", en: "Johor", ms: "Johor" },
+  { key: "labuan", en: "F.T. Labuan", ms: "W.P. Labuan" },
+  { key: "sabah", en: "Sabah", ms: "Sabah" },
+  { key: "sarawak", en: "Sarawak", ms: "Sarawak" },
+];
+const normalizeStateKey = (value) => {
+  const state = String(value || "")
+    .trim()
+    .toLocaleLowerCase()
+    .replace(/\./g, "")
+    .replace(/\s+/g, " ");
+  if (state === "penang" || state === "pulau pinang") return "penang";
+  if (state === "malacca" || state === "melaka") return "malacca";
+  if (state === "wp kuala lumpur" || state === "ft kuala lumpur")
+    return "kuala lumpur";
+  if (state === "wp putrajaya" || state === "ft putrajaya") return "putrajaya";
+  if (state === "wp labuan" || state === "ft labuan") return "labuan";
+  return state;
+};
+const MONTH_NAMES = {
+  en: [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov",
+    "Dec",
+  ],
+  ms: [
+    "Jan",
+    "Feb",
+    "Mac",
+    "Apr",
+    "Mei",
+    "Jun",
+    "Jul",
+    "Ogo",
+    "Sep",
+    "Okt",
+    "Nov",
+    "Dis",
+  ],
+};
+const formatDate = (value, language) => {
+  const match = String(value || "").match(/^(\d{4})-(\d{2})-(\d{2})$/);
+  if (!match) return value || "";
+  const [, year, month, day] = match;
+  const monthName = MONTH_NAMES[language][Number(month) - 1];
+  return monthName ? `${day} ${monthName} ${year}` : value;
+};
 const fmt = (n) => new Intl.NumberFormat("en-MY").format(n);
 const css = (...names) => ({ $$css: true, _: names.filter(Boolean).join(" ") });
 const unique = (xs) =>
@@ -157,6 +238,7 @@ const COPY = {
     freshness: "Data last updated on 13/12/2026",
     sinceLabel: "Since",
     vacatedLabel: "Vacated since",
+    parliamentarySeat: "Parliamentary seat",
     parliamentChartTitle: "Dewan Rakyat seats by party",
     dunChartTitle: "State Assembly seats by party",
     chartVacant: "Vacant",
@@ -208,6 +290,7 @@ const COPY = {
     freshness: "Data dikemas kini pada 13/12/2026",
     sinceLabel: "Sejak",
     vacatedLabel: "Dikosongkan sejak",
+    parliamentarySeat: "Kawasan Parlimen",
     parliamentChartTitle: "Kerusi Dewan Rakyat mengikut parti",
     dunChartTitle: "Kerusi Dewan Undangan Negeri mengikut parti",
     chartVacant: "Kosong",
@@ -304,11 +387,23 @@ function PersonCard({ person, isDun = false, t }) {
               : ""}{" "}
             <br />
             {person.elected
-              ? `${t.sinceLabel} ${person.elected}`
+              ? `${t.sinceLabel} ${formatDate(person.elected, t.language)}`
               : person.vacated
-                ? `${t.vacatedLabel} ${person.vacated}`
+                ? `${t.vacatedLabel} ${formatDate(person.vacated, t.language)}`
                 : ""}
+            <br />
           </Text>
+          {isDun && person.parliamentarySeat ? (
+            <Text style={css("seat-line", "parliamentary-seat")}>
+              {t.parliamentarySeat}:{" "}
+              {parliamentarySeatCodes.has(
+                normalizeSeatName(person.parliamentarySeat),
+              )
+                ? `${parliamentarySeatCodes.get(normalizeSeatName(person.parliamentarySeat))} · `
+                : ""}
+              {localizedValue(person.parliamentarySeat, t.language)}
+            </Text>
+          ) : null}
         </View>
         <Pill
           tone={getCabinetPartyTone(
@@ -352,32 +447,39 @@ function PersonCard({ person, isDun = false, t }) {
 export default function App() {
   const [tab, setTab] = useState("Parliament");
   const [query, setQuery] = useState("");
-  const [stateFilter, setStateFilter] = useState(
-    "All States and Federal Territories",
-  );
+  const [stateFilter, setStateFilter] = useState(ALL_STATES);
   const [mode, setMode] = useState("Members");
   const [chartGrouping, setChartGrouping] = useState("coalition");
   const [lang, setLang] = useState("en");
   const t = { ...COPY[lang], language: lang };
   const data = tab === "Parliament" ? parliamentData.members : dunData;
   const cabinet = parliamentData.cabinet;
-  const states = useMemo(
-    () => [
-      t.allStates,
-      ...unique(data.map((p) => localizedValue(p.state, lang))),
-    ],
-    [data, lang, t.allStates],
-  );
+  const states = useMemo(() => {
+    const present = new Set(
+      data.map((person) =>
+        normalizeStateKey(localizedValue(person.state, lang)),
+      ),
+    );
+    return [
+      { key: ALL_STATES, label: t.allStates },
+      ...STATE_FILTER_ORDER.filter(({ key }) => present.has(key)).map(
+        (state) => ({ key: state.key, label: state[lang] }),
+      ),
+    ];
+  }, [data, lang, t.allStates]);
+  const selectedStateLabel =
+    states.find(({ key }) => key === stateFilter)?.label || t.representatives;
   const displayed = useMemo(() => {
     const q = query.trim().toLowerCase();
     return data.filter(
       (p) =>
-        (stateFilter === t.allStates ||
-          localizedValue(p.state, lang) === stateFilter) &&
+        (stateFilter === ALL_STATES ||
+          normalizeStateKey(localizedValue(p.state, lang)) === stateFilter) &&
         (!q ||
           [
             p.member,
             p.seat,
+            ...localizedValues(p.parliamentarySeat),
             ...localizedValues(p.state),
             p.party,
             p.code,
@@ -389,7 +491,7 @@ export default function App() {
             .filter(Boolean)
             .some((v) => String(v).toLowerCase().includes(q))),
     );
-  }, [data, lang, query, stateFilter, t.allStates]);
+  }, [data, lang, query, stateFilter]);
   const partyCount = unique(data.map((p) => p.party)).length;
   const parliamentDistribution = useMemo(
     () => getSeatDistribution(parliamentData.members, chartGrouping),
@@ -440,7 +542,7 @@ export default function App() {
   const selectTab = (next) => {
     setTab(next);
     setMode("Members");
-    setStateFilter(t.allStates);
+    setStateFilter(ALL_STATES);
     setQuery("");
   };
   return (
@@ -469,16 +571,6 @@ export default function App() {
               onPress={() => {
                 const next = lang === "en" ? "ms" : "en";
                 setLang(next);
-                setStateFilter((current) => {
-                  if (current === COPY[lang].allStates)
-                    return COPY[next].allStates;
-                  const selectedState = data.find(
-                    (person) => localizedValue(person.state, lang) === current,
-                  );
-                  return selectedState
-                    ? localizedValue(selectedState.state, next)
-                    : COPY[next].allStates;
-                });
               }}
               style={css("language-button")}
             >
@@ -591,7 +683,7 @@ export default function App() {
                 <Pressable
                   onPress={() => {
                     setMode(m);
-                    setStateFilter(t.allStates);
+                    setStateFilter(ALL_STATES);
                   }}
                   key={m}
                   style={css("mode-button", mode === m && "mode-active")}
@@ -673,31 +765,27 @@ export default function App() {
             />
           </View>
           {!(tab === "Parliament" && mode === "Cabinet") ? (
-            <ScrollView
-              horizontal
-              style={css("filters")}
-              showsHorizontalScrollIndicator={false}
-            >
-              {states.map((s) => (
+            <View style={css("filters")}>
+              {states.map((state) => (
                 <Pressable
-                  key={s}
-                  onPress={() => setStateFilter(s)}
+                  key={state.key}
+                  onPress={() => setStateFilter(state.key)}
                   style={css(
                     "filter-chip",
-                    stateFilter === s && "filter-chip-active",
+                    stateFilter === state.key && "filter-chip-active",
                   )}
                 >
                   <Text
                     style={css(
                       "filter-text",
-                      stateFilter === s && "filter-text-active",
+                      stateFilter === state.key && "filter-text-active",
                     )}
                   >
-                    {s}
+                    {state.label}
                   </Text>
                 </Pressable>
               ))}
-            </ScrollView>
+            </View>
           ) : null}
 
           <View style={css("list-heading")}>
@@ -705,9 +793,9 @@ export default function App() {
               <Text style={css("list-title")}>
                 {tab === "Parliament" && mode === "Cabinet"
                   ? t.cabinetTitle
-                  : stateFilter === t.allStates
+                  : stateFilter === ALL_STATES
                     ? t.representatives
-                    : stateFilter}
+                    : selectedStateLabel}
               </Text>
               <Text style={css("list-sub")}>
                 {fmt(visible.length)}{" "}

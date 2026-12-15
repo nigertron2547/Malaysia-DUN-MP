@@ -384,8 +384,8 @@ body,
 }
 .section-kicker {
   color: var(--orange);
-  font-size: 9px;
-  font-weight: 900;
+  font-size: 15px;
+  font-weight: 700;
   letter-spacing: 1.6px;
 }
 .section-title {
@@ -518,9 +518,11 @@ body,
 .filters {
   display: flex;
   flex-direction: row;
+  flex-wrap: wrap;
   width: 100%;
   min-width: 0;
-  gap: 100px;
+  column-gap: 12px;
+  row-gap: 10px;
   padding: 13px 0;
 }
 .filter-chip {
@@ -567,7 +569,7 @@ body,
   color: var(--muted);
   font-size: 8px;
   font-weight: 800;
-  letter-spacing: 1px;
+  letter-spacing: 8px;
 }
 .grid {
   display: flex;
@@ -595,14 +597,18 @@ body,
 }
 .person-name {
   color: var(--ink);
-  font-size: 13px;
+  font-size: 15px;
   line-height: 18px;
-  font-weight: 800;
+  font-weight: 700;
 }
 .seat-line {
   color: var(--muted);
   font-size: 9px;
   margin-top: 4px;
+}
+.parliamentary-seat {
+  color: #68594b;
+  font-weight: 700;
 }
 .pill {
   max-width: 145px;
@@ -617,7 +623,7 @@ body,
   background: #f1ebe2;
 }
 .pill-ph {
-  background: #c94040;
+  background: #ff0000;
 }
 .pill-bn {
   background: #306fbb;
@@ -629,7 +635,7 @@ body,
   background: #d8d8d8;
 }
 .pill-gps {
-  background: #fbe3e4;
+  background: #ff8082;
 }
 .pill-grs {
   background: #44aeff;
@@ -673,7 +679,7 @@ body,
   color: #4a4a4a;
 }
 .pill-gps .pill-text {
-  color: #bd4b52;
+  color: #ff0011;
 }
 .pill-grs .pill-text {
   color: #e0f2ff;

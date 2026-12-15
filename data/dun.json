@@ -96,8 +96,8 @@
     "member": "Abu Bakar bin Hamzah",
     "party": "Parti Pribumi Bersatu Malaysia (BERSATU)",
     "office": {
-      "en": "Chief Minister, Administration and Finance, Economic Planning and Industrial Development, Land and Natural Resources, Tourism, Arts and Culture, Facilities and Infrastructure, Security and Border Relations",
-      "ms": "Menteri Besar, Pentadbiran dan Kewangan, Perancangan Ekonomi dan Pembangunan Perindustrian, Tanah dan Sumber Asli, Pelancongan Seni dan Budaya, Kemudahan dan Infrastruktur, Keselamatan dan Hubungan Sempadan"
+      "en": "Menteri Besar, Administration and Finance, Economic Planning and Industrial Development, Land and Natural Resources, Tourism, Arts and Culture, Facilities and Infrastructure, Security and Border Relations",
+      "ms": "Menteri Besar, Pentadbiran dan Kewangan, Perancangan Ekonomi dan Pembangunan Perindustrian, Tanah dan Sumber Asli, Pelancongan, Seni dan Budaya, Kemudahan dan Infrastruktur, Keselamatan dan Hubungan Sempadan"
     },
     "coalition": "Perikatan Nasional (PN)"
   },
@@ -1950,7 +1950,7 @@
       "en": "Women, Family, Social Welfare, Entrepreneurship Development",
       "ms": "Wanita, Keluarga, Kebajikan Sosial, Pembangunan Usahawan"
     },
-    "coalition": "Pakatan Harapan (PH)"
+    "coalition": "Barisan Nasional (BN)"
   },
   {
     "code": "A03",
@@ -1960,7 +1960,7 @@
     "member": "Husairi bin Ariffin",
     "party": "Parti Islam Se-Malaysia (PAS)",
     "office": null,
-    "coalition": "Barisan Nasional (BN)"
+    "coalition": "Perikatan Nasional (PN)"
   },
   {
     "code": "A04",
