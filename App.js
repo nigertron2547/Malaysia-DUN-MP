@@ -58,32 +58,32 @@ const normalizeStateKey = (value) => {
 };
 const MONTH_NAMES = {
   en: [
-    "Jan",
-    "Feb",
-    "Mar",
-    "Apr",
+    "January",
+    "February",
+    "March",
+    "April",
     "May",
-    "Jun",
-    "Jul",
-    "Aug",
-    "Sep",
-    "Oct",
-    "Nov",
-    "Dec",
+    "June",
+    "July",
+    "August",
+    "September",
+    "October",
+    "November",
+    "December",
   ],
   ms: [
-    "Jan",
-    "Feb",
+    "Januari",
+    "Februari",
     "Mac",
-    "Apr",
+    "April",
     "Mei",
     "Jun",
-    "Jul",
-    "Ogo",
-    "Sep",
-    "Okt",
-    "Nov",
-    "Dis",
+    "Julai",
+    "Ogos",
+    "September",
+    "Oktober",
+    "November",
+    "Disember",
   ],
 };
 const formatDate = (value, language) => {
@@ -199,7 +199,7 @@ const COPY = {
   en: {
     subtitle: "YOUR ELECTED REPRESENTATIVES, IN ONE PLACE.",
     eyebrow: "THE PEOPLE’S REPRESENTATIVES",
-    heroTitle: "Know who is your representative.",
+    heroTitle: "Get to know the representative who speaks up for you.",
     heroCopy:
       "Explore the members of Malaysia’s Parliament and State Legislative Assemblies.",
     heroFoot: "A clearer view of representation",
@@ -220,6 +220,7 @@ const COPY = {
     searchCabinet: "Search ministers, roles, party...",
     search: "Search by name, seat, party or state...",
     allStates: "All States and Federal Territories",
+    dunAllStates: "All States",
     cabinetTitle: "Cabinet of Malaysia",
     representative: "Representative",
     representatives: "Representatives",
@@ -237,7 +238,7 @@ const COPY = {
     footerCopy: "2026 © MYWAKIL.",
     freshness: "Data last updated on 16/12/2026",
     sinceLabel: "Since",
-    vacatedLabel: "Vacated since",
+    vacatedLabel: "Vacant since",
     parliamentarySeat: "Parliamentary seat",
     parliamentChartTitle: "Dewan Rakyat seats by party",
     dunChartTitle: "State Assembly seats by party",
@@ -272,6 +273,7 @@ const COPY = {
     searchCabinet: "Cari menteri, jawatan atau parti...",
     search: "Cari nama, kawasan, parti atau negeri...",
     allStates: "Semua Negeri dan Wilayah Persekutuan",
+    dunAllStates: "Semua Negeri",
     cabinetTitle: "Kabinet Malaysia",
     representative: "Wakil rakyat",
     representatives: "Wakil rakyat",
@@ -307,7 +309,7 @@ function Pill({ children, tone = "orange" }) {
     <View style={css("pill", `pill-${tone}`)}>
       <Text style={css("pill-text")}>{children}</Text>
     </View>
-  );
+  );  
 }
 
 function SeatPieChart({ title, records, distribution, colorByParty, t }) {
@@ -399,7 +401,7 @@ function PersonCard({ person, isDun = false, t }) {
               {parliamentarySeatCodes.has(
                 normalizeSeatName(person.parliamentarySeat),
               )
-                ? `${parliamentarySeatCodes.get(normalizeSeatName(person.parliamentarySeat))} · `
+                ? `${parliamentarySeatCodes.get(normalizeSeatName(person.parliamentarySeat))} `
                 : ""}
               {localizedValue(person.parliamentarySeat, t.language)}
             </Text>
@@ -461,12 +463,15 @@ export default function App() {
       ),
     );
     return [
-      { key: ALL_STATES, label: t.allStates },
+      {
+        key: ALL_STATES,
+        label: tab === "Parliament" ? t.allStates : t.dunAllStates,
+      },
       ...STATE_FILTER_ORDER.filter(({ key }) => present.has(key)).map(
         (state) => ({ key: state.key, label: state[lang] }),
       ),
     ];
-  }, [data, lang, t.allStates]);
+  }, [data, lang, tab, t.allStates, t.dunAllStates]);
   const selectedStateLabel =
     states.find(({ key }) => key === stateFilter)?.label || t.representatives;
   const displayed = useMemo(() => {
@@ -794,7 +799,9 @@ export default function App() {
                 {tab === "Parliament" && mode === "Cabinet"
                   ? t.cabinetTitle
                   : stateFilter === ALL_STATES
-                    ? t.representatives
+                    ? tab === "Parliament"
+                      ? t.allStates
+                      : t.dunAllStates
                     : selectedStateLabel}
               </Text>
               <Text style={css("list-sub")}>

@@ -1489,7 +1489,10 @@
   },
   {
     "code": "PG01",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Penaga",
     "parliamentarySeat": "Kepala Batas",
     "member": "Mohd Yusni bin Mat Piah",
@@ -1499,7 +1502,10 @@
   },
   {
     "code": "PG02",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Bertam",
     "parliamentarySeat": "Kepala Batas",
     "member": "Dato' Seri Reezal Merican bin Naina Merican",
@@ -1509,7 +1515,10 @@
   },
   {
     "code": "PG03",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Pinang Tunggal",
     "parliamentarySeat": "Kepala Batas",
     "member": "Bukhori bin Ghazali",
@@ -1519,7 +1528,10 @@
   },
   {
     "code": "PG04",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Permatang Berangan",
     "parliamentarySeat": "Tasek Gelugor",
     "member": "Mohd Sobri bin Saleh",
@@ -1529,7 +1541,10 @@
   },
   {
     "code": "PG05",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Sungai Dua",
     "parliamentarySeat": "Tasek Gelugor",
     "member": "Muhammad Fauzi bin Yusoff",
@@ -1542,7 +1557,10 @@
   },
   {
     "code": "PG06",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Telok Ayer Tawar",
     "parliamentarySeat": "Tasek Gelugor",
     "member": "Azmi bin Alang",
@@ -1552,7 +1570,10 @@
   },
   {
     "code": "PG07",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Sungai Puyu",
     "parliamentarySeat": "Bagan",
     "member": "Phee Syn Tze",
@@ -1562,7 +1583,10 @@
   },
   {
     "code": "PG08",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Bagan Jermal",
     "parliamentarySeat": "Bagan",
     "member": "Chee Yeeh Keen",
@@ -1572,7 +1596,10 @@
   },
   {
     "code": "PG09",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Bagan Dalam",
     "parliamentarySeat": "Bagan",
     "member": "Kumaran a/l Krishnan",
@@ -1582,7 +1609,10 @@
   },
   {
     "code": "PG10",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Seberang Jaya",
     "parliamentarySeat": "Permatang Pauh",
     "member": "Izhar Shah bin Datuk Arif Shah",
@@ -1592,7 +1622,10 @@
   },
   {
     "code": "PG11",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Permatang Pasir",
     "parliamentarySeat": "Permatang Pauh",
     "member": "Amir Hamzah bin Abdul Hashim",
@@ -1602,7 +1635,10 @@
   },
   {
     "code": "PG12",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Penanti",
     "parliamentarySeat": "Permatang Pauh",
     "member": "Zulkefli bin Bakar",
@@ -1612,7 +1648,10 @@
   },
   {
     "code": "PG13",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Berapit",
     "parliamentarySeat": "Bukit Mertajam",
     "member": "Heng Lee Lee",
@@ -1622,7 +1661,10 @@
   },
   {
     "code": "PG14",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Machang Bubuk",
     "parliamentarySeat": "Bukit Mertajam",
     "member": "Lee Khai Loon",
@@ -1632,7 +1674,10 @@
   },
   {
     "code": "PG15",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Padang Lalang",
     "parliamentarySeat": "Bukit Mertajam",
     "member": "Daniel Gooi Zi Sen",
@@ -1645,7 +1690,10 @@
   },
   {
     "code": "PG16",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Perai",
     "parliamentarySeat": "Batu Kawan",
     "member": "Dato' Seri Sundarajoo a/l Somu",
@@ -1658,7 +1706,10 @@
   },
   {
     "code": "PG17",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Bukit Tengah",
     "parliamentarySeat": "Batu Kawan",
     "member": "Gooi Hsiao Leung",
@@ -1668,7 +1719,10 @@
   },
   {
     "code": "PG18",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Bukit Tambun",
     "parliamentarySeat": "Batu Kawan",
     "member": "Goh Choon Aik",
@@ -1681,7 +1735,10 @@
   },
   {
     "code": "PG19",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Jawi",
     "parliamentarySeat": "Nibong Tebal",
     "member": "Jason H'ng Mooi Lye",
@@ -1694,7 +1751,10 @@
   },
   {
     "code": "PG20",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Sungai Bakap",
     "parliamentarySeat": "Nibong Tebal",
     "member": "Abidin bin Ismail",
@@ -1704,7 +1764,10 @@
   },
   {
     "code": "PG21",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Sungai Acheh",
     "parliamentarySeat": "Nibong Tebal",
     "member": "Dato' Haji Rashidi bin Zinol",
@@ -1717,7 +1780,10 @@
   },
   {
     "code": "PG22",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Tanjong Bunga",
     "parliamentarySeat": "Bukit Bendera",
     "member": "Zairil bin Khir Johari",
@@ -1730,7 +1796,10 @@
   },
   {
     "code": "PG23",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Air Putih",
     "parliamentarySeat": "Bukit Bendera",
     "member": "Lim Guan Eng",
@@ -1743,7 +1812,10 @@
   },
   {
     "code": "PG24",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Kebun Bunga",
     "parliamentarySeat": "Bukit Bendera",
     "member": "Lee Boon Heng",
@@ -1753,7 +1825,10 @@
   },
   {
     "code": "PG25",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Pulau Tikus",
     "parliamentarySeat": "Bukit Bendera",
     "member": "Joshua Woo Sze Zeng",
@@ -1763,7 +1838,10 @@
   },
   {
     "code": "PG26",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Padang Kota",
     "parliamentarySeat": "Tanjong",
     "member": "Chow Kon Yeow",
@@ -1776,7 +1854,10 @@
   },
   {
     "code": "PG27",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Pengkalan Kota",
     "parliamentarySeat": "Tanjong",
     "member": "Wong Yuee Harng",
@@ -1786,7 +1867,10 @@
   },
   {
     "code": "PG28",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Komtar",
     "parliamentarySeat": "Tanjong",
     "member": "Teh Lai Heng",
@@ -1796,7 +1880,10 @@
   },
   {
     "code": "PG29",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Datok Keramat",
     "parliamentarySeat": "Jelutong",
     "member": "Jagdeep Singh Deo a/l Karpal Singh",
@@ -1809,7 +1896,10 @@
   },
   {
     "code": "PG30",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Sungai Pinang",
     "parliamentarySeat": "Jelutong",
     "member": "Lim Siew Khim",
@@ -1822,7 +1912,10 @@
   },
   {
     "code": "PG31",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Batu Lancang",
     "parliamentarySeat": "Jelutong",
     "member": "Ong Ah Teong",
@@ -1832,7 +1925,10 @@
   },
   {
     "code": "PG32",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Seri Delima",
     "parliamentarySeat": "Bukit Gelugor",
     "member": "Connie Tan Hooi Peng",
@@ -1842,7 +1938,10 @@
   },
   {
     "code": "PG33",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Air Itam",
     "parliamentarySeat": "Bukit Gelugor",
     "member": "Joseph Ng Soon Siang",
@@ -1852,7 +1951,10 @@
   },
   {
     "code": "PG34",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Paya Terubong",
     "parliamentarySeat": "Bukit Gelugor",
     "member": "Wong Hon Wai",
@@ -1865,7 +1967,10 @@
   },
   {
     "code": "PG35",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Batu Uban",
     "parliamentarySeat": "Bayan Baru",
     "member": "Kumaresan a/l Arumugam",
@@ -1875,7 +1980,10 @@
   },
   {
     "code": "PG36",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Pantai Jerejak",
     "parliamentarySeat": "Bayan Baru",
     "member": "Fahmi bin Zainol",
@@ -1885,7 +1993,10 @@
   },
   {
     "code": "PG37",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Batu Maung",
     "parliamentarySeat": "Bayan Baru",
     "member": "Dato' Dr. Mohamad bin Abdul Hamid",
@@ -1898,7 +2009,10 @@
   },
   {
     "code": "PG38",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Bayan Lepas",
     "parliamentarySeat": "Balik Pulau",
     "member": "Dato' Azrul Mahathir bin Aziz",
@@ -1911,7 +2025,10 @@
   },
   {
     "code": "PG39",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Pulau Betong",
     "parliamentarySeat": "Balik Pulau",
     "member": "Mohamad Shukor bin Zakariah",
@@ -1921,7 +2038,10 @@
   },
   {
     "code": "PG40",
-    "state": "Pulau Pinang",
+    "state": { 
+    "en": "Penang",
+    "ms": "Pulau Pinang"
+},
     "seat": "Telok Bahang",
     "parliamentarySeat": "Balik Pulau",
     "member": "Muhamad bin Kasim",

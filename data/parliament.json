@@ -412,7 +412,10 @@
     {
       "code": "P041",
       "seat": "Kepala Batas",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Dr. Siti Mastura binti Muhammad",
       "party": "Parti Islam Se-Malaysia (PAS)",
       "elected": "2022-11-19",
@@ -422,7 +425,10 @@
     {
       "code": "P042",
       "seat": "Tasek Gelugor",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Datuk Wan Saifulruddin bin Wan Jan",
       "party": "Parti Wawasan Negara (WAWASAN)",
       "elected": "2022-11-19",
@@ -432,7 +438,10 @@
     {
       "code": "P043",
       "seat": "Bagan",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Lim Guan Eng",
       "party": "Democratic Action Party (DAP)",
       "elected": "2008-03-08",
@@ -445,7 +454,10 @@
     {
       "code": "P044",
       "seat": "Permatang Pauh",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Haji Muhammad Fawwaz bin Mohamad Jan",
       "party": "Parti Islam Se-Malaysia (PAS)",
       "elected": "2022-11-19",
@@ -455,7 +467,10 @@
     {
       "code": "P045",
       "seat": "Bukit Mertajam",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Steven Sim Chee Keong",
       "party": "Democratic Action Party (DAP)",
       "elected": "2013-05-05",
@@ -468,7 +483,10 @@
     {
       "code": "P046",
       "seat": "Batu Kawan",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Chow Kon Yeow",
       "party": "Democratic Action Party (DAP)",
       "elected": "2022-11-19",
@@ -481,7 +499,10 @@
     {
       "code": "P047",
       "seat": "Nibong Tebal",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Datuk Seri Fadhlina binti Sidek",
       "party": "Parti Keadilan Rakyat (PKR)",
       "elected": "2022-11-19",
@@ -494,7 +515,10 @@
     {
       "code": "P048",
       "seat": "Bukit Bendera",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Syerleena binti Abdul Rashid",
       "party": "Democratic Action Party (DAP)",
       "elected": "2022-11-19",
@@ -504,7 +528,10 @@
     {
       "code": "P049",
       "seat": "Tanjong",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Lim Hui Ying",
       "party": "Democratic Action Party (DAP)",
       "elected": "2022-11-19",
@@ -517,7 +544,10 @@
     {
       "code": "P050",
       "seat": "Jelutong",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Sanisvara Nethaji Rayer a/l Rajaji",
       "party": "Democratic Action Party (DAP)",
       "elected": "2018-05-09",
@@ -527,7 +557,10 @@
     {
       "code": "P051",
       "seat": "Bukit Gelugor",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Ramkarpal Singh a/l Karpal Singh",
       "party": "Democratic Action Party (DAP)",
       "elected": "2014-05-25",
@@ -537,7 +570,10 @@
     {
       "code": "P052",
       "seat": "Bayan Baru",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Sim Tze Tzin",
       "party": "Parti Keadilan Rakyat (PKR)",
       "elected": "2013-05-05",
@@ -550,7 +586,10 @@
     {
       "code": "P053",
       "seat": "Balik Pulau",
-      "state": "Penang",
+      "state": { 
+        "en": "Penang",
+        "ms": "Pulau Pinang"
+      },
       "member": "Dato' Muhammad Bakhtiar bin Wan Chik",
       "party": "Parti Keadilan Rakyat (PKR)",
       "elected": "2018-05-09",
@@ -1539,7 +1578,7 @@
       "code": "P140",
       "seat": "Segamat",
       "state": "Johor",
-      "member": "Yuneswaran Ramaraj",
+      "member": "Yuneswaran a/l Ramaraj",
       "party": "Parti Keadilan Rakyat (PKR)",
       "elected": "2022-11-19",
       "coalition": "Pakatan Harapan (PH)",
@@ -1935,7 +1974,7 @@
       "seat": "Papar",
       "state": "Sabah",
       "member": "Datuk Armizan bin Mohd Ali",
-      "party": "GRS",
+      "party": "",
       "elected": "2022-11-19",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": {
@@ -1971,7 +2010,7 @@
       "seat": "Sipitang",
       "state": "Sabah",
       "member": "Datuk Matbali bin Musah",
-      "party": "GRS",
+      "party": "",
       "elected": "2022-11-19",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": null
@@ -1981,7 +2020,7 @@
       "seat": "Ranau",
       "state": "Sabah",
       "member": "Datuk Jonathan bin Yasin",
-      "party": "GRS",
+      "party": "",
       "elected": "2018-05-09",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": null
@@ -2047,7 +2086,7 @@
       "seat": "Batu Sapi",
       "state": "Sabah",
       "member": "Datuk Khairul Firdaus bin Akbar Khan",
-      "party": "GRS",
+      "party": "",
       "elected": "2022-11-19",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": {
@@ -2825,7 +2864,10 @@
       "member": "Lim Hui Ying",
       "party": "PH-DAP",
       "seat": "P049 Tanjong",
-      "state": "Penang",
+      "state": { 
+"en": "Penang",
+"ms": "Pulau Pinang"
+},
       "otherOffice": null,
       "since": "2025-12-17"
     },
@@ -2912,7 +2954,10 @@
       "member": "Datuk Seri Fadhlina binti Sidek",
       "party": "PH-PKR",
       "seat": "P047 Nibong Tebal",
-      "state": "Penang",
+      "state": { 
+"en": "Penang",
+"ms": "Pulau Pinang"
+},
       "otherOffice": null,
       "since": "2022-12-03"
     },
@@ -2972,7 +3017,10 @@
       "member": "Sim Tze Tzin",
       "party": "PH-PKR",
       "seat": "P052 Bayan Baru",
-      "state": "Penang",
+      "state": { 
+"en": "Penang",
+"ms": "Pulau Pinang"
+},
       "otherOffice": null,
       "since": "2025-12-17"
     },
@@ -3068,7 +3116,10 @@
       "member": "Steven Sim Chee Keong",
       "party": "PH-DAP",
       "seat": "P045 Bukit Mertajam",
-      "state": "Penang",
+      "state": { 
+"en": "Penang",
+"ms": "Pulau Pinang"
+},
       "otherOffice": null,
       "since": "2025-12-17"
     },
