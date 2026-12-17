@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "Suara Rakyat",
-    "slug": "suara-rakyat",
+    "name": "MyWakil",
+    "slug": "my-wakil",
     "version": "1.0.0",
     "orientation": "portrait",
     "userInterfaceStyle": "light",

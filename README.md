@@ -1,4 +1,4 @@
-# Suara Rakyat
+# MyWakil
 
 A warm, responsive React Native app (Expo) for exploring the supplied Malaysian parliamentary and state assembly workbooks.
 
