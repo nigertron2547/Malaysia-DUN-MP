@@ -1974,7 +1974,10 @@
       "seat": "Papar",
       "state": "Sabah",
       "member": "Datuk Armizan bin Mohd Ali",
-      "party": "",
+      "party": {
+        "en": "Direct",
+        "ms": "Terus"
+      },
       "elected": "2022-11-19",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": {
@@ -2010,7 +2013,10 @@
       "seat": "Sipitang",
       "state": "Sabah",
       "member": "Datuk Matbali bin Musah",
-      "party": "",
+      "party": {
+        "en": "Direct",
+        "ms": "Terus"
+      },
       "elected": "2022-11-19",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": null
@@ -2020,7 +2026,10 @@
       "seat": "Ranau",
       "state": "Sabah",
       "member": "Datuk Jonathan bin Yasin",
-      "party": "",
+      "party": {
+        "en": "Direct",
+        "ms": "Terus"
+      },
       "elected": "2018-05-09",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": null
@@ -2086,7 +2095,10 @@
       "seat": "Batu Sapi",
       "state": "Sabah",
       "member": "Datuk Khairul Firdaus bin Akbar Khan",
-      "party": "",
+      "party": {
+        "en": "Direct",
+        "ms": "Terus"
+      },
       "elected": "2022-11-19",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": {

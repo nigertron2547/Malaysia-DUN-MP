@@ -128,13 +128,14 @@ const getAbbreviation = (value) => {
   const match = text.match(/\(([^()]+)\)\s*$/);
   return match ? match[1] : text;
 };
-const getMemberPartyLabel = (person) => {
+const getMemberPartyLabel = (person, language) => {
   const coalition = getAbbreviation(person.coalition);
-  const party = getAbbreviation(person.party);
-  if (coalition && coalition !== "N/A" && party) {
-    return `${coalition}-${party}`;
+  const partyName = localizedValue(person.party, language);
+  const partyAbbreviation = partyName.match(/\(([^()]+)\)\s*$/)?.[1] || "";
+  if (coalition && coalition !== "N/A" && partyAbbreviation) {
+    return `${coalition}-${partyAbbreviation}`;
   }
-  return party || coalition;
+  return partyAbbreviation || coalition;
 };
 const CHART_PALETTE = [
   "#c65e36",
@@ -414,14 +415,16 @@ function PersonCard({ person, isDun = false, t }) {
               : person.party,
           )}
         >
-          {getMemberPartyLabel(person)}
+          {getMemberPartyLabel(person, t.language)}
         </Pill>
       </View>
       <View style={css("card-rule")} />
       <View style={css("meta-row")}>
         <View style={css("grow")}>
           <Text style={css("meta-label")}>{t.party}</Text>
-          <Text style={css("meta-value")}>{person.party || t.independent}</Text>
+          <Text style={css("meta-value")}>
+            {localizedValue(person.party, t.language)}
+          </Text>
         </View>
         {person.coalition ? (
           <View style={css("grow")}>
