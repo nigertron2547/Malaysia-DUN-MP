@@ -704,8 +704,8 @@
       "elected": "2022-11-19",
       "coalition": "Pakatan Harapan (PH)",
       "role": {
-        "en": "Prime Minister and Minister of Finance",
-        "ms": "Perdana Menteri, Menteri Kewangan"
+        "en": "Prime Minister and Minister of Home Affairs",
+        "ms": "Perdana Menteri dan Menteri Dalam Negeri"
       }
     },
     {
@@ -829,10 +829,7 @@
       "party": "United Malays National Organisation (UMNO)",
       "elected": "1995-04-25",
       "coalition": "Barisan Nasional (BN)",
-      "role": {
-        "en": "Deputy Prime Minister and Minister of Rural and Regional Development",
-        "ms": "Timbalan Perdana Menteri, Menteri Kemajuan Desa dan Wilayah"
-      }
+      "role": null
     },
     {
       "code": "P076",
@@ -1081,8 +1078,8 @@
       "elected": "2022-11-19",
       "coalition": "Pakatan Harapan (PH)",
       "role": {
-        "en": "Menteri Besar of Selangor; Selangor State Assembly Member for B16 Sungai Tua, P098 Gombak",
-        "ms": "Menteri Besar Negeri Selangor, ADUN Selangor bagi B16 Sungai Tua, P098 Gombak"
+        "en": "Menteri Besar of Selangor, Minister in the Prime Minister's Department (TBC), Selangor State Assembly Member for B16 Sungai Tua, P098 Gombak",
+        "ms": "Menteri Besar Negeri Selangor, Menteri di Jabatan Perdana Menteri (TBC), ADUN Selangor bagi B16 Sungai Tua, P098 Gombak"
       }
     },
     {
@@ -1752,8 +1749,8 @@
       "elected": "2022-11-19",
       "coalition": "Barisan Nasional (BN)",
       "role": {
-        "en": "Minister of Defence",
-        "ms": "Menteri Pertahanan"
+        "en": "Deputy Prime Minister and Minister of Defence",
+        "ms": "Timbalan Perdana Menteri dan Menteri Pertahanan"
       }
     },
     {
@@ -2537,8 +2534,8 @@
   "cabinet": [
     {
       "role": {
-        "en": "Prime Minister and Minister of Finance",
-        "ms": "Perdana Menteri dan Menteri Kewangan"
+        "en": "Prime Minister and Minister of Home Affairs",
+        "ms": "Perdana Menteri dan Menteri Dalam Negeri"
       },
       "member": "Dato' Seri Anwar bin Ibrahim",
       "party": "PH-PKR",
@@ -2549,20 +2546,20 @@
     },
     {
       "role": {
-        "en": "Deputy Prime Minister and Minister of Rural and Regional Development",
-        "ms": "Timbalan Perdana Menteri dan Menteri Kemajuan Desa dan Wilayah"
+        "en": "Deputy Prime Minister and Minister of Defence",
+        "ms": "Timbalan Perdana Menteri dan Menteri Pertahanan"
       },
-      "member": "Dato' Seri Dr. Ahmad Zahid bin Hamidi",
+      "member": "Dato' Seri Haji Mohamed Khaled bin Nordin",
       "party": "BN-UMNO",
-      "seat": "P075 Bagan Datuk",
-      "state": "Perak",
+      "seat": "P156 Kota Tinggi",
+      "state": "Johor",
       "otherOffice": null,
-      "since": "2022-12-03"
+      "since": "2023-12-12"
     },
     {
       "role": {
-        "en": "Deputy Prime Minister and Minister of Energy and Water Transformation",
-        "ms": "Timbalan Perdana Menteri, Menteri Peralihan Tenaga dan Air"
+        "en": "Deputy Prime Minister and Minister of Energy Transition and Water Transformation",
+        "ms": "Timbalan Perdana Menteri dan Menteri Peralihan Tenaga dan Air"
       },
       "member": "Datuk Amar Haji Fadillah bin Haji Yusof",
       "party": "GPS-PBB",
@@ -2655,6 +2652,22 @@
       "otherOffice": null,
       "since": "2025-12-17"
     },
+    {
+      "role": {
+        "en": "Minister in the Prime Minister's Department (TBC)",
+        "ms": "Menteri di Jabatan Perdana Menteri (TBC)"
+      },
+      "member": "Dato' Seri Amirudin bin Shari",
+      "party": "PH-PKR",
+      "seat": "P098 Gombak",
+      "state": "Selangor",
+      "otherOffice": {
+        "en": "Selangor State Assemblyman for B16 Sungai Tua, P098 Gombak",
+        "ms": "ADUN Selangor bagi B16 Sungai Tua, P098 Gombak"
+      },
+      "since": "2026-12-22"
+    },
+    
     {
       "role": {
         "en": "Minister of Transport",
@@ -2783,18 +2796,6 @@
     },
     {
       "role": {
-        "en": "Minister of Home Affairs",
-        "ms": "Menteri Dalam Negeri"
-      },
-      "member": "Datuk Seri Saifuddin Nasution bin Ismail",
-      "party": "PH-PKR",
-      "seat": "Senator",
-      "state": "",
-      "otherOffice": null,
-      "since": "2022-12-03"
-    },
-    {
-      "role": {
         "en": "Deputy Minister of Home Affairs",
         "ms": "Timbalan Menteri Dalam Negeri"
       },
@@ -2804,18 +2805,6 @@
       "state": "Perak",
       "otherOffice": null,
       "since": "2022-12-10"
-    },
-    {
-      "role": {
-        "en": "Minister of Defence",
-        "ms": "Menteri Pertahanan"
-      },
-      "member": "Dato' Seri Haji Mohamed Khaled bin Nordin",
-      "party": "BN-UMNO",
-      "seat": "P156 Kota Tinggi",
-      "state": "Johor",
-      "otherOffice": null,
-      "since": "2023-12-12"
     },
     {
       "role": {
@@ -3110,6 +3099,18 @@
     },
     {
       "role": {
+        "en": "Minister of Finance",
+        "ms": "Menteri Kewangan"
+      },
+      "member": "Tan Sri Johan Mahmood Merican",
+      "party": "IND",
+      "seat": "Senator",
+      "state": "",
+      "otherOffice": null,
+      "since": "2026-12-22"
+    },
+    {
+      "role": {
         "en": "Deputy Minister of Finance",
         "ms": "Timbalan Menteri Kewangan"
       },
@@ -3266,6 +3267,18 @@
       "state": "Sarawak",
       "otherOffice": null,
       "since": "2025-12-17"
+    },
+    {
+      "role": {
+        "en": "Minister of Rural and Regional Development",
+        "ms": "Menteri Kemajuan Desa dan Wilayah"
+      },
+      "member": "Dato' Seri Saifuddin Nasution bin Ismail",
+      "party": "PH-PKR",
+      "seat": "Senator",
+      "state": "",
+      "otherOffice": null,
+      "since": "2026-12-22"
     },
     {
       "role": {
