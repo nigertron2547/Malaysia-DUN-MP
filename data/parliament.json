@@ -2636,7 +2636,10 @@
       "member": "Hannah Yeoh Tseow Suan",
       "party": "PH-DAP",
       "seat": "P117 Segambut",
-      "state": "W.P. Kuala Lumpur",
+      "state": {
+        "en": "F.T. Kuala Lumpur",
+        "ms": "W.P Kuala Lumpur"
+      },
       "otherOffice": null,
       "since": "2025-12-17"
     },
@@ -2931,7 +2934,10 @@
       "member": "Dato' Seri Ahmad Fahmi bin Mohamed Fadzil",
       "party": "PH-PKR",
       "seat": "P121 Lembah Pantai",
-      "state": "W.P. Kuala Lumpur",
+      "state": {
+        "en": "F.T. Kuala Lumpur",
+        "ms": "W.P Kuala Lumpur"
+      },
       "otherOffice": null,
       "since": "2022-12-03"
     },
@@ -3006,7 +3012,10 @@
       "member": "Datuk Seri Johari bin Abdul Ghani",
       "party": "BN-UMNO",
       "seat": "P119 Titiwangsa",
-      "state": "W.P. Kuala Lumpur",
+      "state": {
+        "en": "F.T. Kuala Lumpur",
+        "ms": "W.P Kuala Lumpur"
+      },
       "otherOffice": null,
       "since": "2025-12-17"
     },
@@ -3019,8 +3028,8 @@
       "party": "PH-PKR",
       "seat": "P052 Bayan Baru",
       "state": { 
-"en": "Penang",
-"ms": "Pulau Pinang"
+      "en": "Penang",
+      "ms": "Pulau Pinang"
 },
       "otherOffice": null,
       "since": "2025-12-17"

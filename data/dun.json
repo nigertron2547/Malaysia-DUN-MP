@@ -6060,8 +6060,8 @@
     "member": "Datuk Dr. Haji Abdul Rahman bin Haji Junaidi",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister in the Premier's Department (DBKU, Islamic Affairs and Project Coordinator for the Regional Development Agency)",
-      "ms": "Timbalan Menteri di Jabatan Premier (DBKU, Hal Ehwal Islam dan Penyelaras Projek untuk Agensi Pembangunan Wilayah)"
+      "en": "Deputy Minister for Energy and New Economy (Project Monitoring, DBKU and Islamic Affairs)",
+      "ms": "Timbalan Menteri Tenaga dan Ekonomi Baharu (Pemantauan Projek, DBKU, Hal Ehwal Islam)"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6073,8 +6073,8 @@
     "member": "Datuk Dr. Haji Hazland bin Abang Hipni",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister of Energy and Environmental Sustainability",
-      "ms": "Timbalan Menteri Tenaga dan Kelestarian Alam"
+      "en": "Deputy Minister for Energy and New Economy (Energy)",
+      "ms": "Timbalan Menteri Tenaga dan Ekonomi Baharu (Tenaga)"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6085,7 +6085,10 @@
     "parliamentarySeat": "Petra Jaya",
     "member": "Fazzrudin bin Abdul Rahman",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": null,
+    "office": {
+      "en": "Deputy Minister for Energy and New Economy (Corporate Affairs and Sarawak Public Communications Unit)",
+      "ms": "Timbalan Menteri Tenaga dan Ekonomi Baharu (Hal Ehwal Koperasi dan Unit Komunikasi Awam Sarawak)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6096,8 +6099,8 @@
     "member": "Datuk Hajah Sharifah Hasidah binti Sayeed Aman Ghazali",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister in the Premier's Department (Law, MA63 and State-Federal Relations)",
-      "ms": "Timbalan Menteri di Jabatan Premier (Undang-undang, MA63 dan Hubungan Negeri-Persekutuan)"
+      "en": "Minister for Law and Social Development",
+      "ms": "Menteri Undang-undang dan Pembangunan Sosial"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6109,8 +6112,8 @@
     "member": "Datuk Ibrahim bin Haji Baki",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister of Utilities and Telecommunications (Utilities)",
-      "ms": "Timbalan Menteri Utiliti dan Telekomunikasi (Utiliti)"
+      "en": "Minister for Energy and New Economy II",
+      "ms": "Menteri Tenaga dan Ekonomi Baharu II"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6164,7 +6167,10 @@
     "parliamentarySeat": "Stampin",
     "member": "Lo Khere Chiang",
     "party": "Sarawak United People's Party (SUPP)",
-    "office": null,
+    "office": {
+      "en": "Deputy Minister for Infrastructure and Port Development (Transport)",
+      "ms": "Timbalan Menteri Pembangunan Infrastruktur dan Pelabuhan (Pengangkutan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6175,8 +6181,8 @@
     "member": "Prof. Datuk Amar Dr. Sim Kui Hian",
     "party": "Sarawak United People's Party (SUPP)",
     "office": {
-      "en": "Deputy Premier, Minister of Public Health, Housing and Local Government",
-      "ms": "Timbalan Premier, Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan"
+      "en": "Deputy Premier, Minister of Public Health and Local Government",
+      "ms": "Timbalan Premier, Menteri Kesihatan Awam dan Kerajaan Tempatan"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6188,8 +6194,8 @@
     "member": "Dato Sri Abdul Karim bin Rahman Hamzah",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Minister of Tourism, Creative Industries and Performing Arts, Minister of Youth, Sports and Entrepreneur Development",
-      "ms": "Menteri Pelancongan, Industri Kreatif dan Seni Persembahan, Menteri Pembangunan Belia, Sukan dan Usahawan"
+      "en": "Minister for Trade, Industry, Creative Industry and Entreprenuer Development",
+      "ms": "Menteri Perdagangan, Industri, Industri Kreatif dan Pembangunan Usahawan"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6313,8 +6319,8 @@
     "member": "Tan Sri Datuk Patinggi Abang Abdul Rahman Zohari bin Tun Abang Openg",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Premier, Minister of Finance and New Economy I, Minister of Natural Resources and Urban Development I, Minister of Energy and Environmental Sustainability",
-      "ms": "Premier, Menteri Kewangan dan Ekonomi Baharu I, Menteri Sumber Asli dan Pembangunan Bandar I, Menteri Tenaga dan Kelestarian Alam"
+      "en": "Premier, Minister of Energy and New Economy I",
+      "ms": "Premier, Menteri Tenaga dan Ekonomi Baharu I"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6394,7 +6400,10 @@
     "parliamentarySeat": "Lubok Antu",
     "member": "Johnical Rayong anak Ngipa",
     "party": "Progressive Democratic Party (PDP)",
-    "office": null,
+    "office": {
+      "en": "Deputy Minister for Land Development and Planning, Urbanisation, Housing and Environment (Environment)",
+      "ms": "Timbalan Menteri Pembangunan dan Perancangan Tanah, Pembandaran, Perumahan dan Alam Sekitar (Alam Sekitar)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6418,8 +6427,8 @@
     "member": "Datuk Ricky @ Mohammad Razi bin Sitam",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister of Women Development, Children and Community Well-being (Development of Community Well-being)",
-      "ms": "Timbalan Menteri Pembangunan Wanita, Kanak-kanak dan Kesejahteraan Komuniti (Pembangunan Kesejahteraan Komuniti)"
+      "en": "Deputy Minister for Land Development and Planning, Urbanisation, Housing and Environment (Land)",
+      "ms": "Timbalan Menteri Pembangunan dan Perancangan, Pembandaran, Perumahan dan Alam Sekitar (Tanah)"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6431,8 +6440,8 @@
     "member": "Datuk Gerald Rentap Jabu",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister of Youth Development, Sports and Entrepreneurship (Youth and Sports Development)",
-      "ms": "Timbalan Menteri Pembangunan Belia, Sukan dan Usahawan (Pembangunan Belia dan Sukan)"
+      "en": "Deputy Minister for Infrastructure and Port Development (Port Development)",
+      "ms": "Timbalan Menteri Pembangunan Infrastruktur dan Pelabuhan (Pembangunan Pelabuhan)"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6444,8 +6453,8 @@
     "member": "Datuk Amar Douglas Uggah Embas",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Premier, Minister of Finance and New Economy II, Minister of Infrastructure and Port Development",
-      "ms": "Timbalan Premier, Menteri Kewangan dan Ekonomi Baharu II, Menteri Infrastruktur dan Pembangunan Pelabuhan"
+      "en": "Deputy Premier, Minister of Finance, Minister of Infrastructure and Port Development",
+      "ms": "Timbalan Premier, Menteri Kewangan, Menteri Infrastruktur dan Pembangunan Pelabuhan"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6487,8 +6496,8 @@
     "member": "Datuk Haji Talif @ Len bin Salleh",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister of Natural Resources and Urban Development",
-      "ms": "Timbalan Menteri Sumber Asli dan Pembangunan Bandar"
+      "en": "Minister for Digital and Communication",
+      "ms": "Menteri Digital dan Komunikasi"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6512,7 +6521,10 @@
     "parliamentarySeat": "Igan",
     "member": "Mohd Safiee bin Ahmad",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": null,
+    "office": {
+      "en": "Deputy Minister in the Premier's Department (Integrity and Ombudsman)",
+      "ms": "Timbalan Menteri di Jabatan Premier (Integriti dan Ombudsman)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6568,7 +6580,10 @@
     "parliamentarySeat": "Julau",
     "member": "Rolland Duat anak Jubin",
     "party": "Progressive Democratic Party (PDP)",
-    "office": null,
+    "office": {
+      "en": "Deputy Minister in the Premier's Department (Labour and Security)",
+      "ms": "TImbalan Menteri di Jabatan Premier (Buruh dan Keselematan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6598,7 +6613,10 @@
     "parliamentarySeat": "Lanang",
     "member": "Joseph Chieng Jin Ek",
     "party": "Sarawak United People's Party (SUPP)",
-    "office": null,
+    "office": {
+      "en": "Deputy Minister for Land Development and Planning, Urbanisation, Housing and Environment (New Settlement and Resettlement)",
+      "ms": "Timbalan Menteri Pembangunan dan Perancangan Tanah, Pembandaran, Perumahan dan Alam Sekitar (Penempatan Baharu dan Penempatan Semula)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6645,8 +6663,8 @@
     "member": "Datuk Dr. Haji Annuar bin Rapaee",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister of Education, Innovation and Talent Development (Education and Innovation)",
-      "ms": "Timbalan Menteri Pendidikan, Inovasi dan Pembangunan Bakan (Pendidikan dan Inovasi)"
+      "en": "Deputy Minister for Finance",
+      "ms": "Timbalan Menteri Kewangan"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6680,7 +6698,10 @@
     "parliamentarySeat": "Mukah",
     "member": "Abdul Yakub bin Arbi",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
-    "office": null,
+    "office": {
+      "en": "Deputy Minister for Land Development and Planning, Urbanisation, Housing and Environment (Urban Planning and Housing)",
+      "ms": "Timbalan Menteri Pembangunan dan Perancangan Tanah, Pembandaran, Perumahan dan Alam Sekitar (Perancangan Bandar dan Perumahan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6690,7 +6711,10 @@
     "parliamentarySeat": "Selangau",
     "member": "Christopher Gira anak Sambang",
     "party": "Parti Rakyat Sarawak (PRS)",
-    "office": null,
+    "office": {
+      "en": "Deputy Minister for Energy and New Economy (Circular Economy and Sustainability)",
+      "ms": "Timbalan Menteri Tenaga dan Ekonomi Baharu (Ekonomi Pekeliling dan Kemampanan)"
+    },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
   {
@@ -6701,8 +6725,8 @@
     "member": "John Sikie anak Tayai",
     "party": "Parti Rakyat Sarawak (PRS)",
     "office": {
-      "en": "Minister in the Premier's Department",
-      "ms": "Menteri di Jabatan Premier"
+      "en": "Minister in the Premier's Department (Native Law and Customs)",
+      "ms": "Menteri di Jabatan Premier (Undang-undang dan Adat Istiadat Orang Asli)"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6803,8 +6827,8 @@
     "member": "Dato Sri Dr. Stephen Rundi anak Utom",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Minister of Food Industry, Commodities and Regional Development",
-      "ms": "Menteri Industri Makanan, Komoditi dan Pembangunan Wilayah"
+      "en": "Minister of Food Industry, Commodities and Agricultural Development",
+      "ms": "Menteri Industri Makanan, Komoditi dan Pembangunan Pertanian"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6855,8 +6879,8 @@
     "member": "Datuk Sebastian Ting Chiew Yew",
     "party": "Sarawak United People's Party (SUPP)",
     "office": {
-      "en": "Deputy Minister of Tourism, Creative Industries and Performing Arts (Tourism)",
-      "ms": "Timbalan Menteri Pelancongan, Industri Kreatif dan Seni Persembahan (Pelancongan)"
+      "en": "Minister for Youth and Sports",
+      "ms": "Menteri Belia dan Sukan"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6891,8 +6915,8 @@
     "member": "Datuk Dr. Penguang anak Manggil",
     "party": "Progressive Democratic Party (PDP)",
     "office": {
-      "en": "Deputy Minister of Public Health, Housing and Local Government (Public Health and Housing)",
-      "ms": "Timbalan Menteri Kesihatan Awam, Perumahan dan Kerajaan Tempatan (Kesihatan Awam dan Perumahan)"
+      "en": "Minister for Tourism, Arts and Culture",
+      "ms": "Menteri Pelancongan, Seni dan Budaya"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6914,8 +6938,8 @@
     "member": "Datuk Gerawat Gala",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Minister in the Premier's Department (Labour, Imigresen and Project Monitoring)",
-      "ms": "Timbalan Menteri di Jabatan Premier (Buruh, Imigresen dan Pemantauan Projek)"
+      "en": "Minister in the Premier's Department (Immigration, Labour and Security)",
+      "ms": "Menteri di Jabatan Premier (Imigresen, Buruh dan Keselematan)"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   },
@@ -6960,8 +6984,8 @@
     "member": "Datuk Amar Haji Awang Tengah bin Ali Hasan",
     "party": "Parti Pesaka Bumiputera Bersatu (PBB)",
     "office": {
-      "en": "Deputy Premier, Minister of Natural Resources and Urban Development II, Minister of International Trade, Industry and Investment",
-      "ms": "Timbalan Premier, Menteri Sumber Asli dan Pembangunan Bandar II, Menteri Perdagangan Antarabangsa, Industri dan Pelaburan"
+      "en": "Deputy Premier, Minister for Land Development and Planning, Urbanisation, Housing and Environment",
+      "ms": "Timbalan Premier, Menteri Pembangunan dan Prancangan Tanah, Pembandaran, Perumahan dan Alam Sekitar"
     },
     "coalition": "Gabungan Parti Sarawak (GPS)"
   }
