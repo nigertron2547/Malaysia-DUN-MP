@@ -1869,7 +1869,10 @@
       "party": "IND",
       "elected": "2022-11-19",
       "coalition": "N/A",
-      "role": null
+      "role": {
+        "en": "Deputy Minister in the Prime Minister's Department (Federal Territories)",
+        "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan)"
+      }
     },
     {
       "code": "P167",
@@ -2158,8 +2161,8 @@
       "elected": "2022-11-19",
       "coalition": "Gabungan Rakyat Sabah (GRS)",
       "role": {
-        "en": "Deputy Minister in the Prime Minister's Department (Federal Territories)",
-        "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan)"
+        "en": "Deputy Minister of Foreign Affairs",
+        "ms": "Timbalan Menteri Luar Negeri"
       }
     },
     {
@@ -2480,8 +2483,8 @@
       "elected": "2018-05-09",
       "coalition": "Gabungan Parti Sarawak (GPS)",
       "role": {
-        "en": "Deputy Minister of Foreign Affairs",
-        "ms": "Timbalan Menteri Luar Negeri"
+        "en": "Minister of Higher Education",
+        "ms": "Menteri Pendidikan Tinggi"
       }
     },
     {
@@ -2543,18 +2546,6 @@
       "state": "Perak",
       "otherOffice": null,
       "since": "2022-11-24"
-    },
-    {
-      "role": {
-        "en": "Deputy Prime Minister and Minister of Defence",
-        "ms": "Timbalan Perdana Menteri dan Menteri Pertahanan"
-      },
-      "member": "Dato' Seri Haji Mohamed Khaled bin Nordin",
-      "party": "BN-UMNO",
-      "seat": "P156 Kota Tinggi",
-      "state": "Johor",
-      "otherOffice": null,
-      "since": "2023-12-12"
     },
     {
       "role": {
@@ -2648,29 +2639,43 @@
         "en": "Deputy Minister in the Prime Minister's Department (Federal Territories)",
         "ms": "Timbalan Menteri di Jabatan Perdana Menteri (Wilayah Persekutuan)"
       },
-      "member": "Datuk Lo Su Fui",
-      "party": "GRS-PBS",
-      "seat": "P190 Tawau",
-      "state": "Sabah",
+      "member": "Dato' Indera Dr. Suhaili bin Abdul Rahman",
+      "party": "IND",
+      "seat": "P166 Labuan",
+      "state": {
+        "en": "F.T. Labuan",
+        "ms": "W.P Labuan"
+      },
       "otherOffice": null,
-      "since": "2025-12-17"
+      "since": "2026-12-30"
     },
     {
       "role": {
-        "en": "Minister in the Prime Minister's Department (TBC)",
-        "ms": "Menteri di Jabatan Perdana Menteri (TBC)"
+        "en": "Minister in the Prime Minister's Department (Minister Without Portfolio)",
+        "ms": "Menteri di Jabatan Perdana Menteri (Menteri Tanpa Portfolio)"
       },
       "member": "Dato' Seri Amirudin bin Shari",
       "party": "PH-PKR",
       "seat": "P098 Gombak",
       "state": "Selangor",
       "otherOffice": {
-        "en": "Selangor State Assemblyman for B16 Sungai Tua, P098 Gombak",
-        "ms": "ADUN Selangor bagi B16 Sungai Tua, P098 Gombak"
+        "en": "Menteri Besar of Selangor, Selangor State Assemblyman for B16 Sungai Tua, P098 Gombak",
+        "ms": "Menteri Besar Negeri Selangor, ADUN Selangor bagi B16 Sungai Tua, P098 Gombak"
       },
       "since": "2026-12-22"
     },
-    
+    {
+      "role": {
+        "en": "Minister in the Prime Minister's Department (TBC)",
+        "ms": "Menteri di Jabatan Perdana Menteri (TBC)"
+      },
+      "member": "Dato' Seri Dr. Ahmad Zahid bin Hamidi",
+      "party": "BN-UMNO",
+      "seat": "P075 Bagan Datuk",
+      "state": "Perak",
+      "otherOffice": null,
+      "since": "TBC"
+    },
     {
       "role": {
         "en": "Minister of Transport",
@@ -2681,7 +2686,7 @@
       "seat": "P128 Seremban",
       "state": "Negeri Sembilan",
       "otherOffice": null,
-      "since": null
+      "since": "2022-12-03"
     },
     {
       "role": {
@@ -2766,12 +2771,12 @@
         "en": "Deputy Minister of Foreign Affairs",
         "ms": "Timbalan Menteri Luar Negeri"
       },
-      "member": "Dato Lukanisman bin Awang Sauni",
-      "party": "GPS-PBB",
-      "seat": "P218 Sibuti",
-      "state": "Sarawak",
+      "member": "Datuk Lo Su Fui",
+      "party": "GRS-PBS",
+      "seat": "P190 Tawau",
+      "state": "Sabah",
       "otherOffice": null,
-      "since": "2025-12-17"
+      "since": "2026-12-30"
     },
     {
       "role": {
@@ -2808,6 +2813,18 @@
       "state": "Perak",
       "otherOffice": null,
       "since": "2022-12-10"
+    },
+    {
+      "role": {
+        "en": "Minister of Defence",
+        "ms": "Menteri Pertahanan"
+      },
+      "member": "Dato' Seri Haji Mohamed Khaled bin Nordin",
+      "party": "BN-UMNO",
+      "seat": "P156 Kota Tinggi",
+      "state": "Johor",
+      "otherOffice": null,
+      "since": "2023-12-12"
     },
     {
       "role": {
@@ -2869,9 +2886,9 @@
       "party": "PH-DAP",
       "seat": "P049 Tanjong",
       "state": { 
-"en": "Penang",
-"ms": "Pulau Pinang"
-},
+      "en": "Penang",
+      "ms": "Pulau Pinang"
+      },
       "otherOffice": null,
       "since": "2025-12-17"
     },
@@ -2880,12 +2897,12 @@
         "en": "Minister of Higher Education",
         "ms": "Menteri Pendidikan Tinggi"
       },
-      "member": "Dato' Seri Diraja Dr. Zambry bin Abdul Kadir",
-      "party": "BN-UMNO",
-      "seat": "Senator",
-      "state": "",
+      "member": "Dato Lukanisman bin Awang Sauni",
+      "party": "GPS-PBB",
+      "seat": "P218 Sibuti",
+      "state": "Sarawak",
       "otherOffice": null,
-      "since": "2023-12-12"
+      "since": "2026-12-30"
     },
     {
       "role": {
