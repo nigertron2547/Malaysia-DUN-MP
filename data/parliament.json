@@ -2647,7 +2647,7 @@
         "ms": "W.P Labuan"
       },
       "otherOffice": null,
-      "since": "2026-12-30"
+      "since": "2027-01-01"
     },
     {
       "role": {
@@ -2776,7 +2776,7 @@
       "seat": "P190 Tawau",
       "state": "Sabah",
       "otherOffice": null,
-      "since": "2026-12-30"
+      "since": "2027-01-01"
     },
     {
       "role": {
@@ -2902,7 +2902,7 @@
       "seat": "P218 Sibuti",
       "state": "Sarawak",
       "otherOffice": null,
-      "since": "2026-12-30"
+      "since": "2027-01-01"
     },
     {
       "role": {
@@ -3195,7 +3195,10 @@
       "party": "GPS-SUPP",
       "seat": "P208 Sarikei",
       "state": "Sarawak",
-      "otherOffice": null,
+      "otherOffice": {
+        "en": "Sarawak State Assemblyman for Q45 Repok, P208 Sarikei",
+        "ms": "ADUN Sarawak bagi Q45 Repok, P1208 Sarikei"
+      },
       "since": "2025-12-17"
     },
     {
@@ -3207,7 +3210,10 @@
       "party": "BN-PBRS",
       "seat": "P182 Pensiangan",
       "state": "Sabah",
-      "otherOffice": "Sabah State Assemblyman for Sook",
+      "otherOffice": {
+        "en": "Sabah State Assemblyman for S45 Sook, P182 Pensiangan",
+        "ms": "ADUN Sabah bagi S45 Sook, P182 Pensiangan"
+      },
       "since": "2025-12-17"
     },
     {
