@@ -84,9 +84,9 @@ export default function App() {
             </Pressable>
           </View>
 
-          <View style={css("cabinet-notice")}>
+          {/* <View style={css("cabinet-notice")}>
             <Text style={css("cabinet-notice-text")}>{t.cabinetNotice}</Text>
-          </View>
+          </View> */}
 
           <View style={css("hero")}>
             <View style={css("hero-text-wrap")}>
